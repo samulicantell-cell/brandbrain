@@ -62,7 +62,7 @@
       "id": 4,
       "name": "extraction",
       "spec": "specs/04-extraction.md",
-      "passes": false,
+      "passes": true,
       "thresholds": {
         "logo_colour_font_accuracy": 0.90,
         "claims_with_source": 1.0,

@@ -1,0 +1,139 @@
+#!/usr/bin/env node
+/**
+ * Golden-set run: URL → draft brain for every snapshot in tests/golden/sites/ (served offline) and, when that folder
+ * is empty, for the synthetic fixture sites in packages/engine/test/fixtures/sites/. Writes out/metrics/phase-4.json:
+ * accuracy against truth.json (logo, primary colour, fonts), teaser and draft p90, cost per brain from telemetry.
+ */
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { createServer } from "node:http";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { LlmGateway, closeBrowser, createStores, extract, validateBrain } from "../packages/engine/src/index.ts";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const GOLDEN = join(ROOT, "tests/golden/sites");
+const SYNTH = join(ROOT, "packages/engine/test/fixtures/sites");
+const OUT = join(ROOT, "out/golden");
+const TYPES: Record<string, string> = { html: "text/html; charset=utf-8", css: "text/css", svg: "image/svg+xml", png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp", txt: "text/plain", json: "application/json", woff2: "font/woff2", woff: "font/woff", ico: "image/x-icon" };
+
+interface Site { id: string; dir: string; kind: "golden" | "synthetic"; domain?: string }
+interface Manifest { url: string; pages: { url: string; file: string }[]; assets: { url: string; file: string; type: string }[] }
+
+function sites(): Site[] {
+  const golden = existsSync(GOLDEN) ? readdirSync(GOLDEN).filter((d) => existsSync(join(GOLDEN, d, "manifest.json"))).map((d) => ({ id: d, dir: join(GOLDEN, d), kind: "golden" as const, domain: d })) : [];
+  if (golden.length) return golden;
+  return readdirSync(SYNTH).sort().map((d) => ({ id: d, dir: join(SYNTH, d), kind: "synthetic" as const }));
+}
+
+/** Serve a site folder. Golden snapshots are served by manifest (original path → saved file); synthetic sites by path. */
+async function serve(site: Site) {
+  const manifest = site.kind === "golden" ? (JSON.parse(readFileSync(join(site.dir, "manifest.json"), "utf8")) as Manifest) : null;
+  const byPath = new Map<string, { file: string; type?: string }>();
+  if (manifest) {
+    for (const p of manifest.pages) byPath.set(new URL(p.url).pathname.replace(/\/$/, "") || "/", { file: p.file });
+    for (const a of manifest.assets) byPath.set(new URL(a.url).pathname + new URL(a.url).search, { file: a.file, type: a.type });
+    if (existsSync(join(site.dir, "robots.txt"))) byPath.set("/robots.txt", { file: "robots.txt", type: "text/plain" });
+  }
+  const server = createServer((req, res) => {
+    const u = new URL(req.url ?? "/", "http://x");
+    let entry: { file: string; type?: string } | undefined;
+    if (manifest) entry = byPath.get(u.pathname + u.search) ?? byPath.get(u.pathname.replace(/\/$/, "") || "/");
+    else {
+      const rel = u.pathname === "/" ? "index.html" : u.pathname.slice(1);
+      if (existsSync(join(site.dir, rel))) entry = { file: rel };
+    }
+    if (!entry || !existsSync(join(site.dir, entry.file))) {
+      res.writeHead(404);
+      res.end();
+      return;
+    }
+    const ext = entry.file.split(".").pop() ?? "";
+    res.writeHead(200, { "content-type": entry.type || TYPES[ext] || "application/octet-stream" });
+    res.end(readFileSync(join(site.dir, entry.file)));
+  });
+  await new Promise<void>((r) => server.listen(0, "127.0.0.1", r));
+  const port = (server.address() as { port: number }).port;
+  return { url: `http://127.0.0.1:${port}/`, close: () => new Promise<void>((r) => server.close(() => r())) };
+}
+
+const p90 = (xs: number[]) => (xs.length ? [...xs].sort((a, b) => a - b)[Math.max(0, Math.ceil(0.9 * xs.length) - 1)]! : 0);
+
+const list = sites();
+if (!list.length) {
+  console.error("no sites to run");
+  process.exit(1);
+}
+const stores = await createStores({ kind: "memory" });
+const gateway = new LlmGateway({ telemetry: { log: (row) => stores.brains.logTelemetry(row) } });
+mkdirSync(OUT, { recursive: true });
+let checks = 0;
+let correct = 0;
+let claimsTotal = 0;
+let claimsSourced = 0;
+const teaser: number[] = [];
+const draft: number[] = [];
+const costs: number[] = [];
+const rows: string[] = [];
+for (const site of list) {
+  const s = await serve(site);
+  try {
+    const t0 = Date.now();
+    const r = await extract(s.url, { allowLocalhost: true, gateway, brainId: site.id.replace(/[^a-z0-9-]/g, "-"), aliases: site.domain ? [site.domain, `www.${site.domain}`] : [], retrievedAt: new Date().toISOString().slice(0, 10) });
+    teaser.push(r.timings.teaserMs / 1000);
+    draft.push((Date.now() - t0) / 1000);
+    const tel = await stores.brains.telemetry({ brain_id: r.brain.meta.name });
+    costs.push(tel.reduce((n, t) => n + Number(t.cost_eur), 0));
+    for (const c of r.brain.claims) {
+      claimsTotal++;
+      if (c.source_url) claimsSourced++;
+    }
+    const v = validateBrain(r.brain);
+    const truthFile = join(site.dir, "truth.json");
+    let acc = "no truth";
+    if (existsSync(truthFile)) {
+      const truth = JSON.parse(readFileSync(truthFile, "utf8")) as { logo?: string; primary?: string; fonts?: { heading: string; body: string } };
+      const results: [string, boolean][] = [];
+      if (truth.logo) results.push(["logo", truth.logo === "inline-svg" ? r.teaser.logo?.kind === "svg" : Boolean(r.teaser.logo?.url.endsWith(truth.logo))]);
+      if (truth.primary) results.push(["colour", r.teaser.colors?.accent?.toUpperCase() === truth.primary.toUpperCase()]);
+      if (truth.fonts) results.push(["fonts", r.teaser.fonts?.heading?.toLowerCase() === truth.fonts.heading.toLowerCase() && r.teaser.fonts?.body?.toLowerCase() === truth.fonts.body.toLowerCase()]);
+      for (const [, ok] of results) {
+        checks++;
+        if (ok) correct++;
+      }
+      acc = results.map(([k, ok]) => `${ok ? "✓" : "✗"}${k}`).join(" ");
+    }
+    const dir = join(OUT, site.id);
+    for (const [path, bytes] of r.brain.files) {
+      mkdirSync(dirname(join(dir, path)), { recursive: true });
+      writeFileSync(join(dir, path), bytes);
+    }
+    rows.push(`${site.kind === "golden" ? "G" : "S"} ${site.id.padEnd(24)} pages ${String(r.crawl.pages.length).padStart(2)} teaser ${r.teaser.elapsedMs}ms draft ${Date.now() - t0}ms claims ${r.brain.claims.length} ${acc} ${v.ok ? "valid" : `INVALID: ${v.errors[0]}`}${r.model?.errors.length ? ` model: ${r.model.errors.length} role(s) failed` : ""}`);
+  } catch (e) {
+    rows.push(`${site.id}: FAILED ${(e as Error).message}`);
+  } finally {
+    await s.close();
+  }
+}
+await closeBrowser();
+await stores.close();
+console.log(rows.join("\n"));
+const metricsDir = join(ROOT, "out/metrics");
+mkdirSync(metricsDir, { recursive: true });
+const file = join(metricsDir, "phase-4.json");
+const prev = existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as Record<string, unknown>) : {};
+const metrics = {
+  ...prev,
+  golden_sites: list.filter((s) => s.kind === "golden").length,
+  synthetic_sites: list.filter((s) => s.kind === "synthetic").length,
+  logo_colour_font_accuracy: checks ? Number((correct / checks).toFixed(3)) : (prev.logo_colour_font_accuracy ?? 0),
+  claims_with_source: claimsTotal ? claimsSourced / claimsTotal : (prev.claims_with_source ?? 1),
+  teaser_seconds_p90: Number(p90(teaser).toFixed(2)),
+  draft_seconds_p90: Number(p90(draft).toFixed(2)),
+  cost_eur_per_brain_max: Number(Math.max(0, ...costs).toFixed(4)),
+  model_provider: gateway.provider.name,
+  note: `${list[0]!.kind === "golden" ? "golden snapshots" : "synthetic fixture sites (tests/golden/sites is empty)"}; model provider ${gateway.provider.name}${gateway.provider.name === "fixture" ? " (no recordings: model roles skipped, cost ≈ 0)" : ""}`,
+  measured_at: new Date().toISOString(),
+};
+writeFileSync(file, `${JSON.stringify(metrics, null, 2)}\n`);
+console.log(`metrics → ${file}`);
+if (rows.some((r) => r.includes("FAILED") || r.includes("INVALID"))) process.exit(1);

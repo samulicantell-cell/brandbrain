@@ -1,0 +1,8 @@
+:root{--brand-primary:#1F3D2E;--brand-action:#D9552B;--bg:#F3EFE6;--ink:#141413;--font-heading:"Instrument Serif",serif;--font-body:"Inter",sans-serif}
+@font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif.woff2)}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+h1,h2{font-family:var(--font-heading);color:#1F3D2E}
+a{color:#1F3D2E}
+.btn,button{background:#D9552B;color:#F3EFE6;border:0;padding:12px 20px;border-radius:999px}
+header{display:flex;gap:16px;padding:20px;border-bottom:1px solid #DDDDDD}
+footer{color:#666666;padding:40px 20px}

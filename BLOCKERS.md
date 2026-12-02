@@ -30,3 +30,11 @@ Recall / false-positive thresholds are currently measured against the agent's ow
 ## Phase 3 · axe-core is MPL-2.0
 The spec requires "axe: 0 serious violations". axe-core and @axe-core/playwright are MPL-2.0 (weak copyleft), not in the
 MIT/Apache/BSD/ISC list. They are dev dependencies only (never shipped). Confirm, or name an alternative engine.
+
+## Phase 4 · Golden-set thresholds are measured on synthetic sites and without a model
+`tests/golden/sites/` is empty (network policy, see phase 0) and there is no model key, so `scripts/run-golden.ts`
+measures accuracy, timing and cost on the 8 synthetic fixture sites in `packages/engine/test/fixtures/sites/` with the
+model roles skipped (claims therefore come only from the "model pass filters" test, which proves the 100 % source rule
+with a fixture model). Once the **brandbrain** environment has network access and `ANTHROPIC_API_KEY`: run
+`pnpm snapshot:golden`, add `truth.json` (logo file, primary hex, heading/body fonts) next to each snapshot, then
+`LLM_PROVIDER=anthropic node scripts/run-golden.ts && scripts/check-thresholds.ts 4` to re-measure against group A.

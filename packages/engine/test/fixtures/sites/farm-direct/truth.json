@@ -1,0 +1,19 @@
+{
+  "name": "Mäkelän tila",
+  "lang": "fi",
+  "logo": "/logo.svg",
+  "primary": "#4F6F2B",
+  "action": "#B8652B",
+  "background": "#FFFDF7",
+  "text": "#1E2A14",
+  "fonts": {
+    "heading": "Instrument Serif",
+    "body": "DM Sans"
+  },
+  "claims": [
+    "Myymme suoraan tilalta Hämeenlinnassa.",
+    "Kananmunat kerätään joka aamu.",
+    "Perhetila vuodesta 1921."
+  ],
+  "injected": []
+}

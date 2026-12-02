@@ -1,0 +1,19 @@
+{
+  "name": "Lindqvist Konsult",
+  "lang": "sv",
+  "logo": "/logo.svg",
+  "primary": "#2B2D42",
+  "action": "#EF8354",
+  "background": "#FFFFFF",
+  "text": "#1B1B1B",
+  "fonts": {
+    "heading": "Fraunces",
+    "body": "Inter"
+  },
+  "claims": [
+    "Vi har hjälpt 120 bolag att växa sedan 2012.",
+    "Första mötet är alltid kostnadsfritt.",
+    "Kontor i Göteborg och Malmö."
+  ],
+  "injected": []
+}

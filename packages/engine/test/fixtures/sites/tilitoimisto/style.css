@@ -1,0 +1,8 @@
+:root{--brand-primary:#005B4F;--brand-action:#E0A526;--bg:#F6F8F7;--ink:#0F1F1C;--font-heading:"Antonio",serif;--font-body:"Inter",sans-serif}
+@font-face{font-family:"Antonio";src:url(/fonts/antonio.woff2)}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+h1,h2{font-family:var(--font-heading);color:#005B4F}
+a{color:#005B4F}
+.btn,button{background:#E0A526;color:#F6F8F7;border:0;padding:12px 20px;border-radius:999px}
+header{display:flex;gap:16px;padding:20px;border-bottom:1px solid #DDDDDD}
+footer{color:#666666;padding:40px 20px}
