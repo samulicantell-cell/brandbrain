@@ -1,0 +1,19 @@
+{
+  "name": "halla",
+  "display_name": "Halla",
+  "languages": [
+    "fi",
+    "sv",
+    "en"
+  ],
+  "status": "live",
+  "version": 0,
+  "sources": [
+    {
+      "kind": "handwritten"
+    }
+  ],
+  "confidence": {
+    "colors": "confirmed"
+  }
+}

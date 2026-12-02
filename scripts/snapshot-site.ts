@@ -123,7 +123,7 @@ export async function snapshot(startUrl: string, force = false): Promise<string>
   const cssUrls = [...assetUrls].filter((a) => /\.css(\?|$)/i.test(a) || a.includes("fonts.googleapis"));
   for (const a of [...assetUrls]) {
     const got = await fetchBytes(a);
-    if (!got || got.status !== 200) continue;
+    if (got?.status !== 200) continue;
     const file = `assets/${safeName(a)}`;
     writeFileSync(join(dir, file), got.body);
     manifest.assets.push({ url: a, file, type: got.type });

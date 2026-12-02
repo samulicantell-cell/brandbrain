@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://brandbrain.dev/schemas/claims.schema.json",
+  "title": "Claims",
+  "description": "Every claim keeps its source URL and the quoted text. A claim without a source does not exist.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["claim", "source_url", "retrieved_at", "confidence"],
+    "properties": {
+      "claim": { "type": "string", "minLength": 1, "maxLength": 300 },
+      "source_url": { "type": "string", "pattern": "^https?://[^\\s]+$" },
+      "quote": { "type": "string", "maxLength": 1000 },
+      "retrieved_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}" },
+      "confidence": { "$ref": "meta.schema.json#/$defs/confidence" },
+      "numbers": { "type": "array", "items": { "type": "string" } },
+      "language": { "enum": ["fi", "sv", "en"] }
+    },
+    "additionalProperties": false
+  }
+}

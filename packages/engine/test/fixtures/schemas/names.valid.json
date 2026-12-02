@@ -1,0 +1,13 @@
+{
+  "brand": "Halla",
+  "names": [
+    {
+      "canonical": "Halla Pirtti",
+      "kind": "product",
+      "never_translate": true,
+      "inflections": {
+        "genitive": "Halla Pirtin"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://brandbrain.dev/schemas/meta.schema.json",
+  "title": "Brain meta",
+  "type": "object",
+  "required": ["name", "display_name", "languages", "status", "version", "sources", "confidence"],
+  "properties": {
+    "name": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,62}$" },
+    "display_name": { "type": "string", "minLength": 1 },
+    "domain": { "type": "string" },
+    "fictional": { "type": "boolean" },
+    "languages": { "type": "array", "items": { "enum": ["fi", "sv", "en"] }, "minItems": 1, "uniqueItems": true },
+    "status": { "enum": ["draft", "published"] },
+    "verified": { "type": "boolean" },
+    "version": { "type": "integer", "minimum": 0 },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind"],
+        "properties": {
+          "kind": { "enum": ["handwritten", "website", "guideline", "logo", "font", "example", "correction"] },
+          "url": { "type": "string" },
+          "file": { "type": "string" },
+          "by": { "type": "string" },
+          "date": { "type": "string" }
+        }
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "description": "Per field. low never renders in the brand book body.",
+      "additionalProperties": { "$ref": "#/$defs/confidence" }
+    },
+    "open_points": { "type": "array", "items": { "type": "string" } },
+    "distinctive_assets": { "type": "array", "items": { "type": "object", "required": ["name", "description"], "properties": { "name": { "type": "string" }, "description": { "type": "string" } } }, "maxItems": 2 },
+    "imagery": { "type": "string" },
+    "logo": {
+      "type": "object",
+      "properties": {
+        "primary": { "type": "string" },
+        "on_dark": { "type": "string" },
+        "clear_space": { "type": "string" },
+        "min_size_px": { "type": "integer", "minimum": 1 }
+      }
+    }
+  },
+  "additionalProperties": true,
+  "$defs": { "confidence": { "enum": ["confirmed", "high", "medium", "low"] } }
+}

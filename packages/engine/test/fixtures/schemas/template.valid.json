@@ -1,0 +1,21 @@
+{
+  "id": "social-post",
+  "name": "Social post",
+  "export": "png",
+  "formats": [
+    {
+      "id": "1:1",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "slots": [
+    {
+      "id": "headline",
+      "type": "text",
+      "required": true,
+      "max_chars": 60,
+      "max_lines": 3
+    }
+  ]
+}

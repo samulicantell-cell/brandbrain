@@ -1,0 +1,9 @@
+{
+  "color": {
+    "a": {
+      "$type": "colour",
+      "$value": "#112233"
+    }
+  },
+  "typography": {}
+}
