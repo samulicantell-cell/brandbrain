@@ -1,0 +1,14 @@
+{
+  "id": "legal-ad-label-fi",
+  "lang": "fi",
+  "texts": {
+    "headline": "Lämmin kylmän jälkeen",
+    "cta": "Katso mallisto"
+  },
+  "expect": [
+    "legal.ad-label"
+  ],
+  "flags": {
+    "paid": true
+  }
+}

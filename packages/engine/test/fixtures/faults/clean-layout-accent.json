@@ -1,0 +1,73 @@
+{
+  "id": "clean-layout-accent",
+  "lang": "en",
+  "texts": {
+    "cta": "See how"
+  },
+  "expect": [],
+  "layout": {
+    "width": 1080,
+    "height": 1080,
+    "pages": 1,
+    "colors": [
+      "rgb(86, 70, 223)",
+      "rgb(250, 250, 247)",
+      "rgb(237, 237, 239)"
+    ],
+    "slots": [
+      {
+        "slot": "cta",
+        "kind": "cta",
+        "tag": "h1",
+        "text": "See how",
+        "lines": 1,
+        "lastLineWords": 3,
+        "overflow": false,
+        "box": {
+          "x": 72,
+          "y": 900,
+          "w": 200,
+          "h": 56
+        },
+        "page": 1,
+        "fontFamily": "Inter, system-ui, sans-serif",
+        "fontSize": 26,
+        "lineHeight": 32,
+        "fontWeight": 600,
+        "color": "rgb(250, 250, 247)",
+        "background": "rgb(86, 70, 223)"
+      },
+      {
+        "slot": "logo",
+        "kind": "logo",
+        "tag": "div",
+        "text": "",
+        "lines": 0,
+        "lastLineWords": 0,
+        "overflow": false,
+        "box": {
+          "x": 72,
+          "y": 72,
+          "w": 120,
+          "h": 48
+        },
+        "page": 1,
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "lineHeight": 16,
+        "fontWeight": 600,
+        "color": "rgb(20, 20, 19)",
+        "background": "rgb(237, 237, 239)",
+        "image": {
+          "naturalW": 28,
+          "naturalH": 28,
+          "renderedW": 48,
+          "renderedH": 48,
+          "kind": "file",
+          "alt": "BrandBrain",
+          "on": "light"
+        }
+      }
+    ]
+  }
+}

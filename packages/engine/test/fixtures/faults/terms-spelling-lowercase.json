@@ -1,0 +1,10 @@
+{
+  "id": "terms-spelling-lowercase",
+  "lang": "en",
+  "texts": {
+    "body": "With brandbrain, every number has a source"
+  },
+  "expect": [
+    "terms.spelling"
+  ]
+}

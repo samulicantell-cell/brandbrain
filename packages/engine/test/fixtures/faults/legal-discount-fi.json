@@ -1,0 +1,10 @@
+{
+  "id": "legal-discount-fi",
+  "lang": "fi",
+  "texts": {
+    "headline": "Tarjous: -20 % kaikista malleista"
+  },
+  "expect": [
+    "legal.lowest-price"
+  ]
+}

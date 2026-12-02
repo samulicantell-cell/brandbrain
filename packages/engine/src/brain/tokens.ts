@@ -99,7 +99,12 @@ export function fontFamilies(tokens: Record<string, unknown>): { heading: string
   };
   const heading = fam("typography.heading");
   const body = fam("typography.body");
+  // `all` = the primary family of every fontFamily token; fallbacks are not brand fonts
   const all = new Set<string>();
-  for (const t of r.values()) if (t.type === "fontFamily") for (const f of Array.isArray(t.value) ? (t.value as string[]) : [String(t.value)]) all.add(f);
+  for (const t of r.values()) {
+    if (t.type !== "fontFamily") continue;
+    const first = Array.isArray(t.value) ? (t.value as string[])[0] : String(t.value);
+    if (first) all.add(first);
+  }
   return { heading, body, all: [...all] };
 }

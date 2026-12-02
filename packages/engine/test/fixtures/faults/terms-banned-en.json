@@ -1,0 +1,10 @@
+{
+  "id": "terms-banned-en",
+  "lang": "en",
+  "texts": {
+    "headline": "A revolutionary way to keep your brand"
+  },
+  "expect": [
+    "terms.banned"
+  ]
+}

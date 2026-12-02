@@ -4,6 +4,6 @@ WORKDIR /app
 COPY . .
 RUN pnpm install --frozen-lockfile
 # Pinned fonts for deterministic rendering
-COPY apps/worker/fonts /usr/local/share/fonts/brandbrain
+COPY packages/engine/fonts /usr/local/share/fonts/brandbrain
 RUN fc-cache -f
 CMD ["pnpm", "-F", "worker", "start"]

@@ -1,0 +1,12 @@
+.bb-sheet { padding: var(--bb-safe-top) var(--bb-safe-right) var(--bb-safe-bottom) var(--bb-safe-left); background: var(--bb-color-role-background); color: var(--bb-color-role-text); display: flex; flex-direction: column; justify-content: space-between; }
+.logo { height: 4.4vw; display: flex; align-items: center; }
+.cover-title { font: 600 7vw/1.08 var(--bb-typography-heading); letter-spacing: -0.02em; max-height: calc(3 * 1.08 * 7vw); overflow: hidden; overflow-wrap: anywhere; hyphens: manual; }
+.index { font: 500 12vw/1 var(--bb-typography-heading); color: var(--bb-color-role-accent); letter-spacing: -0.03em; }
+.claim-title { font: 600 5.6vw/1.1 var(--bb-typography-heading); letter-spacing: -0.015em; max-height: calc(2 * 1.1 * 5.6vw); overflow: hidden; overflow-wrap: anywhere; hyphens: manual; margin-bottom: 2.4vw; }
+.claim-body { font: 400 3vw/1.35 var(--bb-typography-body); max-height: calc(4 * 1.35 * 3vw); overflow: hidden; overflow-wrap: anywhere; }
+.claim .body { display: flex; flex-direction: column; }
+.closing-title { font: 600 6vw/1.1 var(--bb-typography-heading); letter-spacing: -0.015em; max-height: calc(2 * 1.1 * 6vw); overflow: hidden; overflow-wrap: anywhere; }
+.cta { font: 600 2.6vw/1.2 var(--bb-typography-body); color: var(--bb-color-derived-on-action); background: var(--bb-color-role-action); align-self: flex-start; padding: 1.3vw 2.4vw; border-radius: var(--bb-radius-button); white-space: nowrap; max-height: 5.8vw; overflow: hidden; }
+.pager { font: 500 2.2vw/1 var(--bb-typography-body); letter-spacing: 0.06em; }
+.claim { justify-content: flex-start; gap: 3vw; }
+.claim .pager { margin-top: auto; }

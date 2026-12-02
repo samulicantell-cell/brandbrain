@@ -1,0 +1,10 @@
+{
+  "id": "claims-superlative-en",
+  "lang": "en",
+  "texts": {
+    "headline": "The best brand tool in the world"
+  },
+  "expect": [
+    "claims.unsourced"
+  ]
+}

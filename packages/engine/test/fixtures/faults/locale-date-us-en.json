@@ -1,0 +1,10 @@
+{
+  "id": "locale-date-us-en",
+  "lang": "en",
+  "texts": {
+    "body": "Launch on 12/02/2026 in Posio"
+  },
+  "expect": [
+    "locale.date"
+  ]
+}

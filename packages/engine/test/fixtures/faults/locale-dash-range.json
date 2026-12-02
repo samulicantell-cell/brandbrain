@@ -1,0 +1,10 @@
+{
+  "id": "locale-dash-range",
+  "lang": "fi",
+  "texts": {
+    "body": "Avoinna 8-16 arkisin"
+  },
+  "expect": [
+    "locale.dash"
+  ]
+}

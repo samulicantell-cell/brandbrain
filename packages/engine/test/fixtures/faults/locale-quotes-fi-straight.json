@@ -1,0 +1,10 @@
+{
+  "id": "locale-quotes-fi-straight",
+  "lang": "fi",
+  "texts": {
+    "headline": "Sanomme \"lämmin kylmän jälkeen\""
+  },
+  "expect": [
+    "locale.quotes"
+  ]
+}

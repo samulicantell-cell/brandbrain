@@ -1,0 +1,4 @@
+.pager-sheet { background: var(--bb-color-role-text); color: var(--bb-color-role-background); }
+.contact { border-color: var(--bb-color-role-background); }
+.benefit { border-color: var(--bb-color-role-background); }
+.benefit::before { color: var(--bb-color-role-background); }

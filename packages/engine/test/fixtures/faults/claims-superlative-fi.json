@@ -1,0 +1,10 @@
+{
+  "id": "claims-superlative-fi",
+  "lang": "fi",
+  "texts": {
+    "headline": "Markkinoiden paras brändityökalu"
+  },
+  "expect": [
+    "claims.unsourced"
+  ]
+}

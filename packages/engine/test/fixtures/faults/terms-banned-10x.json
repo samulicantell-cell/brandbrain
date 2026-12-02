@@ -1,0 +1,10 @@
+{
+  "id": "terms-banned-10x",
+  "lang": "en",
+  "texts": {
+    "cta": "10x your content"
+  },
+  "expect": [
+    "terms.banned"
+  ]
+}

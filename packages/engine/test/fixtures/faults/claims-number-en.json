@@ -1,0 +1,10 @@
+{
+  "id": "claims-number-en",
+  "lang": "en",
+  "texts": {
+    "headline": "Trusted by 400 Nordic brands"
+  },
+  "expect": [
+    "claims.unsourced"
+  ]
+}

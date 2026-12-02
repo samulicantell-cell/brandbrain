@@ -19,3 +19,10 @@ provider, not a live model, and must be re-run with a key before they count.
 Brand fonts (Inter, Fraunces, DM Sans, Antonio, Instrument Serif) are SIL OFL 1.1, not MIT/Apache/BSD/ISC.
 OFL permits bundling and embedding; it is listed in THIRD_PARTY.md. Confirm this is acceptable (no alternative exists:
 the fonts are the brands' own choices).
+
+## Phase 2 · `tests/checker/faults/` is human-owned and empty
+The spec puts the seeded-fault suite (≥ 60 cases) under `tests/checker/faults/`, which the hook marks read-only for the
+agent. The agent's seeded suite lives in `packages/engine/test/fixtures/faults/` (62 fault cases + 20 clean cases); the
+checker test reads both folders, the human-owned one first. Move or copy the agent suite with
+`git mv packages/engine/test/fixtures/faults tests/checker/faults` if it should become the canonical one.
+Recall / false-positive thresholds are currently measured against the agent's own suite.

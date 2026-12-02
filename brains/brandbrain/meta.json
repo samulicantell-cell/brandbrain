@@ -1,0 +1,13 @@
+{
+  "name": "brandbrain",
+  "display_name": "BrandBrain",
+  "domain": "brandbrain.dev",
+  "fictional": false,
+  "languages": ["en", "fi", "sv"],
+  "status": "draft",
+  "version": 0,
+  "sources": [{ "kind": "handwritten", "by": "team", "date": "2026-12-02" }],
+  "confidence": { "colors": "confirmed", "typography": "confirmed", "voice": "confirmed", "claims": "confirmed", "logo": "confirmed", "rules": "confirmed" },
+  "logo": { "primary": "assets/logo.svg", "clear_space": "1x mark height", "min_size_px": 20 },
+  "open_points": []
+}

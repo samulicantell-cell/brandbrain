@@ -1,0 +1,10 @@
+{
+  "id": "locale-hyphenation-fi",
+  "lang": "fi",
+  "texts": {
+    "headline": "Saunatekstiilikokoelmamme talviuimareille"
+  },
+  "expect": [
+    "locale.hyphenation"
+  ]
+}

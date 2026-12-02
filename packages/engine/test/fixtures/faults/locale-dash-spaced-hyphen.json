@@ -1,0 +1,10 @@
+{
+  "id": "locale-dash-spaced-hyphen",
+  "lang": "en",
+  "texts": {
+    "body": "Wool - washed in lake water"
+  },
+  "expect": [
+    "locale.dash"
+  ]
+}

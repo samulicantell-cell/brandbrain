@@ -33,7 +33,7 @@
       "id": 2,
       "name": "templates-renderer-checker",
       "spec": "specs/02-templates-renderer-checker.md",
-      "passes": false,
+      "passes": true,
       "thresholds": {
         "overflow": 0,
         "determinism_pixel_diff": 0,

@@ -1,0 +1,16 @@
+{
+  "id": "linkedin-carousel",
+  "name": "LinkedIn carousel",
+  "description": "Cover, three to six claim pages and a closing page, exported as a PDF document.",
+  "export": "pdf",
+  "formats": [
+    { "id": "4:5", "width": 1080, "height": 1350, "pages": { "min": 5, "max": 8 }, "safe_zone": { "top": 80, "bottom": 80, "left": 80, "right": 80 } }
+  ],
+  "slots": [
+    { "id": "cover", "type": "text", "required": true, "max_chars": 80, "max_lines": 3 },
+    { "id": "claims", "type": "list", "required": true, "min_items": 3, "max_items": 6, "max_chars": 160, "per_page": true, "description": "Pages: { title ≤ 60 chars, body ≤ 160 chars }" },
+    { "id": "closing", "type": "text", "required": true, "max_chars": 80, "max_lines": 2 },
+    { "id": "cta", "type": "text", "required": false, "max_chars": 30, "max_lines": 1 }
+  ],
+  "variants": ["a", "b", "c"]
+}

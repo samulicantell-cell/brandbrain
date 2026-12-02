@@ -1,0 +1,11 @@
+{
+  "id": "multi-quotes-and-percent",
+  "lang": "fi",
+  "texts": {
+    "body": "\"Villaa 80%\" sanoo kutoja"
+  },
+  "expect": [
+    "locale.quotes",
+    "locale.nbsp-unit"
+  ]
+}

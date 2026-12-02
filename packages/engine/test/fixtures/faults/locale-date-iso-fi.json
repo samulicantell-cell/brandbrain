@@ -1,0 +1,10 @@
+{
+  "id": "locale-date-iso-fi",
+  "lang": "fi",
+  "texts": {
+    "body": "Julkaisu 2026-12-02 Posiossa"
+  },
+  "expect": [
+    "locale.date"
+  ]
+}

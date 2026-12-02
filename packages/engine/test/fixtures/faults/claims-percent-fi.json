@@ -1,0 +1,10 @@
+{
+  "id": "claims-percent-fi",
+  "lang": "fi",
+  "texts": {
+    "headline": "Säästä 40 % ajasta"
+  },
+  "expect": [
+    "claims.unsourced"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "locale-thousands-fi",
+  "lang": "fi",
+  "texts": {
+    "body": "Yli 10000 kudottua tuotetta"
+  },
+  "expect": [
+    "locale.thousands"
+  ]
+}

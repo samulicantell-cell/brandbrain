@@ -1,0 +1,10 @@
+{
+  "id": "locale-nbsp-seconds-en",
+  "lang": "en",
+  "texts": {
+    "body": "A brand book in 90 s, then samples"
+  },
+  "expect": [
+    "locale.nbsp-unit"
+  ]
+}

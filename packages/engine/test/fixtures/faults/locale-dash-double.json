@@ -1,0 +1,10 @@
+{
+  "id": "locale-dash-double",
+  "lang": "sv",
+  "texts": {
+    "body": "Ull -- tvättad i sjövatten"
+  },
+  "expect": [
+    "locale.dash"
+  ]
+}

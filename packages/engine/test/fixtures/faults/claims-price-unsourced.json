@@ -1,0 +1,10 @@
+{
+  "id": "claims-price-unsourced",
+  "lang": "en",
+  "texts": {
+    "body": "Only 49 € per month"
+  },
+  "expect": [
+    "claims.unsourced"
+  ]
+}

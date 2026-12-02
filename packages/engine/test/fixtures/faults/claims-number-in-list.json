@@ -1,0 +1,10 @@
+{
+  "id": "claims-number-in-list",
+  "lang": "en",
+  "texts": {
+    "benefits[1]": "Over 2 000 templates"
+  },
+  "expect": [
+    "claims.unsourced"
+  ]
+}

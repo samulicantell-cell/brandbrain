@@ -1,0 +1,10 @@
+{
+  "id": "locale-nbsp-euro",
+  "lang": "fi",
+  "texts": {
+    "body": "Halla Pirtti 89€"
+  },
+  "expect": [
+    "locale.nbsp-unit"
+  ]
+}

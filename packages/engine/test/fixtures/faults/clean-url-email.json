@@ -1,0 +1,8 @@
+{
+  "id": "clean-url-email",
+  "lang": "en",
+  "texts": {
+    "contact": "sales@brandbrain.dev · brandbrain.dev/docs"
+  },
+  "expect": []
+}

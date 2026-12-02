@@ -1,0 +1,10 @@
+{
+  "id": "locale-nbsp-percent-fi",
+  "lang": "fi",
+  "texts": {
+    "body": "Villaa 80% ja pellavaa"
+  },
+  "expect": [
+    "locale.nbsp-unit"
+  ]
+}

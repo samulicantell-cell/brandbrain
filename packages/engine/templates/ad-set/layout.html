@@ -1,0 +1,9 @@
+<div class="ad{{#if image}} has-image{{/if}}">
+  {{#if image}}<div class="image">{{{image}}}</div>{{/if}}
+  <div class="text">
+    <h1 class="headline" data-slot="headline" data-kind="headline">{{headline}}</h1>
+    {{#if support}}<p class="support" data-slot="support" data-kind="body">{{support}}</p>{{/if}}
+    <p class="cta" data-slot="cta" data-kind="cta">{{cta}}</p>
+  </div>
+  <div class="logo" data-slot="logo" data-kind="logo">{{{logo}}}</div>
+</div>

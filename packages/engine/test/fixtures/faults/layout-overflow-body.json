@@ -1,0 +1,74 @@
+{
+  "id": "layout-overflow-body",
+  "lang": "en",
+  "texts": {
+    "support": "Every claim keeps its source"
+  },
+  "expect": [
+    "layout.overflow"
+  ],
+  "layout": {
+    "width": 1080,
+    "height": 1080,
+    "pages": 1,
+    "colors": [
+      "rgb(20, 20, 19)",
+      "rgb(237, 237, 239)"
+    ],
+    "slots": [
+      {
+        "slot": "support",
+        "kind": "body",
+        "tag": "h1",
+        "text": "Your brand, followed everywhere",
+        "lines": 5,
+        "lastLineWords": 3,
+        "overflow": true,
+        "box": {
+          "x": 72,
+          "y": 600,
+          "w": 936,
+          "h": 70
+        },
+        "page": 1,
+        "fontFamily": "Inter, system-ui, sans-serif",
+        "fontSize": 60,
+        "lineHeight": 66,
+        "fontWeight": 600,
+        "color": "rgb(20, 20, 19)",
+        "background": "rgb(237, 237, 239)"
+      },
+      {
+        "slot": "logo",
+        "kind": "logo",
+        "tag": "div",
+        "text": "",
+        "lines": 0,
+        "lastLineWords": 0,
+        "overflow": false,
+        "box": {
+          "x": 72,
+          "y": 72,
+          "w": 120,
+          "h": 48
+        },
+        "page": 1,
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "lineHeight": 16,
+        "fontWeight": 600,
+        "color": "rgb(20, 20, 19)",
+        "background": "rgb(237, 237, 239)",
+        "image": {
+          "naturalW": 28,
+          "naturalH": 28,
+          "renderedW": 48,
+          "renderedH": 48,
+          "kind": "file",
+          "alt": "BrandBrain",
+          "on": "light"
+        }
+      }
+    ]
+  }
+}

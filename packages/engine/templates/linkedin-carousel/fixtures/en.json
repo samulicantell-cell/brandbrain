@@ -1,0 +1,8 @@
+{ "lang": "en", "slots": { "cover": "Why wool works in the cold", "claims": [
+  { "title": "Wool warms even when damp", "body": "The fibre traps air and moves moisture away from the skin." },
+  { "title": "Washed in lake water", "body": "We wash the wool in soft lake water, with no bleach." },
+  { "title": "Made in Posio", "body": "Everything we make is woven in Posio." },
+  { "title": "Delivery in two working days", "body": "Orders leave the weaving hall within two working days." },
+  { "title": "Repair, not replace", "body": "We mend every piece we have woven, for as long as you wear it." },
+  { "title": "One sheep, one blanket", "body": "The wool for one blanket comes from a single Finnish flock." }
+], "closing": "Warm after cold.", "cta": "halla.example" } }

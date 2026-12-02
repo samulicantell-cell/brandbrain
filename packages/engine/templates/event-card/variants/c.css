@@ -1,0 +1,3 @@
+.event { background: var(--bb-color-role-accent); color: var(--bb-color-derived-on-accent); }
+.type { color: var(--bb-color-derived-on-accent); }
+.rule { border-color: var(--bb-color-derived-on-accent); }

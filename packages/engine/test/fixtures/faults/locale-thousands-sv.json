@@ -1,0 +1,10 @@
+{
+  "id": "locale-thousands-sv",
+  "lang": "sv",
+  "texts": {
+    "body": "Över 1500000 kronor i omsättning"
+  },
+  "expect": [
+    "locale.thousands"
+  ]
+}

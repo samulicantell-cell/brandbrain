@@ -1,0 +1,13 @@
+{
+  "id": "legal-ai-label-fi",
+  "lang": "fi",
+  "texts": {
+    "headline": "Talven mallisto on täällä"
+  },
+  "expect": [
+    "legal.ai-label"
+  ],
+  "flags": {
+    "aiImage": true
+  }
+}

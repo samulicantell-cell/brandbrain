@@ -1,0 +1,8 @@
+{
+  "id": "clean-fi-quotes",
+  "lang": "fi",
+  "texts": {
+    "body": "Sanomme ”lämmin kylmän jälkeen” ja tarkoitamme sitä"
+  },
+  "expect": []
+}

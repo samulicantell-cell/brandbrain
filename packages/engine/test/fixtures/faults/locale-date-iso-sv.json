@@ -1,0 +1,10 @@
+{
+  "id": "locale-date-iso-sv",
+  "lang": "sv",
+  "texts": {
+    "body": "Lansering 2026-12-02 i Posio"
+  },
+  "expect": [
+    "locale.date"
+  ]
+}

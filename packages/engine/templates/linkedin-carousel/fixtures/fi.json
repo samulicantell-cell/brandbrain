@@ -1,0 +1,5 @@
+{ "lang": "fi", "slots": { "cover": "Miksi villa toimii kylmässä", "claims": [
+  { "title": "Villa lämmittää kosteanakin", "body": "Kuidun rakenne pitää ilmaa ja siirtää kosteutta pois iholta." },
+  { "title": "Pesu järvivedessä", "body": "Pesemme villan pehmeällä järvivedellä ilman valkaisua." },
+  { "title": "Tehty Posiossa", "body": "Kaikki tuotteemme kudotaan Posiossa." }
+], "closing": "Lämmin kylmän jälkeen.", "cta": "halla.example" } }

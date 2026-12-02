@@ -1,0 +1,6 @@
+/* c: centred, accent ground */
+.post { background: var(--bb-color-role-accent); color: var(--bb-color-derived-on-accent); justify-content: center; align-items: center; text-align: center; }
+.text { align-items: center; }
+.keyword { color: var(--bb-color-derived-on-accent); }
+.cta { align-self: center; background: var(--bb-color-derived-on-accent); color: var(--bb-color-role-accent); }
+.post:not(.has-image) .logo { left: 50%; transform: translateX(-50%); }

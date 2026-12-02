@@ -1,0 +1,6 @@
+{ "lang": "sv", "slots": { "cover": "Därför fungerar ull i kylan", "claims": [
+  { "title": "Ull värmer även fuktig", "body": "Fiberns struktur håller luft och för bort fukt från huden." },
+  { "title": "Tvättad i sjövatten", "body": "Vi tvättar ullen i mjukt sjövatten utan blekning." },
+  { "title": "Vävd i Posio", "body": "Allt vi gör vävs i Posio." },
+  { "title": "Håller i åratal", "body": "Lagas, inte slängs. Vi lagar varje plagg vi har vävt." }
+], "closing": "Varm efter kyla.", "cta": "halla.example" } }
