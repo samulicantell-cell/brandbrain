@@ -98,7 +98,7 @@
       "id": 6,
       "name": "mcp-export",
       "spec": "specs/06-mcp-export.md",
-      "passes": false,
+      "passes": true,
       "checks": [
         "pnpm -F mcp test conformance",
         "scripts/lint-skill.ts out/halla-skill/SKILL.md",

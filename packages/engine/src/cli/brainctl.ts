@@ -30,7 +30,7 @@ function writeFolder(dir: string, files: Map<string, Uint8Array>) {
 
 async function main() {
   if (!cmd || flag("--help")) {
-    console.log("usage: brainctl import|publish|export|validate <path> [--ci] [--out dir] [--version n] [--to file]");
+    console.log("usage: brainctl import|publish|export|skill|validate <path> [--ci] [--out dir] [--version n] [--to file|dir]");
     process.exit(cmd ? 0 : 2);
   }
   const target = positional[0];
@@ -69,6 +69,15 @@ async function main() {
     } finally {
       await stores.close();
     }
+    return;
+  }
+  if (cmd === "skill") {
+    // brainctl skill <folder> [--to dir]: write the Agent Skills bundle (SKILL.md + references/ + assets/)
+    const { skillBundleFiles } = await import("../brain/skill.ts");
+    const brain = loadBrain(resolve(target));
+    const to = opt("--to") ?? join("out", `${brain.slug}-skill`);
+    writeFolder(to, skillBundleFiles(brain));
+    console.log(`✓ skill bundle for ${brain.slug} → ${to}`);
     return;
   }
   if (cmd === "export") {

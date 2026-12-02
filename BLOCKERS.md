@@ -38,3 +38,8 @@ model roles skipped (claims therefore come only from the "model pass filters" te
 with a fixture model). Once the **brandbrain** environment has network access and `ANTHROPIC_API_KEY`: run
 `pnpm snapshot:golden`, add `truth.json` (logo file, primary hex, heading/body fonts) next to each snapshot, then
 `LLM_PROVIDER=anthropic node scripts/run-golden.ts && scripts/check-thresholds.ts 4` to re-measure against group A.
+
+## Phase 6 · Manual Claude connector test needs a deployed host
+`docs/mcp-claude.md` describes the manual test (custom connector added without sign-in, screenshots). The agent cannot
+deploy or sign in to claude.ai; a human runs it against a deployed BrandBrain host and saves the screenshots under
+`docs/screenshots/`. The automated conformance and load tests cover everything the server does.
