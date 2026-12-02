@@ -59,25 +59,29 @@ function svgDims(svg: string): { w: number; h: number } | null {
 }
 
 /** Image slot → <img>. "placeholder" renders a deterministic token-coloured SVG; a brain asset path renders that file. */
-export function imageSnippet(value: unknown, alt: string | undefined, brain: Brain, seed: string): string {
+export function imageSnippet(value: unknown, alt: string | undefined, brain: Brain, seed: string, crop?: string): string {
   const roles = colorRoles(brain.tokens);
   const altAttr = alt == null ? "" : ` alt="${escapeHtml(alt)}"`;
+  const pos = crop === "top" ? "50% 0%" : crop === "bottom" ? "50% 100%" : "50% 50%";
+  const style = crop ? ` style="object-position:${pos}"` : "";
   if (typeof value === "string" && value !== "placeholder" && brain.files.has(value)) {
     const bytes = brain.files.get(value)!;
     const mime = value.endsWith(".svg") ? "image/svg+xml" : value.endsWith(".png") ? "image/png" : "image/jpeg";
-    return `<img class="bb-image" src="data:${mime};base64,${Buffer.from(bytes).toString("base64")}"${altAttr} data-image="file">`;
+    return `<img class="bb-image" src="data:${mime};base64,${Buffer.from(bytes).toString("base64")}"${altAttr}${style} data-image="file">`;
   }
-  if (typeof value === "string" && /^data:image\//.test(value)) return `<img class="bb-image" src="${value}"${altAttr} data-image="data">`;
+  if (typeof value === "string" && /^data:image\//.test(value)) return `<img class="bb-image" src="${value}"${altAttr}${style} data-image="data">`;
   const a = roles.accent ?? "#888888";
   const t = roles.text ?? "#000000";
-  const n = [...seed].reduce((s, c) => s + c.charCodeAt(0), 0) % 3;
+  // "placeholder", "placeholder-2", "placeholder-3" pick one of three deterministic shapes
+  const pick = typeof value === "string" && /^placeholder-(\d)$/.test(value) ? Number(value.slice(-1)) - 1 : [...seed].reduce((s, c) => s + c.charCodeAt(0), 0);
+  const n = ((pick % 3) + 3) % 3;
   const shapes = [
     `<circle cx="640" cy="420" r="300" fill="${a}"/>`,
     `<rect x="240" y="180" width="800" height="480" rx="120" fill="${a}"/>`,
     `<path d="M0 760 C 320 420 640 920 1280 360 V 840 H 0 Z" fill="${a}"/>`,
   ][n];
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 840"><rect width="1280" height="840" fill="${t}" opacity="0.08"/>${shapes}</svg>`;
-  return `<img class="bb-placeholder" src="data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}"${altAttr} data-image="placeholder">`;
+  return `<img class="bb-placeholder" src="data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}"${altAttr}${style} data-image="placeholder">`;
 }
 
 /** Full HTML document for one render. Pure function of its inputs (no dates, no randomness). */
@@ -100,7 +104,7 @@ export function buildHtml(input: BuildInput): BuiltHtml {
   const groundIsDark = variant === "b" ? luminanceIsDark(roles.text ?? "#000") : variant === "c" ? luminanceIsDark(roles.accent ?? "#000") : luminanceIsDark(roles.background ?? "#fff");
   const data: Record<string, unknown> = { ...input.slots, logo: logoSnippet(brain, groundIsDark) };
   for (const slot of template.def.slots) {
-    if (slot.type === "image" && input.slots[slot.id]) data[slot.id] = imageSnippet(input.slots[slot.id], input.slots[`${slot.id}_alt`] as string | undefined, brain, slot.id);
+    if (slot.type === "image" && input.slots[slot.id]) data[slot.id] = imageSnippet(input.slots[slot.id], input.slots[`${slot.id}_alt`] as string | undefined, brain, slot.id, input.slots[`${slot.id}_crop`] as string | undefined);
     if (slot.type === "list" && slot.id === "logos" && Array.isArray(input.slots[slot.id]))
       data[slot.id] = (input.slots[slot.id] as unknown[]).map((v, i) => imageSnippet(v, `Logo ${i + 1}`, brain, `logo${i}`));
   }

@@ -18,3 +18,6 @@ a { color: inherit; text-decoration: none; }
 a:hover { color: var(--accent); }
 .lbl { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.dots { background-color: #F6F6F7; background-image: radial-gradient(#D2D2D6 1.2px, transparent 1.3px); background-size: 26px 26px; }
+.frame { background: #fff; border-radius: 28px; overflow: hidden; }

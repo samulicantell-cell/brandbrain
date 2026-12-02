@@ -131,6 +131,6 @@ export function validateSlots(t: Template, slots: SlotValues): SlotError[] {
     }
     if (typeof v === "string" && s.max_chars && cnt(v) > s.max_chars) errors.push({ slot: s.id, message: `${cnt(v)} chars > ${s.max_chars}` });
   }
-  for (const k of Object.keys(slots)) if (!t.def.slots.some((s) => s.id === k) && !k.endsWith("_alt")) errors.push({ slot: k, message: "unknown slot" });
+  for (const k of Object.keys(slots)) if (!t.def.slots.some((s) => s.id === k) && !k.endsWith("_alt") && !k.endsWith("_crop")) errors.push({ slot: k, message: "unknown slot" });
   return errors;
 }

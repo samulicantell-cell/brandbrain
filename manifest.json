@@ -52,7 +52,7 @@
       "id": 3,
       "name": "studio",
       "spec": "specs/03-studio.md",
-      "passes": false,
+      "passes": true,
       "checks": [
         "pnpm -F web e2e studio",
         "pnpm -F web axe studio"

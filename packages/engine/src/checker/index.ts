@@ -22,12 +22,12 @@ export function slotTexts(slots: SlotValues): Record<string, string> {
   const out: Record<string, string> = {};
   for (const [k, v] of Object.entries(slots)) {
     if (typeof v === "string") {
-      if (k.endsWith("_alt") || v === "placeholder" || v.startsWith("data:") || /^assets\//.test(v)) continue;
+      if (k.endsWith("_alt") || k.endsWith("_crop") || v.startsWith("placeholder") || v.startsWith("data:") || /^assets\//.test(v)) continue;
       out[k] = v;
     } else if (Array.isArray(v)) {
       v.forEach((item, i) => {
         if (typeof item === "string") {
-          if (item !== "placeholder") out[`${k}[${i}]`] = item;
+          if (!item.startsWith("placeholder")) out[`${k}[${i}]`] = item;
         } else if (item && typeof item === "object") for (const [kk, vv] of Object.entries(item as Record<string, unknown>)) if (typeof vv === "string") out[`${k}[${i}].${kk}`] = vv;
       });
     }

@@ -26,3 +26,7 @@ agent. The agent's seeded suite lives in `packages/engine/test/fixtures/faults/`
 checker test reads both folders, the human-owned one first. Move or copy the agent suite with
 `git mv packages/engine/test/fixtures/faults tests/checker/faults` if it should become the canonical one.
 Recall / false-positive thresholds are currently measured against the agent's own suite.
+
+## Phase 3 · axe-core is MPL-2.0
+The spec requires "axe: 0 serious violations". axe-core and @axe-core/playwright are MPL-2.0 (weak copyleft), not in the
+MIT/Apache/BSD/ISC list. They are dev dependencies only (never shipped). Confirm, or name an alternative engine.
