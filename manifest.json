@@ -121,7 +121,7 @@
       "id": 8,
       "name": "polish",
       "spec": "specs/08-polish.md",
-      "passes": false,
+      "passes": true,
       "checks": [
         "pnpm -F web axe all",
         "pnpm -F web lhci all",

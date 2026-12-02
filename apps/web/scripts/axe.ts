@@ -33,13 +33,14 @@ const VIEWS: Record<string, { path: string; auth?: boolean; setup?: (page: impor
     { path: "/b/__halla__/chatgpt" },
   ],
 };
+VIEWS.build = [{ path: "/build/__build__" }];
 const views = target === "all" ? Object.values(VIEWS).flat() : (VIEWS[target] ?? []);
 if (!views.length) {
   console.error(`unknown view set ${target}`);
   process.exit(2);
 }
 
-const server = spawn("pnpm", ["dev"], { env: { ...process.env, PORT: String(PORT), BB_STORAGE: "dev", BB_DATA_DIR: `${process.cwd()}/.data/axe`, PG_SOCKET_PORT: String(PORT + 2000), LLM_PROVIDER: process.env.LLM_PROVIDER ?? "fixture" }, stdio: ["ignore", "ignore", "inherit"], detached: true });
+const server = spawn("pnpm", ["dev"], { env: { ...process.env, PORT: String(PORT), BB_STORAGE: "dev", BB_DATA_DIR: `${process.cwd()}/.data/axe`, PG_SOCKET_PORT: String(PORT + 2000), LLM_PROVIDER: process.env.LLM_PROVIDER ?? "fixture", BB_ALLOW_LOCALHOST: "1" }, stdio: ["ignore", "ignore", "inherit"], detached: true });
 const stop = () => { try { process.kill(-server.pid!, "SIGTERM"); } catch {} };
 process.on("exit", stop);
 for (let i = 0; i < 120; i++) {
@@ -56,8 +57,22 @@ const page = await ctx.newPage();
 let failed = 0;
 const brains = (await (await fetch(`${BASE}/api/brains`)).json()) as { id: string; slug: string }[];
 const halla = brains.find((b) => b.slug === "halla")?.id ?? "";
+// a build in progress for the build view: a local fixture site is served and crawled (BB_ALLOW_LOCALHOST)
+let buildId = "";
+if (views.some((v) => v.path.includes("__build__"))) {
+  const { createServer } = await import("node:http");
+  const { readFileSync, existsSync } = await import("node:fs");
+  const { join, resolve } = await import("node:path");
+  const SITE = resolve(process.cwd(), "../../packages/engine/test/fixtures/sites/nordic-saas");
+  const site = createServer((req, res) => { const p = (req.url ?? "/").split("?")[0]!; const f = join(SITE, p === "/" ? "index.html" : p.slice(1)); if (!existsSync(f)) { res.writeHead(404); res.end(); return; } res.writeHead(200, { "content-type": f.endsWith(".css") ? "text/css" : f.endsWith(".svg") ? "image/svg+xml" : f.endsWith(".txt") ? "text/plain" : "text/html; charset=utf-8" }); res.end(readFileSync(f)); });
+  await new Promise<void>((r) => site.listen(0, "127.0.0.1", r));
+  const sp = (site.address() as { port: number }).port;
+  const res = await fetch(`${BASE}/api/builds`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ url: `http://127.0.0.1:${sp}/` }) });
+  buildId = ((await res.json()) as { buildId?: string }).buildId ?? "";
+  process.on("exit", () => site.close());
+}
 for (const v of views) {
-  v.path = v.path.replace("__halla__", halla);
+  v.path = v.path.replace("__halla__", halla).replace("__build__", buildId);
   if (v.auth) {
     const res = await fetch(`${BASE}/api/auth/magic`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: "axe@example.com" }) });
     const { link } = (await res.json()) as { link: string };
