@@ -17,6 +17,7 @@ const VIEWS: Record<string, { path: string; auth?: boolean; setup?: (page: impor
   studio: [
     { path: "/login" },
     { path: "/studio", auth: true, setup: async (page) => {
+      await page.getByTestId("brain-halla").waitFor();
       await page.getByTestId("brain-halla").click();
       await page.getByTestId("template-social-post").click();
       await page.getByTestId("brief").fill("Talven mallisto on kudottu Posiossa. Villa tulee suomalaisilta lampailta.");
@@ -26,7 +27,11 @@ const VIEWS: Record<string, { path: string; auth?: boolean; setup?: (page: impor
       await page.getByTestId("generate").isEnabled();
     } },
   ],
-  brandbook: [{ path: "/" }],
+  brandbook: [
+    { path: "/" },
+    { path: "/b/__halla__" },
+    { path: "/b/__halla__/chatgpt" },
+  ],
 };
 const views = target === "all" ? Object.values(VIEWS).flat() : (VIEWS[target] ?? []);
 if (!views.length) {
@@ -49,7 +54,10 @@ const browser = await chromium.launch();
 const ctx = await browser.newContext({ baseURL: BASE });
 const page = await ctx.newPage();
 let failed = 0;
+const brains = (await (await fetch(`${BASE}/api/brains`)).json()) as { id: string; slug: string }[];
+const halla = brains.find((b) => b.slug === "halla")?.id ?? "";
 for (const v of views) {
+  v.path = v.path.replace("__halla__", halla);
   if (v.auth) {
     const res = await fetch(`${BASE}/api/auth/magic`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: "axe@example.com" }) });
     const { link } = (await res.json()) as { link: string };

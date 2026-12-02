@@ -3,8 +3,7 @@
  * Dev: connects to the web process's PGlite over PG_SOCKET_URL (default postgres://postgres@127.0.0.1:5433/postgres).
  * Prod: Postgres + S3 via BB_STORAGE=prod.
  */
-import { createStores, type Stores } from "engine";
-import { handlers } from "./handlers.ts";
+import { createStores, handlers, runJob, type Stores } from "engine";
 
 const POLL_MS = Number(process.env.WORKER_POLL_MS ?? "1000");
 
@@ -26,17 +25,7 @@ async function connect(): Promise<Stores> {
 }
 
 export async function runOnce(stores: Stores): Promise<boolean> {
-  const job = await stores.brains.claimJob(Object.keys(handlers));
-  if (!job) return false;
-  const handler = handlers[job.kind];
-  try {
-    if (!handler) throw new Error(`no handler for ${job.kind}`);
-    const result = await handler(job.payload, stores);
-    await stores.brains.finishJob(job.id, result);
-  } catch (e) {
-    await stores.brains.finishJob(job.id, null, (e as Error).message);
-  }
-  return true;
+  return runJob(stores);
 }
 
 async function main() {

@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { createServer } from "node:http";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { LlmGateway, closeBrowser, createStores, extract, validateBrain } from "../packages/engine/src/index.ts";
+import { LlmGateway, closeBrowser, createStores, extract, publish, loadPublished, renderSamples, validateBrain } from "../packages/engine/src/index.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const GOLDEN = join(ROOT, "tests/golden/sites");
@@ -73,6 +73,8 @@ let claimsSourced = 0;
 const teaser: number[] = [];
 const draft: number[] = [];
 const costs: number[] = [];
+const pageTimes: number[] = [];
+let sampleBlocks = 0;
 const rows: string[] = [];
 for (const site of list) {
   const s = await serve(site);
@@ -88,6 +90,12 @@ for (const site of list) {
       if (c.source_url) claimsSourced++;
     }
     const v = validateBrain(r.brain);
+    // brand book page = draft + three checked samples (with and without the brain)
+    const pub = await publish(r.brain, stores);
+    const published = await loadPublished(pub.id, stores, pub.version);
+    const samples = await renderSamples(published, stores, `golden-${site.id}`, published.meta.languages[0] ?? "en");
+    sampleBlocks += samples.reduce((n, x) => n + x.withBrain.blocks, 0);
+    pageTimes.push((Date.now() - t0) / 1000);
     const truthFile = join(site.dir, "truth.json");
     let acc = "no truth";
     if (existsSync(truthFile)) {
@@ -107,7 +115,7 @@ for (const site of list) {
       mkdirSync(dirname(join(dir, path)), { recursive: true });
       writeFileSync(join(dir, path), bytes);
     }
-    rows.push(`${site.kind === "golden" ? "G" : "S"} ${site.id.padEnd(24)} pages ${String(r.crawl.pages.length).padStart(2)} teaser ${r.teaser.elapsedMs}ms draft ${Date.now() - t0}ms claims ${r.brain.claims.length} ${acc} ${v.ok ? "valid" : `INVALID: ${v.errors[0]}`}${r.model?.errors.length ? ` model: ${r.model.errors.length} role(s) failed` : ""}`);
+    rows.push(`${site.kind === "golden" ? "G" : "S"} ${site.id.padEnd(24)} pages ${String(r.crawl.pages.length).padStart(2)} teaser ${r.teaser.elapsedMs}ms page ${Date.now() - t0}ms claims ${r.brain.claims.length} ${acc} ${v.ok ? "valid" : `INVALID: ${v.errors[0]}`}${r.model?.errors.length ? ` model: ${r.model.errors.length} role(s) failed` : ""}`);
   } catch (e) {
     rows.push(`${site.id}: FAILED ${(e as Error).message}`);
   } finally {
@@ -135,5 +143,8 @@ const metrics = {
   measured_at: new Date().toISOString(),
 };
 writeFileSync(file, `${JSON.stringify(metrics, null, 2)}\n`);
-console.log(`metrics → ${file}`);
+const file5 = join(metricsDir, "phase-5.json");
+const prev5 = existsSync(file5) ? (JSON.parse(readFileSync(file5, "utf8")) as Record<string, unknown>) : {};
+writeFileSync(file5, `${JSON.stringify({ ...prev5, page_seconds_p90: Number(p90(pageTimes).toFixed(2)), checker_blocks: sampleBlocks, page_sites: list.length, note: metrics.note, measured_at: new Date().toISOString() }, null, 2)}\n`);
+console.log(`metrics → ${file} and ${file5} (page p90 ${p90(pageTimes).toFixed(2)} s, sample blocks ${sampleBlocks})`);
 if (rows.some((r) => r.includes("FAILED") || r.includes("INVALID"))) process.exit(1);

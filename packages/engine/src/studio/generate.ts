@@ -4,7 +4,7 @@
  */
 import { hardRules } from "../brain/load.ts";
 import type { Brain, Language } from "../brain/types.ts";
-import { check, slotTexts } from "../checker/index.ts";
+import { check, claimCandidates, slotTexts } from "../checker/index.ts";
 import type { CheckReport } from "../checker/types.ts";
 import type { LlmGateway } from "../llm/gateway.ts";
 import { buildHtml } from "../renderer/html.ts";
@@ -101,14 +101,30 @@ export function llmWriter(gateway: LlmGateway): Writer {
  * Deterministic stub Writer: used when no model is available (LLM_PROVIDER=fixture without a recording).
  * It fills slots from the brief text alone so the pipeline, renderer and checker can run; the output is not copy.
  */
+/** A sentence is usable when every number and superlative in it is covered by facts/claims.json. */
+export function sentenceIsSourced(sentence: string, brain: Brain, lang: Language): boolean {
+  const hay = brain.claims.map((c) => `${c.claim} ${c.quote ?? ""} ${(c.numbers ?? []).join(" ")}`.toLowerCase()).join("\n");
+  return claimCandidates(sentence, lang).every((cand) => {
+    if (cand.kind === "number") {
+      const n = cand.value.replace(/[^\d.,]/g, "").replace(",", ".");
+      if (/^(19|20)\d{2}$/.test(n)) return true;
+      return new RegExp(`(^|[^\\d])${n.replace(".", "[.,]")}(?![\\d])`).test(hay);
+    }
+    return hay.includes(cand.value.toLowerCase());
+  });
+}
+
 export const stubWriter: Writer = async ({ brain, template, brief, n }) => {
-  const sentences = brief.text.replace(/\s+/g, " ").split(/(?<=[.!?])\s+/).filter(Boolean);
+  const all = brief.text.replace(/\s+/g, " ").split(/(?<=[.!?])\s+/).filter(Boolean);
+  // never use a number or superlative the brain cannot source
+  const sourced = all.filter((x) => sentenceIsSourced(x, brain, brief.lang));
+  const sentences = sourced.length ? sourced : [brain.meta.display_name];
   const cut = (s: string, max: number) => ([...s].length <= max ? s : `${[...s].slice(0, max - 1).join("").trimEnd()}…`);
   const rules = hardRules(brain.brandMd);
   const out: SlotValues[] = [];
   for (let i = 0; i < n; i++) {
     const slots: SlotValues = {};
-    const lead = sentences[i % sentences.length] ?? brief.text;
+    const lead = sentences[i % sentences.length] ?? brain.meta.display_name;
     for (const s of template.def.slots) {
       if (s.type === "image") continue;
       if (s.type === "list") {
@@ -118,7 +134,7 @@ export const stubWriter: Writer = async ({ brain, template, brief, n }) => {
         continue;
       }
       const max = s.max_chars ?? 200;
-      const v = { headline: cut(lead.replace(/[.!?]$/, ""), max), cover: cut(lead.replace(/[.!?]$/, ""), max), title: cut(lead.replace(/[.!?]$/, ""), max), name: cut(lead.replace(/[.!?]$/, ""), max), quote: cut(lead, max), lead: cut(brief.text, max), support: cut(sentences[1] ?? lead, max), closing: cut(sentences[sentences.length - 1] ?? lead, max), cta: cut(brief.lang === "fi" ? "Lue lisää" : brief.lang === "sv" ? "Läs mer" : "Read more", max), keyword: cut(brain.meta.display_name, max), source: cut(brain.meta.display_name, max), type: cut(brief.channel ?? "Event", max), time: cut(brief.lang === "fi" ? "ma 8.12.2026 klo 10.00" : brief.lang === "sv" ? "må 8.12.2026 kl. 10.00" : "Mon 8 December 2026, 10.00", max), place: cut(brain.meta.display_name, max), contact: cut(brain.meta.domain ?? brain.meta.display_name, max) }[s.id];
+      const v = { headline: cut(lead.replace(/[.!?]$/, ""), max), cover: cut(lead.replace(/[.!?]$/, ""), max), title: cut(lead.replace(/[.!?]$/, ""), max), name: cut(lead.replace(/[.!?]$/, ""), max), quote: cut(lead, max), lead: cut(sentences.join(" "), max), support: cut(sentences[1] ?? lead, max), closing: cut(sentences[sentences.length - 1] ?? lead, max), cta: cut(brief.lang === "fi" ? "Lue lisää" : brief.lang === "sv" ? "Läs mer" : "Read more", max), keyword: cut(brain.meta.display_name, max), source: cut(brain.meta.display_name, max), type: cut(brief.channel ?? "Event", max), time: cut(brief.lang === "fi" ? "ma 8.12.2026 klo 10.00" : brief.lang === "sv" ? "må 8.12.2026 kl. 10.00" : "Mon 8 December 2026, 10.00", max), place: cut(brain.meta.display_name, max), contact: cut(brain.meta.domain ?? brain.meta.display_name, max) }[s.id];
       if (v !== undefined) slots[s.id] = v;
       else if (s.required) slots[s.id] = cut(lead, max);
     }

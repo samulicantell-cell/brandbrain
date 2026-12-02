@@ -81,7 +81,7 @@
       "id": 5,
       "name": "brand-book",
       "spec": "specs/05-brand-book.md",
-      "passes": false,
+      "passes": true,
       "thresholds": {
         "page_seconds_p90": 120,
         "checker_blocks": 0,

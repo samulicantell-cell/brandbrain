@@ -137,7 +137,7 @@ export async function extract(url: string, opts: ExtractOptions = {}): Promise<E
   } else {
     for (const role of ["researcher", "writer", "designer", "checker"]) opts.onProgress?.({ stage: "model", role, status: "skipped", note: "no model" });
   }
-  if (!model || model.errors.length) openPoints.push(model ? `Model pass incomplete (${model.errors.join("; ")}); deterministic values used.` : "Model pass not run: claims, voice and offers need a model or a human.");
+  if (!model || model.errors.length) openPoints.push(model ? `Model pass incomplete (${model.errors.length} of 4 roles failed): claims, voice and offers need a model run or a human; colours, fonts and logo come from the site's own code.` : "Model pass not run: claims, voice and offers need a model or a human.");
 
   const brain = assembleBrain({ cr, det, teaser, roles: roles ?? { background: "#FFFFFF", text: "#111111", accent: "#111111", action: "#111111" }, headingFont: headingFont!, bodyFont: bodyFont ?? headingFont!, model, guidelines, openPoints, opts, brainId });
   const totalMs = Date.now() - t0;

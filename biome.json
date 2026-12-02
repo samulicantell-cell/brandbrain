@@ -1,7 +1,7 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
   "files": {
-    "includes": ["**", "!**/node_modules", "!**/.next", "!**/.data", "!**/out", "!reference", "!brains", "!tests/golden", "!**/fixtures", "!**/*.gen.*"]
+    "includes": ["**", "!**/node_modules", "!**/.next", "!**/.data", "!**/out", "!reference", "!brains", "!tests/golden", "!**/fixtures", "!**/*.gen.*", "!**/.lighthouseci", "!**/test-results"]
   },
   "formatter": { "enabled": true, "indentStyle": "space", "lineWidth": 110 },
   "linter": {

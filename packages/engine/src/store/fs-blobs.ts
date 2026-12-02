@@ -1,4 +1,4 @@
-import { mkdir, readFile, readdir, rm, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, rename, rm, stat, writeFile } from "node:fs/promises";
 import { dirname, join, relative } from "node:path";
 import type { BlobStore } from "./types.ts";
 
@@ -13,10 +13,13 @@ export class FsBlobStore implements BlobStore {
     if (key.includes("..")) throw new Error("invalid key");
     return join(this.root, key);
   }
+  /** Atomic: write to a temp file, then rename, so a concurrent reader never sees a partial file. */
   async put(key: string, data: Uint8Array | string) {
     const p = this.path(key);
     await mkdir(dirname(p), { recursive: true });
-    await writeFile(p, data);
+    const tmp = `${p}.${process.pid}.${Date.now()}.${Math.random().toString(36).slice(2, 8)}.tmp`;
+    await writeFile(tmp, data);
+    await rename(tmp, p);
   }
   async get(key: string) {
     try {

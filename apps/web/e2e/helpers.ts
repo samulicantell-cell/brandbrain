@@ -3,6 +3,7 @@ import type { APIRequestContext, Page } from "@playwright/test";
 /** Magic-link login through the UI (dev mode exposes the link). */
 export async function loginViaUi(page: Page, email: string) {
   await page.goto("/login");
+  await page.locator('[data-testid="login-form"][data-hydrated="true"]').waitFor();
   await page.getByLabel("E-mail").fill(email);
   await page.getByRole("button", { name: "Send the link" }).click();
   await page.getByTestId("magic-link").click();

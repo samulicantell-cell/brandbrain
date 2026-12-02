@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input, Label } from "@/components/ui/field";
 
@@ -7,6 +7,8 @@ export function LoginForm({ next }: { next?: string }) {
   const [email, setEmail] = useState("");
   const [state, setState] = useState<{ sent?: boolean; link?: string; error?: string }>({});
   const [busy, setBusy] = useState(false);
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     setBusy(true);
@@ -35,7 +37,7 @@ export function LoginForm({ next }: { next?: string }) {
     );
   }
   return (
-    <form onSubmit={submit} className="flex flex-col gap-3">
+    <form onSubmit={submit} className="flex flex-col gap-3" data-hydrated={hydrated ? "true" : "false"} data-testid="login-form">
       <Label htmlFor="email">E-mail</Label>
       <Input id="email" name="email" type="email" autoComplete="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@company.fi" />
       {state.error && <p role="alert" className="text-[13px] text-[#8A1C1C]">{state.error}</p>}
