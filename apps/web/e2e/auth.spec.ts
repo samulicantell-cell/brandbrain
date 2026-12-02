@@ -24,7 +24,7 @@ test("magic link: sign in, session persists, link is single-use, logout ends the
 test("expired-link page explains and a bad token never signs in", async ({ page }) => {
   await page.goto("/api/auth/verify?token=notatoken");
   await expect(page).toHaveURL(/login\?error=expired/);
-  await expect(page.getByRole("alert")).toContainText("expired");
+  await expect(page.getByRole("alert").filter({ hasText: /expired/ })).toBeVisible();
 });
 
 test("domain verification by DNS TXT record (stubbed resolver)", async ({ request }) => {
