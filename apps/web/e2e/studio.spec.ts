@@ -18,12 +18,15 @@ test("login → halla → social-post 4:5 → brief → 3 variants → fix a blo
   await expect(page.getByTestId("variant-v1")).toBeEnabled();
   await expect(page.getByTestId("variant-v3")).toBeEnabled();
 
-  // the second sentence carries an unsourced number → variant 2 is blocked
+  // the Writer never uses the unsourced number from the brief; a human edit that adds one is blocked…
   await page.getByTestId("variant-v2").click();
   const report = page.getByTestId("report");
+  await expect(report).toContainText("pass");
+  await page.getByTestId("slot-headline").fill("Säästä 40 % ensimmäisestä tilauksesta");
+  await page.getByTestId("save").click();
   await expect(report).toContainText("claims.unsourced");
   await expect(page.getByTestId("export")).toBeDisabled();
-
+  // …and fixed by the next edit
   await page.getByTestId("slot-headline").fill("Talven mallisto on täällä");
   await page.getByTestId("save").click();
   await expect(report).not.toContainText("claims.unsourced");

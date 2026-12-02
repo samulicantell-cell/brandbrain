@@ -148,9 +148,15 @@ export const handlers: Record<string, JobHandler> = {
           void writeProgress(stores, progress);
         },
       });
-      // one brain per domain: a brain for the same domain built within 7 days is reused by the API before enqueueing
-      const existing = await stores.brains.getBrainBySlug(r.brain.meta.name);
-      if (existing && existing.status === "deleted") throw new Error("this brand was deleted on the owner's request");
+      // one brain per domain: a brain for the same domain built within 7 days is reused by the API before enqueueing.
+      // A slug already taken (older build, or a deletion tombstone) gets a numeric suffix: the deleted data stays gone.
+      let slug = r.brain.meta.name;
+      for (let n = 2; await stores.brains.getBrainBySlug(slug); n++) slug = `${r.brain.meta.name}-${n}`;
+      if (slug !== r.brain.meta.name) {
+        r.brain.meta = { ...r.brain.meta, name: slug };
+        r.brain.slug = slug;
+        r.brain.files.set("meta.json", new TextEncoder().encode(`${JSON.stringify(r.brain.meta, null, 2)}\n`));
+      }
       r.brain.meta = { ...r.brain.meta, verified: false };
       if (p.email) r.brain.meta = { ...r.brain.meta, owner_email: p.email };
       const pub = await publish(r.brain, stores);
