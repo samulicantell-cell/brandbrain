@@ -43,3 +43,8 @@ with a fixture model). Once the **brandbrain** environment has network access an
 `docs/mcp-claude.md` describes the manual test (custom connector added without sign-in, screenshots). The agent cannot
 deploy or sign in to claude.ai; a human runs it against a deployed BrandBrain host and saves the screenshots under
 `docs/screenshots/`. The automated conformance and load tests cover everything the server does.
+
+## Phase 7 · Magic-link e-mail in production
+Links are sent through Resend only when `NODE_ENV=production` and `RESEND_FROM` is set (the key comes from
+`RESEND_API_KEY` or the deployment proxy). Outside production the link is returned by the API (used by the e2e).
+Choose the sender address and confirm the Resend domain before the first deploy.

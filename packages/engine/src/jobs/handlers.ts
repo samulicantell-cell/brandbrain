@@ -155,6 +155,7 @@ export const handlers: Record<string, JobHandler> = {
       if (p.email) r.brain.meta = { ...r.brain.meta, owner_email: p.email };
       const pub = await publish(r.brain, stores);
       await stores.brains.updateBrain(pub.id, { domain: r.brain.meta.domain ?? null, owner_email: p.email ?? null });
+      if (p.email) await stores.brains.db.query("UPDATE accounts SET brains_used = brains_used + 1 WHERE email=$1", [p.email]);
       progress.brainId = pub.id;
       progress.version = pub.version;
       const tS = Date.now();
@@ -189,6 +190,27 @@ export const handlers: Record<string, JobHandler> = {
     if (r.pdf) await stores.blobs.put(`renders/${p.key}.pdf`, r.pdf, "application/pdf");
     const report = check({ brain, lang: p.lang, texts: slotTexts(p.slots), slots: p.slots, template, formatId: p.formatId, layout: r.layout });
     return { pages: r.pngs.length, blocks: report.blocks, warns: report.warns, findings: report.findings.map(({ apply, ...f }) => f) };
+  },
+
+  /**
+   * Owner deletion: the brain row stays as a tombstone (status deleted, no content), versions, builds, Studio runs,
+   * learnings and share/MCP access go; the audit row written at request time is kept.
+   */
+  deletion: async (payload, stores) => {
+    const p = payload as { brainId: string; requestedBy: string; requestedAt: string };
+    const row = await stores.brains.getBrain(p.brainId);
+    if (!row) return { deleted: false, reason: "not found" };
+    const buildId = (row.meta as { build_id?: string }).build_id;
+    await stores.blobs.delete(`brains/${p.brainId}`);
+    if (buildId) await stores.blobs.delete(`builds/${buildId}`);
+    const runs = await stores.brains.db.query<{ id: string }>("SELECT id FROM briefs WHERE brain_id=$1", [p.brainId]);
+    for (const r of runs) await stores.blobs.delete(`studio/${r.id}`);
+    await stores.brains.db.query("DELETE FROM brain_versions WHERE brain_id=$1", [p.brainId]);
+    await stores.brains.db.query("DELETE FROM briefs WHERE brain_id=$1", [p.brainId]);
+    await stores.brains.db.query("DELETE FROM verifications WHERE brain_id=$1", [p.brainId]);
+    await stores.brains.updateBrain(p.brainId, { status: "deleted", display_name: "deleted", domain: null, owner_email: null, verified: false, current_version: 0, meta: { deleted_at: new Date().toISOString() } });
+    await stores.brains.db.query("INSERT INTO audit (id, action, subject, actor) VALUES ($1,'deletion.completed',$2,$3)", [`${p.brainId.slice(0, 20)}-del-${Date.now().toString(36)}`, p.brainId, p.requestedBy]);
+    return { deleted: true, versions: true, builds: Boolean(buildId), studio_runs: runs.length };
   },
 
   /** Import a brain folder from disk (dev/admin use). */

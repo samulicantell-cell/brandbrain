@@ -109,7 +109,7 @@
       "id": 7,
       "name": "accounts-limits",
       "spec": "specs/07-accounts-limits.md",
-      "passes": false,
+      "passes": true,
       "checks": [
         "pnpm -F web e2e auth",
         "pnpm -F web test abuse",

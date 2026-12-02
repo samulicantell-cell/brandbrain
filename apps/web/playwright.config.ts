@@ -19,6 +19,6 @@ export default defineConfig({
     url: `http://127.0.0.1:${PORT}/healthz`,
     reuseExistingServer: Boolean(process.env.E2E_REUSE),
     timeout: 180_000,
-    env: { PORT: String(PORT), BB_STORAGE: "dev", BB_DATA_DIR: DATA_DIR, PG_SOCKET_PORT: String(PORT + 2000), LLM_PROVIDER: process.env.LLM_PROVIDER ?? "fixture", NODE_ENV: "development", BB_ALLOW_LOCALHOST: "1" },
+    env: { PORT: String(PORT), BB_STORAGE: "dev", BB_DATA_DIR: DATA_DIR, PG_SOCKET_PORT: String(PORT + 2000), LLM_PROVIDER: process.env.LLM_PROVIDER ?? "fixture", NODE_ENV: "development", BB_ALLOW_LOCALHOST: "1", BB_DNS_STUB: process.env.BB_DNS_STUB ?? "__auto__" },
   },
 });
