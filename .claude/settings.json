@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make:*)", "Bash(pnpm:*)", "Bash(npm:*)", "Bash(npx:*)", "Bash(node:*)", "Bash(docker:*)", "Bash(docker compose:*)",
+      "Bash(git add:*)", "Bash(git commit:*)", "Bash(git status:*)", "Bash(git diff:*)", "Bash(git log:*)",
+      "Bash(scripts/*)", "Bash(brainctl:*)", "Bash(jq:*)", "Bash(ls:*)", "Bash(cat:*)", "Bash(mkdir:*)", "Bash(cp:*)", "Bash(mv:*)",
+      "Edit", "Write", "Read", "Glob", "Grep", "WebFetch(domain:docs.anthropic.com)", "WebFetch(domain:www.npmjs.com)", "WebFetch(domain:github.com)"
+    ],
+    "deny": [
+      "Bash(git push:*)", "Bash(git push --force:*)", "Bash(git reset --hard:*)", "Bash(rm -rf /*)", "Bash(sudo:*)",
+      "Bash(curl:*-X POST*)", "Edit(SPEC.md)", "Edit(specs/**)", "Edit(tests/golden/**)", "Edit(tests/checker/faults/**)",
+      "Write(SPEC.md)", "Write(specs/**)", "Write(tests/golden/**)", "Write(tests/checker/faults/**)", "Read(.env)", "Read(.env.*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Edit|Write|MultiEdit",
+        "hooks": [ { "type": "command", "command": ".claude/hooks/protect-files.sh" } ] }
+    ],
+    "Stop": [
+      { "matcher": "",
+        "hooks": [ { "type": "command", "command": ".claude/hooks/stop-validate.sh", "timeout": 1800 } ] }
+    ]
+  }
+}

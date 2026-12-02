@@ -1,0 +1,11 @@
+{
+  "name": "halla",
+  "display_name": "Halla",
+  "fictional": true,
+  "languages": ["fi", "sv", "en"],
+  "status": "draft",
+  "version": 0,
+  "sources": [{ "kind": "handwritten", "by": "kit", "date": "2026-12-02" }],
+  "confidence": { "colors": "confirmed", "typography": "confirmed", "voice": "confirmed", "claims": "confirmed", "logo": "low" },
+  "open_points": ["No logo file provided: use a placeholder wordmark in Fraunces until one exists."]
+}

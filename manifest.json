@@ -1,0 +1,27 @@
+{
+  "product": "BrandBrain",
+  "version": "v1",
+  "phases": [
+    { "id": 0, "name": "skeleton", "spec": "specs/00-skeleton.md", "passes": false,
+      "checks": ["make lint", "make typecheck", "make test", "scripts/check-health.sh", "scripts/check-snapshots.sh 25"] },
+    { "id": 1, "name": "brain-format", "spec": "specs/01-brain-format.md", "passes": false,
+      "checks": ["pnpm -F engine test schemas", "brainctl import brains/halla --ci", "brainctl import brains/kulps --ci", "brainctl import brains/adalyon --ci", "scripts/check-roundtrip.sh brains/halla", "scripts/lint-skill.ts brains/halla/SKILL.md"] },
+    { "id": 2, "name": "templates-renderer-checker", "spec": "specs/02-templates-renderer-checker.md", "passes": false,
+      "thresholds": { "overflow": 0, "determinism_pixel_diff": 0, "checker_recall": 0.95, "checker_false_positive": 0.05, "brief_to_variants_seconds_p90": 60 },
+      "checks": ["pnpm -F engine test templates", "pnpm -F engine test renderer", "pnpm -F engine test checker", "scripts/check-thresholds.ts 2"] },
+    { "id": 3, "name": "studio", "spec": "specs/03-studio.md", "passes": false,
+      "checks": ["pnpm -F web e2e studio", "pnpm -F web axe studio"] },
+    { "id": 4, "name": "extraction", "spec": "specs/04-extraction.md", "passes": false,
+      "thresholds": { "logo_colour_font_accuracy": 0.90, "claims_with_source": 1.0, "teaser_seconds_p90": 10, "draft_seconds_p90": 120, "cost_eur_per_brain_max": 2 },
+      "checks": ["pnpm -F engine test extraction", "scripts/run-golden.ts", "scripts/check-thresholds.ts 4", "pnpm -F engine test injection"] },
+    { "id": 5, "name": "brand-book", "spec": "specs/05-brand-book.md", "passes": false,
+      "thresholds": { "page_seconds_p90": 120, "checker_blocks": 0, "lcp_seconds": 2.5 },
+      "checks": ["pnpm -F web e2e brandbook", "pnpm -F web axe brandbook", "pnpm -F web lhci brandbook", "scripts/check-thresholds.ts 5"] },
+    { "id": 6, "name": "mcp-export", "spec": "specs/06-mcp-export.md", "passes": false,
+      "checks": ["pnpm -F mcp test conformance", "scripts/lint-skill.ts out/halla-skill/SKILL.md", "pnpm -F mcp test load"] },
+    { "id": 7, "name": "accounts-limits", "spec": "specs/07-accounts-limits.md", "passes": false,
+      "checks": ["pnpm -F web e2e auth", "pnpm -F web test abuse", "pnpm -F web e2e deletion", "scripts/secret-scan.sh"] },
+    { "id": 8, "name": "polish", "spec": "specs/08-polish.md", "passes": false,
+      "checks": ["pnpm -F web axe all", "pnpm -F web lhci all", "pnpm -F web test visual", "scripts/check-blockers.sh"] }
+  ]
+}

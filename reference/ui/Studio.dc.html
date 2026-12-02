@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BrandBrain Studio · building a brain</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap">
+<style>
+body{margin:0;background:#EDEDEF;color:#141413;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+h1,h2,h3,p{margin:0}
+a{color:#141413;text-decoration:none}a:hover{color:#5646DF}
+button,input,textarea{font-family:inherit}
+@keyframes spin{to{transform:rotate(360deg)}}
+.beam{position:relative;overflow:hidden;border-radius:22px;padding:2px;background:#E6E6E8}
+.beam>.spin{position:absolute;inset:-60%;background:conic-gradient(from 0deg,transparent 0 66%,var(--accent,#5646DF) 80%,#C9C2FF 86%,transparent 92%);animation:spin 3.4s linear infinite}
+.beam>.in{position:relative;background:#fff;border-radius:20px}
+@keyframes pulse{0%,80%,100%{opacity:.25;transform:scale(.8)}40%{opacity:1;transform:scale(1)}}
+.orbs{display:inline-flex;gap:5px;align-items:center}.orbs i{display:block;width:7px;height:7px;border-radius:50%;background:var(--accent,#5646DF);animation:pulse 1.2s ease-in-out infinite}.orbs i:nth-child(2){animation-delay:.2s}.orbs i:nth-child(3){animation-delay:.4s}
+@media (prefers-reduced-motion:reduce){.beam>.spin,.orbs i{animation:none}}
+.lbl{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:#5F5E5A}
+.tag{display:inline-flex;align-items:center;gap:6px;background:#F1F1F2;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:500;color:#3A3936}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;font-size:13px;font-weight:500;color:#5F5E5A;border:1.5px solid transparent;background:transparent;cursor:pointer}
+.chip.on{color:#141413;background:#fff;border-color:var(--accent,#5646DF)}
+.step{position:relative;padding-left:28px;display:flex;flex-direction:column;gap:8px}
+.step::before{content:"";position:absolute;left:0;top:7px;width:10px;height:10px;border-radius:50%;background:#141413}
+.rail{position:absolute;left:4px;top:18px;bottom:-22px;width:2px;background:#DEDEE1}
+.gcard{display:flex;flex-direction:column;gap:10px}
+.gcard>.art{aspect-ratio:3/4;max-width:100%;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:16px;color:#fff}
+.gcard>.cap{font-size:14px;font-weight:500;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.gtag{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.22);backdrop-filter:blur(6px);border-radius:999px;padding:5px 9px;align-self:flex-start}
+.st{font-size:11px;font-weight:600;border-radius:999px;padding:3px 8px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.dots{background-color:#F6F6F7;background-image:radial-gradient(#D2D2D6 1.2px,transparent 1.3px);background-size:26px 26px}
+</style>
+</helmet>
+
+<div style="--accent: {{accent}}; padding: 12px; min-height: 100px;">
+<div style="background: #fff; border-radius: 28px; overflow: hidden; display: flex; flex-wrap: wrap; min-height: 900px;">
+
+  <!-- left -->
+  <div style="flex: 1 1 520px; min-width: 0; padding: 40px 44px 28px; display: flex; flex-direction: column; gap: 28px;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span class="lbl">New brain</span>
+      <a href="Main.dc.html" style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600;">
+        <svg width="22" height="22" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#5646DF"/><path d="M8 17.5c2.2-1.6 4.2-.2 6.4-1.4 2.4-1.3 3.4-4.2 6-4.9" fill="none" stroke="#FAFAF7" stroke-width="3.2" stroke-linecap="round"/><circle cx="18.5" cy="10.5" r="3.2" fill="none" stroke="#FAFAF7" stroke-width="3"/></svg>
+        BrandBrain
+      </a>
+    </div>
+
+    <div style="display: flex; justify-content: flex-end;">
+      <div style="max-width: 560px; background: #141413; color: #fff; border-radius: 22px 22px 6px 22px; padding: 20px 24px; font-size: 18px; line-height: 1.45; display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+        <span>Make a brand brain and show me three posts</span>
+        <span style="display: inline-flex; align-items: center; gap: 6px; background: #2A2A2A; border-radius: 999px; padding: 6px 11px; font-size: 13px; font-weight: 500;">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          halla.fi
+        </span>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <h2 style="font-size: 22px; font-weight: 500; letter-spacing: -0.01em; color: #3A3936;">Read your site</h2>
+      <div style="display: flex; flex-direction: column; gap: 22px; position: relative; padding-top: 6px;">
+        <div class="step">
+          <span class="rail" aria-hidden="true"></span>
+          <span style="font-size: 19px; font-weight: 500;">Reading halla.fi</span>
+          <div style="display: flex; gap: 6px; flex-wrap: wrap;"><span class="tag">halla.fi</span><span class="tag">14 pages</span><span class="tag">2 logos</span><span class="tag">Product pages</span></div>
+        </div>
+        <div class="step">
+          <span class="rail" aria-hidden="true"></span>
+          <span style="font-size: 19px; font-weight: 500;">Outdoor brand with a calm, exact voice</span>
+          <span style="font-size: 14px; color: #5F5E5A; line-height: 1.5;">Short sentences, no superlatives. Forest and ember carry the brand; birch is the ground.</span>
+        </div>
+        <div class="step">
+          <span style="font-size: 19px; font-weight: 500;">Pulling what already works</span>
+          <div style="display: flex; gap: 6px; flex-wrap: wrap;"><span class="tag">Instagram</span><span class="tag">Reels</span><span class="tag">Product pages</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <h2 style="font-size: 22px; font-weight: 500; letter-spacing: -0.01em; color: #3A3936;">Four agents at work</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 8px;">
+        <div style="display: flex; gap: 10px; align-items: center; background: #F6F6F7; border-radius: 14px; padding: 10px 12px;">
+          <span style="width: 22px; height: 22px; border-radius: 50%; background: #ECE9FF; color: #5646DF; display: inline-flex; align-items: center; justify-content: center; flex: none;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>
+          <span style="display: flex; flex-direction: column; min-width: 0;"><span style="font-size: 13px; font-weight: 600;">Researcher</span><span style="font-size: 12px; color: #5F5E5A;">6 claims with sources</span></span>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center; background: #F6F6F7; border-radius: 14px; padding: 10px 12px;">
+          <span style="width: 22px; height: 22px; border-radius: 50%; background: #ECE9FF; color: #5646DF; display: inline-flex; align-items: center; justify-content: center; flex: none;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>
+          <span style="display: flex; flex-direction: column; min-width: 0;"><span style="font-size: 13px; font-weight: 600;">Writer</span><span style="font-size: 12px; color: #5F5E5A;">12 sentences, FI and SV</span></span>
+        </div>
+        <div class="beam" style="border-radius: 16px;">
+          <div class="spin" aria-hidden="true"></div>
+          <div class="in" style="display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 14px;">
+            <span style="width: 22px; height: 22px; border-radius: 50%; background: #ECE9FF; display: inline-flex; align-items: center; justify-content: center; flex: none;"><span class="orbs" style="gap: 3px;"><i style="width: 4px; height: 4px;"></i><i style="width: 4px; height: 4px;"></i><i style="width: 4px; height: 4px;"></i></span></span>
+            <span style="display: flex; flex-direction: column; min-width: 0;"><span style="font-size: 13px; font-weight: 600;">Designer</span><span style="font-size: 12px; color: #5F5E5A;">Rendering post 2 of 3…</span></span>
+          </div>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center; background: #F6F6F7; border-radius: 14px; padding: 10px 12px;">
+          <span style="width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid #D9D9DB; flex: none;"></span>
+          <span style="display: flex; flex-direction: column; min-width: 0;"><span style="font-size: 13px; font-weight: 600;">Checker</span><span style="font-size: 12px; color: #5F5E5A;">Waiting</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 10px; color: #5F5E5A; font-size: 14px;">
+      <span class="orbs" aria-hidden="true"><i></i><i></i><i></i></span>
+      Agents are working · section 6 of 10
+    </div>
+
+    <form onsubmit="return false" style="margin-top: auto; background: #fff; border: 1.5px solid #E6E6E8; border-radius: 24px; padding: 20px 20px 14px; box-shadow: 0 16px 40px rgba(20,20,19,.06); display: flex; flex-direction: column; gap: 16px;">
+      <label for="msg" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">Message to the agents</label>
+      <textarea id="msg" rows="2" placeholder="Correct anything, or ask for more…" style="width: 100%; border: 0; outline: 0; resize: none; font-size: 17px; line-height: 1.4; min-height: 56px; caret-color: var(--accent);"></textarea>
+      <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+        <button type="button" aria-label="Attach a file" style="width: 40px; height: 40px; border-radius: 12px; border: 0; background: transparent; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; color: #5F5E5A;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.5 12.2 21.3a5.5 5.5 0 0 1-7.8-7.8l9.2-9.2a3.5 3.5 0 0 1 5 5l-9.2 9.2a1.5 1.5 0 0 1-2.1-2.1L15.5 8"/></svg>
+        </button>
+        <div style="display: inline-flex; gap: 2px; background: #F3F3F4; border-radius: 999px; padding: 3px; flex-wrap: wrap;">
+          <button type="button" class="chip on"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Brand brain</button>
+          <button type="button" class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>Studio</button>
+        </div>
+        <button type="submit" aria-label="Send" style="margin-left: auto; width: 42px; height: 42px; border-radius: 13px; border: 0; background: var(--accent); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <!-- right: canvas -->
+  <div class="dots" style="flex: 999 1 640px; min-width: 0; padding: 40px 44px; display: flex; flex-direction: column; gap: 26px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+      <span class="lbl">Canvas · generated</span>
+      <div style="display: flex; gap: 8px;">
+        <button type="button" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #D9D9DB; background: #fff; font-size: 13px; font-weight: 600; cursor: pointer;">Publish brain v1</button>
+        <button type="button" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 0; background: var(--accent); color: #fff; font-size: 13px; font-weight: 600; cursor: pointer;">Export</button>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 22px;">
+
+      <div class="gcard">
+        <div class="art" style="background: linear-gradient(160deg, #FFD9C2 0%, #F49A7A 55%, #C94F6A 100%);"><span class="gtag">Brand book</span><span style="font-family: Fraunces, Georgia, serif; font-size: 24px; line-height: 1.05;">Cover</span></div>
+        <div class="cap"><span>Cover — kept</span><span class="st" style="color: #5646DF; background: #ECE9FF;">confirmed</span></div>
+      </div>
+
+      <div class="gcard">
+        <div class="art" style="background: #fff; border: 1px solid #E6E6E8; color: #141413; padding: 14px; gap: 8px;">
+          <div style="flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;">
+            <span style="border-radius: 12px; background: #1F3D2E;"></span><span style="border-radius: 12px; background: #D9552B;"></span><span style="border-radius: 12px; background: #F3EFE6; border: 1px solid #E6E6E8;"></span><span style="border-radius: 12px; background: #141413;"></span>
+          </div>
+          <span class="mono" style="font-size: 10.5px; color: #5F5E5A;">forest · ember · birch · ink</span>
+        </div>
+        <div class="cap"><span>Colour roles</span><span class="st" style="color: #5646DF; background: #ECE9FF;">high</span></div>
+      </div>
+
+      <div class="gcard">
+        <div class="art" style="background: linear-gradient(170deg, #1C2B5A 0%, #4A3FC8 60%, #8A7BFF 100%);"><span class="gtag">Type</span><div style="display: flex; flex-direction: column; gap: 4px;"><span style="font-family: Fraunces, Georgia, serif; font-size: 34px; line-height: 1;">Fraunces</span><span style="font-size: 13px; color: rgba(255,255,255,.85);">Inter for body and UI</span></div></div>
+        <div class="cap"><span>Type pairing</span><span class="st" style="color: #5646DF; background: #ECE9FF;">confirmed</span></div>
+      </div>
+
+      <div class="gcard">
+        <div class="art" style="background: #fff; border: 1px solid #E6E6E8; color: #141413; padding: 18px; justify-content: center; gap: 14px;">
+          <div style="display: flex; flex-direction: column; gap: 6px;"><span class="lbl" style="color: #5646DF;">We say</span><span style="font-size: 15px; font-weight: 500; line-height: 1.35;">“Warm after cold.”</span><span style="font-size: 15px; font-weight: 500; line-height: 1.35;">“Made in Posio. Worn everywhere.”</span></div>
+          <div style="height: 1px; background: #E6E6E8;"></div>
+          <div style="display: flex; flex-direction: column; gap: 6px;"><span class="lbl" style="color: #7A4A00;">Never</span><span style="font-size: 15px; font-weight: 500; line-height: 1.35; color: #5F5E5A; text-decoration: line-through;">“The world's best sauna textiles!”</span></div>
+        </div>
+        <div class="cap"><span>We say / never say</span><span class="st" style="color: #7A4A00; background: #FBEFD6;">medium</span></div>
+      </div>
+
+      <div class="gcard">
+        <div class="beam" style="aspect-ratio: 3 / 4; max-width: 100%;">
+          <div class="spin" aria-hidden="true"></div>
+          <div class="in" style="height: 100%; background: linear-gradient(160deg, #CFEFE3 0%, #5FBFA8 55%, #1F6F62 100%); color: #fff; padding: 16px; display: flex; flex-direction: column; justify-content: space-between;"><span class="gtag">Post 2 of 3</span><span style="font-family: Fraunces, Georgia, serif; font-size: 26px; line-height: 1.05;">Sauna at −20 °C.</span></div>
+        </div>
+        <div class="cap"><span>Social post</span><span style="display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 600; color: #5646DF;"><span class="orbs" style="gap: 3px;"><i style="width: 4px; height: 4px;"></i><i style="width: 4px; height: 4px;"></i><i style="width: 4px; height: 4px;"></i></span>rendering</span></div>
+      </div>
+
+      <div class="gcard">
+        <div class="art" style="background: linear-gradient(180deg, #2B1E3A 0%, #0D0B10 100%);">
+          <div style="display: flex; gap: 3px;"><span style="flex: 1; height: 3px; border-radius: 2px; background: #fff;"></span><span style="flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,.35);"></span><span style="flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,.35);"></span></div>
+          <div style="display: flex; flex-direction: column; gap: 6px;"><span class="gtag">Reel 9:16</span><span style="font-size: 13px; color: rgba(255,255,255,.85);">Hook in 1.5 s, caption from voice/fi.md</span></div>
+        </div>
+        <div class="cap"><span>Reel</span><span class="st" style="color: #5F5E5A; background: #F1F1F2;">queued</span></div>
+      </div>
+
+      <div class="gcard">
+        <div class="art" style="background: #fff; border: 1px solid #E6E6E8; color: #141413; padding: 16px; justify-content: center; gap: 0;">
+          <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px;"><span style="font-size: 13px; font-weight: 600;">Checker</span><span class="st" style="color: #7A4A00; background: #FBEFD6;">1 warning</span></div>
+          <div style="display: flex; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid #EFEFF0; font-size: 12px;"><span style="color: #5646DF; font-weight: 700;">✓</span>Tokens only</div>
+          <div style="display: flex; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid #EFEFF0; font-size: 12px;"><span style="color: #5646DF; font-weight: 700;">✓</span>Contrast 8.1:1</div>
+          <div style="display: flex; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid #EFEFF0; font-size: 12px;"><span style="color: #5646DF; font-weight: 700;">✓</span>Safe zone 4:5</div>
+          <div style="display: flex; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid #EFEFF0; font-size: 12px;"><span style="color: #5646DF; font-weight: 700;">✓</span>Finnish typography</div>
+          <div style="display: flex; gap: 8px; align-items: flex-start; padding: 8px 0; border-top: 1px solid #EFEFF0; font-size: 12px;"><span style="color: #7A4A00; font-weight: 700;">!</span><span>Unsourced: “world's warmest”</span></div>
+        </div>
+        <div class="cap"><span>Checker report</span><span style="font-size: 11px; font-weight: 600; color: #5F5E5A;">before export</span></div>
+      </div>
+
+      <div class="gcard">
+        <div class="art" style="background: #F6F3FF; border: 1px solid #E1DCFF; color: #141413; padding: 16px; gap: 10px; justify-content: flex-start;">
+          <span style="font-size: 13px; font-weight: 600;">Open points for you</span>
+          <span style="font-size: 12px; color: #3A3936; line-height: 1.45;">Which logo is current? Two were found on the site.</span>
+          <div style="display: flex; gap: 8px;"><span style="width: 44px; height: 44px; border-radius: 10px; background: #fff; border: 1.5px solid var(--accent); display: inline-flex; align-items: center; justify-content: center; font-family: Fraunces, Georgia, serif; font-size: 18px;">H</span><span style="width: 44px; height: 44px; border-radius: 10px; background: #fff; border: 1px solid #E6E6E8; display: inline-flex; align-items: center; justify-content: center; font-family: Fraunces, Georgia, serif; font-size: 18px; color: #5F5E5A;">h</span></div>
+          <span style="font-size: 12px; color: #3A3936; line-height: 1.45; margin-top: auto;">Is ember only for calls to action?</span>
+          <div style="display: flex; gap: 6px;"><button type="button" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 0; background: var(--accent); color: #fff; font-size: 12px; font-weight: 600; cursor: pointer;">Yes</button><button type="button" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid #D9D9DB; background: #fff; font-size: 12px; font-weight: 600; cursor: pointer;">No</button></div>
+        </div>
+        <div class="cap"><span>Confirm in one click</span><span class="st" style="color: #7A4A00; background: #FBEFD6;">2 open</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#5646DF","options":["#5646DF","#141413","#1F6F62","#C94F6A"],"section":"Theme"},"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#5646DF' };
+  }
+}
+</script>
+</body>
+</html>

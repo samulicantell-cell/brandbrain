@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "brand-os/brief",
+  "title": "Brief",
+  "description": "One request, from Claude chat or the Slack intake form. Every kit starts from this.",
+  "type": "object",
+  "required": ["kit", "goal", "audience"],
+  "properties": {
+    "kit": { "enum": ["mobile-screen", "slide", "social", "newsletter", "web-section", "doc"] },
+    "client": { "type": "string", "default": "adalyon" },
+    "goal": { "type": "string", "description": "What this piece must achieve, in one sentence." },
+    "audience": { "type": "string", "description": "Client audience id (adalyon: restore | improve | optimize) or a plain description." },
+    "where": { "type": "string", "description": "Where it will be used: app prototype, Meta ad, investor deck, newsletter, website…" },
+    "size": { "type": "string", "description": "Format variant from the kit (e.g. 1080x1350, 16:9, 600px email)." },
+    "copy": { "type": "string", "description": "Copy the requester already has; leave empty to let the kit draft from the copy bank." },
+    "data": { "type": "object", "description": "Kit-specific data (e.g. screen values for mobile-screen)." },
+    "assets": { "type": "array", "items": { "type": "string" }, "description": "Links or file names to use." },
+    "deadline": { "type": "string", "format": "date" },
+    "requester": { "type": "string" }
+  }
+}

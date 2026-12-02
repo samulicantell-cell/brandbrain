@@ -1,0 +1,5 @@
+[
+  { "claim": "Made in Posio", "source_url": "https://halla.example/about", "quote": "Kaikki tuotteemme kudotaan Posiossa.", "retrieved_at": "2026-12-02", "confidence": "confirmed" },
+  { "claim": "Wool from Finnish sheep", "source_url": "https://halla.example/materials", "quote": "Villa tulee suomalaisilta lampailta.", "retrieved_at": "2026-12-02", "confidence": "confirmed" },
+  { "claim": "Delivery in two working days", "source_url": "https://halla.example/delivery", "quote": "Toimitus kahdessa arkipäivässä.", "retrieved_at": "2026-12-02", "confidence": "confirmed" }
+]
