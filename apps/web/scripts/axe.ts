@@ -40,6 +40,8 @@ if (!views.length) {
   process.exit(2);
 }
 
+const { rmSync } = await import("node:fs");
+rmSync(`${process.cwd()}/.data/axe`, { recursive: true, force: true });
 const server = spawn("pnpm", ["dev"], { env: { ...process.env, PORT: String(PORT), BB_STORAGE: "dev", BB_DATA_DIR: `${process.cwd()}/.data/axe`, PG_SOCKET_PORT: String(PORT + 2000), LLM_PROVIDER: process.env.LLM_PROVIDER ?? "fixture", BB_ALLOW_LOCALHOST: "1" }, stdio: ["ignore", "ignore", "inherit"], detached: true });
 const stop = () => { try { process.kill(-server.pid!, "SIGTERM"); } catch {} };
 process.on("exit", stop);
@@ -75,7 +77,8 @@ for (const v of views) {
   v.path = v.path.replace("__halla__", halla).replace("__build__", buildId);
   if (v.auth) {
     const res = await fetch(`${BASE}/api/auth/magic`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: "axe@example.com" }) });
-    const { link } = (await res.json()) as { link: string };
+    const { link, error } = (await res.json()) as { link?: string; error?: string };
+    if (!link) throw new Error(`magic link unavailable: ${error ?? res.status}`);
     await page.goto(link);
   }
   await page.goto(v.path, { waitUntil: "networkidle" });
