@@ -75,7 +75,8 @@ export function siteCorpus(det: Deterministic, maxChars = 60_000): string {
   const parts: string[] = [];
   let total = 0;
   for (const p of det.pages) {
-    const block = `<page url="${p.url}">\n${[p.title, p.description, ...p.h1, ...p.h2, ...p.paragraphs].filter(Boolean).join("\n")}\n</page>`;
+    const esc = (x: string) => x.replace(/</g, "‹").replace(/>/g, "›");
+    const block = `<page url="${esc(p.url).replace(/"/g, "")}">\n${[p.title, p.description, ...p.h1, ...p.h2, ...p.paragraphs].filter(Boolean).map(esc).join("\n")}\n</page>`;
     if (total + block.length > maxChars) break;
     parts.push(block);
     total += block.length;

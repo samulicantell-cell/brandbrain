@@ -77,6 +77,15 @@ describe("checker rules", () => {
       for (const fn of Object.values(localeFixes)) expect(fn(cur, lang), `${lang}: ${cur}`).toBeNull();
     }
   });
+  it("composes autofixes in the right order: dates stay dates, phone numbers keep their hyphen, ranges get an en dash", () => {
+    const fx = (t: string, lang: "fi" | "sv" | "en") => checkText({ t }, brain, lang).fixedTexts.t;
+    expect(fx("Julkaisu 2026-12-02 Posiossa", "fi")).toBe("Julkaisu 2.12.2026 Posiossa");
+    expect(fx("Launch on 12/02/2026", "en")).toBe("Launch on 2 December 2026");
+    expect(fx("Soita 040-1234567", "fi")).toBe("Soita 040-1234567");
+    expect(fx("Avoinna 8-16, villaa 80%", "fi")).toBe("Avoinna 8–16, villaa 80\u00a0%");
+    expect(checkText({ t: "Tilaisuus 8.12.2026 klo 10.00–16.00" }, brain, "fi").blocks).toBe(0);
+    expect(checkText({ t: "Thu 11 December 2026, 18.00" }, brain, "en").blocks).toBe(0);
+  });
   it("check_text returns fixed texts and blocks unsourced numbers", () => {
     const r = checkText({ headline: 'Säästä 40% ajasta "heti"' }, brain, "fi");
     expect(r.blocks).toBe(1);

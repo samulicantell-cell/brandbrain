@@ -2,6 +2,7 @@ import { createServer } from "node:http";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { expect, test } from "@playwright/test";
+import { loginViaApi, loginViaUi } from "./helpers";
 
 const SITE = resolve(process.cwd(), "../../packages/engine/test/fixtures/sites/kahvila-lumo");
 let site: { url: string; close: () => Promise<void> };
@@ -39,6 +40,12 @@ test("deletion: brain unreachable via page, MCP and share link after the deletio
   expect((await request.get(`/mcp/${brainId}`)).status()).toBe(200);
   expect((await request.get(`/api/brains/${brainId}/brand.md`)).status()).toBe(200);
 
+  // anonymous and foreign accounts cannot delete
+  expect((await request.post("/api/deletion", { data: { brainId } })).status()).toBe(401);
+  const stranger = await loginViaApi(request, "stranger@example.com");
+  expect((await request.post("/api/deletion", { headers: { cookie: `bb_session=${stranger}` }, data: { brainId } })).status()).toBe(403);
+  // the owner (an e-mail on the brand's domain) can, from the page
+  await loginViaUi(page, "owner@127.0.0.1");
   await page.goto(`/b/${brainId}`);
   await page.getByTestId("deletion-email").fill("owner@127.0.0.1");
   await page.getByTestId("deletion-submit").click();

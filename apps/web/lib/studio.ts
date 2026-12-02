@@ -56,7 +56,7 @@ export async function createRun(input: { email: string; brainId: string; templat
   if (!template.def.formats.some((f) => f.id === input.formatId)) throw new Error(`unknown format ${input.formatId}`);
   const gateway = new engine.LlmGateway({ telemetry: { log: (row) => stores.brains.logTelemetry(row) } });
   const writer = engine.writerFromEnv(gateway);
-  const variants = await engine.generate({ brain, template, formatId: input.formatId, brief: { text: input.brief, lang: input.lang, channel: input.channel }, writer });
+  const variants = await engine.generate({ brain, template, formatId: input.formatId, brief: { text: input.brief, lang: input.lang, channel: input.channel }, writer, gateway });
   const run: StudioRun = {
     id: engine.newId(24),
     email: input.email,

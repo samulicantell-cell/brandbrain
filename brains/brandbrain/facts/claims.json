@@ -1,5 +1,5 @@
 [
-  { "claim": "Brand book page in about 90 seconds", "source_url": "https://brandbrain.dev/metrics#page-time", "quote": "page_seconds_p90 ≤ 120", "retrieved_at": "2026-12-02", "confidence": "high", "numbers": ["90"] },
-  { "claim": "Three checked sample assets per brain", "source_url": "https://brandbrain.dev/metrics#samples", "quote": "three samples", "retrieved_at": "2026-12-02", "confidence": "confirmed", "numbers": ["3"] },
-  { "claim": "Six locked templates in Studio", "source_url": "https://brandbrain.dev/docs/templates", "quote": "6 templates", "retrieved_at": "2026-12-02", "confidence": "confirmed", "numbers": ["6"] }
+  { "claim": "Brand book page in about 90 seconds", "source_url": "https://brandbrain.dev/spec#free-brain", "quote": "brand book page in ~90 s", "retrieved_at": "2026-12-02", "confidence": "medium", "numbers": ["90"] },
+  { "claim": "Three checked sample assets per brain", "source_url": "https://brandbrain.dev/spec#free-brain", "quote": "three checked sample assets", "retrieved_at": "2026-12-02", "confidence": "confirmed", "numbers": ["3"] },
+  { "claim": "Six locked templates in Studio", "source_url": "https://brandbrain.dev/spec#studio", "quote": "one of six locked templates", "retrieved_at": "2026-12-02", "confidence": "confirmed", "numbers": ["6"] }
 ]

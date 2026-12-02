@@ -4,7 +4,7 @@
  */
 import { hardRules } from "../brain/load.ts";
 import type { Brain, Language } from "../brain/types.ts";
-import { check, claimCandidates, slotTexts } from "../checker/index.ts";
+import { check, checkVoice, claimCandidates, slotTexts } from "../checker/index.ts";
 import type { CheckReport } from "../checker/types.ts";
 import type { LlmGateway } from "../llm/gateway.ts";
 import { buildHtml } from "../renderer/html.ts";
@@ -30,6 +30,8 @@ export interface Variant {
 }
 
 export interface GenerateInput {
+  /** When given, the model-based voice check (warn only) runs on every variant. */
+  gateway?: LlmGateway;
   brain: Brain;
   template: Template;
   formatId: string;
@@ -179,6 +181,11 @@ export async function generate(input: GenerateInput): Promise<Variant[]> {
     const built = buildHtml({ template, formatId, variant: d.variant, slots, brain, lang: brief.lang });
     const r = await render(built, { png: input.output !== false, pdf: input.output !== false && template.def.export === "pdf" });
     const report = check({ brain, lang: brief.lang, texts: slotTexts(slots), slots, template, formatId, layout: r.layout });
+    if (input.gateway) {
+      const voice = await checkVoice(slotTexts(slots), brain, brief.lang, input.gateway);
+      report.findings.push(...voice);
+      report.warns += voice.length;
+    }
     out.push({ id: `v${i + 1}`, variant: d.variant, slots, pngs: r.pngs, pdf: r.pdf, report, html: built.html });
   }
   return out;

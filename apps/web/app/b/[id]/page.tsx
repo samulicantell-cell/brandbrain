@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { Logo } from "@/components/Logo";
 import { Confidence } from "@/components/brandbook/Confidence";
@@ -41,7 +42,10 @@ export default async function BrandBookPage({ params }: { params: Promise<{ id: 
   const voiceBlocks = voiceLangs.map((l) => ({ lang: l, sections: parseVoice(brain.voice[l]!) }));
   const offers = brain.files.get("facts/offers.md") ? new TextDecoder().decode(brain.files.get("facts/offers.md")) : "";
   const openPoints = [...(meta.open_points ?? []), ...Object.entries(conf).filter(([, v]) => v === "low").map(([k]) => `${k}: low confidence — not shown until confirmed.`)];
-  const mcpUrl = `${process.env.BB_PUBLIC_URL ?? ""}/mcp/${id}`;
+  const h = await headers();
+  const origin = process.env.BB_PUBLIC_URL?.replace(/\/$/, "") ?? `${h.get("x-forwarded-proto") ?? "http"}://${h.get("x-forwarded-host") ?? h.get("host") ?? "localhost:3000"}`;
+  const mcpUrl = `${origin}/mcp/${id}`;
+  const titleColor = roles.accent && roles.background && engine.contrast(roles.accent, roles.background) >= 4.5 ? roles.accent : roles.text;
   const samples = build?.samples ?? [];
   return (
     <main id="main" className="min-h-screen p-3">
@@ -65,7 +69,7 @@ export default async function BrandBookPage({ params }: { params: Promise<{ id: 
                 // biome-ignore lint/performance/noImgElement: data URI from the brain's own assets
                 <img src={logoSrc} alt={`${meta.display_name} logo`} style={{ height: 40, width: "auto" }} fetchPriority="high" />
               ) : null}
-              <h1 id="brand-title" className="text-[40px] leading-[1.05] md:text-[56px]" style={{ fontFamily: fonts.heading.join(", "), color: roles.accent }}>{meta.display_name}</h1>
+              <h1 id="brand-title" className="text-[40px] leading-[1.05] md:text-[56px]" style={{ fontFamily: fonts.heading.join(", "), color: titleColor }}>{meta.display_name}</h1>
               <p className="text-[18px] leading-relaxed" data-testid="one-line">{oneLine}</p>
               <div className="flex items-center gap-2"><Confidence level={conf.rules ?? conf.voice} /><Correct brainId={id} field="one_line" label="one-line brand" current={oneLine} /></div>
             </div>
@@ -168,12 +172,12 @@ export default async function BrandBookPage({ params }: { params: Promise<{ id: 
         </Section>
 
         {meta.distinctive_assets && meta.distinctive_assets.length > 0 && (
-          <Section title="Two distinctive assets" level={conf.colors} testId="assets">
+          <Section title="Two distinctive assets" level={conf.assets ?? "medium"} testId="assets">
             <div className="grid gap-3 md:grid-cols-2">{meta.distinctive_assets.map((a) => <div key={a.name} className="rounded-2xl border border-[#EEEEF0] p-4"><span className="font-semibold">{a.name}</span><p className="text-[14px] text-[#3A3936]">{a.description}</p></div>)}</div>
           </Section>
         )}
         {meta.imagery && (
-          <Section title="Imagery" level={conf.colors} testId="imagery"><p className="text-[14px]">{meta.imagery}</p></Section>
+          <Section title="Imagery" level={conf.imagery ?? "medium"} testId="imagery"><p className="text-[14px]">{meta.imagery}</p></Section>
         )}
 
         <Section title="Hard rules" level={conf.rules} testId="rules">
@@ -211,7 +215,7 @@ export default async function BrandBookPage({ params }: { params: Promise<{ id: 
             <Card title="Skill zip" body="SKILL.md + references + assets, the Agent Skills format." href={`/api/brains/${id}/skill.zip`} linkText="Download skill.zip" testId="skill-zip" />
             <Card title="brand.md" body="The core on one page." href={`/api/brains/${id}/brand.md`} linkText="Download" testId="brand-md" />
             <Card title="tokens.json" body="DTCG design tokens." href={`/api/brains/${id}/tokens.json`} linkText="Download" testId="tokens-json" />
-            <Card title="Share link" body={`Public, read-only.${row.verified ? "" : " Carries the unverified badge."}`} code={`${process.env.BB_PUBLIC_URL ?? ""}/b/${id}`} />
+            <Card title="Share link" body={`Public, read-only.${row.verified ? "" : " Carries the unverified badge."}`} code={`${origin}/b/${id}`} />
           </div>
         </Section>
 

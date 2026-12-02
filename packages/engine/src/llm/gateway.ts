@@ -134,7 +134,8 @@ export function providerFromEnv(): LlmProvider {
   if (name === "bedrock-eu") return new BedrockEuProvider();
   if (name === "anthropic") {
     if (!process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN) {
-      // No key: fall back to fixtures so offline test runs stay deterministic. Logged, not hidden.
+      if (process.env.NODE_ENV === "production") throw new Error("ANTHROPIC_API_KEY is required in production (or set LLM_PROVIDER=bedrock-eu)");
+      // No key outside production: fall back to fixtures so offline test runs stay deterministic. Logged, not hidden.
       process.stderr.write("[llm] no ANTHROPIC_API_KEY; using fixture provider\n");
       return new FixtureProvider();
     }

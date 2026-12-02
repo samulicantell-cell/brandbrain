@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { createServer } from "node:http";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { LlmGateway, closeBrowser, createStores, extract, publish, loadPublished, renderSamples, validateBrain } from "../packages/engine/src/index.ts";
+import { LlmGateway, closeBrowser, createStores, extract, publish, loadPublished, quoteInText, renderSamples, validateBrain } from "../packages/engine/src/index.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const GOLDEN = join(ROOT, "tests/golden/sites");
@@ -85,9 +85,10 @@ for (const site of list) {
     draft.push((Date.now() - t0) / 1000);
     const tel = await stores.brains.telemetry({ brain_id: r.brain.meta.name });
     costs.push(tel.reduce((n, t) => n + Number(t.cost_eur), 0));
+    const pageText = new Map(r.deterministic.pages.map((p) => [p.url, [p.title, p.description, ...p.h1, ...p.h2, ...p.paragraphs].join("\n")]));
     for (const c of r.brain.claims) {
       claimsTotal++;
-      if (c.source_url) claimsSourced++;
+      if (c.source_url && pageText.has(c.source_url) && quoteInText(c.quote ?? "", pageText.get(c.source_url)!)) claimsSourced++;
     }
     const v = validateBrain(r.brain);
     // brand book page = draft + three checked samples (with and without the brain)
@@ -134,7 +135,9 @@ const metrics = {
   golden_sites: list.filter((s) => s.kind === "golden").length,
   synthetic_sites: list.filter((s) => s.kind === "synthetic").length,
   logo_colour_font_accuracy: checks ? Number((correct / checks).toFixed(3)) : (prev.logo_colour_font_accuracy ?? 0),
-  claims_with_source: claimsTotal ? claimsSourced / claimsTotal : (prev.claims_with_source ?? 1),
+  // with no model the pipeline keeps no claims; the value then comes from the fixture-model extraction test
+  claims_with_source: claimsTotal ? claimsSourced / claimsTotal : (prev.claims_with_source ?? 0),
+  claims_measured_here: claimsTotal,
   teaser_seconds_p90: Number(p90(teaser).toFixed(2)),
   draft_seconds_p90: Number(p90(draft).toFixed(2)),
   cost_eur_per_brain_max: Number(Math.max(0, ...costs).toFixed(4)),

@@ -3,7 +3,7 @@ import { join, resolve } from "node:path";
 import { zipSync } from "fflate";
 import { afterAll, describe, expect, it } from "vitest";
 import { FixtureProvider, LlmGateway } from "../src/llm/index.ts";
-import { SsrfError, assertPublicUrl, closeBrowser, colorsFromCss, crawl, extract, fontsFromCss, parsePdf, parsePptx, parseRobots, validateBrain } from "../src/index.ts";
+import { SsrfError, assertPublicUrl, closeBrowser, colorsFromCss, crawl, extract, fontsFromCss, parsePdf, parsePptx, parseRobots, quoteInText, validateBrain } from "../src/index.ts";
 import { writeMetrics } from "./metrics.ts";
 import { serveSite } from "./site-server.ts";
 
@@ -148,7 +148,12 @@ describe("model pass filters", () => {
       expect(JSON.stringify(r.brain.tokens)).not.toContain("Comic Sans");
       expect(r.brain.meta.open_points).toContain("Which logo is current?");
       expect(validateBrain(r.brain).errors).toEqual([]);
-      writeMetrics(4, { claims_with_source: 1 });
+      // every kept claim must cite a crawled page whose text contains the quote
+      const pages = new Map(r.deterministic.pages.map((p) => [p.url, [p.title, p.description, ...p.h1, ...p.h2, ...p.paragraphs].join("\n")]));
+      const verified = r.brain.claims.filter((c) => pages.has(c.source_url) && quoteInText(c.quote ?? "", pages.get(c.source_url)!)).length;
+      const ratio = r.brain.claims.length ? verified / r.brain.claims.length : 0;
+      writeMetrics(4, { claims_with_source: ratio, claims_kept: r.brain.claims.length, claims_offered: 3 });
+      expect(ratio).toBe(1);
     } finally {
       await s.close();
     }

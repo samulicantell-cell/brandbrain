@@ -18,6 +18,12 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
   const { id } = await params;
   const b = await brainById(id);
   if (!b) return Response.json({ error: "not found" }, { status: 404 });
+  // who may correct: the owner, an e-mail on the brand's domain, or (unclaimed brain) the first signed-in corrector, who becomes the owner
+  const domainOf = (e: string) => e.split("@")[1]?.toLowerCase() ?? "";
+  const brandDomain = (b.row.domain ?? b.brain.meta.domain ?? "").toLowerCase();
+  const onDomain = brandDomain !== "" && (domainOf(session.email) === brandDomain || domainOf(session.email).endsWith(`.${brandDomain}`));
+  const mayCorrect = !b.row.owner_email || b.row.owner_email.toLowerCase() === session.email.toLowerCase() || onDomain;
+  if (!mayCorrect) return Response.json({ error: "This brain belongs to another account. Sign in with an e-mail on the brand's domain to correct it." }, { status: 403 });
   const body = (await req.json().catch(() => ({}))) as { field?: Field; value?: string; note?: string };
   const value = (body.value ?? "").trim();
   if (!body.field || !value || value.length > 300) return Response.json({ error: "field and value (≤ 300 chars) required" }, { status: 400 });

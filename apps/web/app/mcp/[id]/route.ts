@@ -28,4 +28,3 @@ async function handle(req: Request, { params }: { params: Promise<{ id: string }
 }
 export const GET = handle;
 export const POST = handle;
-export const DELETE = handle;

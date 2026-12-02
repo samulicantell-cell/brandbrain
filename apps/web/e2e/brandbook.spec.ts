@@ -93,8 +93,8 @@ test("one-click correction asks for e-mail only then, and a same-domain e-mail v
   const dl = await page.request.get(`/api/brains/${id}/samples/1/download`);
   expect(dl.status()).toBe(200);
   expect(dl.headers()["content-type"]).toBe("image/png");
-  const del = await page.request.post("/api/deletion", { data: { brainId: id, email: "owner@127.0.0.1" } });
-  expect(del.ok()).toBe(true);
+  const del = (await page.evaluate((brainId) => fetch("/api/deletion", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ brainId }) }).then((r) => r.status), id)) as number;
+  expect(del).toBe(200);
 });
 
 test("brand book works at 400 px", async ({ page }) => {

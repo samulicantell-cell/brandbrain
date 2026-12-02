@@ -8,6 +8,7 @@ import { accessibilityRule, colorsRule, layoutRule, logoRule, typographyRule } f
 import type { CheckContext, CheckReport, Finding, Rule } from "./types.ts";
 
 export * from "./types.ts";
+export { checkVoice } from "./voice.ts";
 export { localeFixes, hyphenationHint } from "./rules/locale.ts";
 export { claimCandidates, SUPERLATIVES } from "./rules/claims.ts";
 export { AI_ISMS_EN, AI_ISMS_FI, AI_ISMS_SV, neverSayPhrases } from "./rules/terms.ts";

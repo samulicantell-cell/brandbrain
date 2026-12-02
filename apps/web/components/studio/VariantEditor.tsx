@@ -90,7 +90,7 @@ export function VariantEditor({ run, variant, template, onUpdated }: { run: Run;
           return (
             <div key={s.id} className="flex flex-col gap-1">
               <Label htmlFor={`slot-${s.id}`} hint={s.max_chars ? `${[...v].length} / ${s.max_chars}${s.max_lines ? ` · ≤ ${s.max_lines} lines` : ""}` : undefined}>
-                {s.id}{s.required ? "" : " (optional)"}
+                {s.id.replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase())}{s.required ? "" : " (optional)"}
               </Label>
               <Comp id={`slot-${s.id}`} value={v} maxLength={s.max_chars} onChange={(e) => setSlots({ ...slots, [s.id]: e.target.value })} data-testid={`slot-${s.id}`} />
             </div>

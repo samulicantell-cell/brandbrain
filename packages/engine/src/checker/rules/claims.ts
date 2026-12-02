@@ -11,8 +11,16 @@ export const SUPERLATIVES: Record<string, string[]> = {
 const EXEMPT_SLOTS = /^(time|date|place|contact|source|pager|cta|keyword|type)(\[|$)/;
 
 /** Deterministic candidate extraction: numbers with their unit and superlatives. A model may add candidates; it never decides. */
+/** Dates and clock times are facts of the piece, not claims. */
+const MONTHS = "january|february|march|april|may|june|july|august|september|october|november|december|tammikuu(?:ta)?|helmikuu(?:ta)?|maaliskuu(?:ta)?|huhtikuu(?:ta)?|toukokuu(?:ta)?|kesäkuu(?:ta)?|heinäkuu(?:ta)?|elokuu(?:ta)?|syyskuu(?:ta)?|lokakuu(?:ta)?|marraskuu(?:ta)?|joulukuu(?:ta)?|januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december";
+const DATE_TIME = new RegExp(
+  String.raw`\b\d{1,2}\.?\s(?:${MONTHS})(?:\s\d{4})?\b|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}[./]\d{1,2}[./]\d{2,4}\b|\b\d{1,2}\.\d{1,2}\.(?!\d)|\b\d{1,2}[.:]\d{2}(?![\d.])(?:[–-]\d{1,2}[.:]\d{2})?|\b(?:klo|kl\.|at)\s\d{1,2}(?:[.:]\d{2})?`,
+  "gi",
+);
+
 export function claimCandidates(text: string, lang: string): { kind: "number" | "superlative"; value: string }[] {
   const out: { kind: "number" | "superlative"; value: string }[] = [];
+  text = text.replace(DATE_TIME, " ");
   for (const m of text.matchAll(/\d+(?:[.,]\d+)?(?:[   ]?(?:%|€|kr|x|×))?/g)) out.push({ kind: "number", value: m[0].replace(/[  ]/g, " ").trim() });
   const list = SUPERLATIVES[lang] ?? SUPERLATIVES.en!;
   for (const s of list) {

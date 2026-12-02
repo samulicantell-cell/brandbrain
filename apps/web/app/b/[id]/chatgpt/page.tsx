@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { Logo } from "@/components/Logo";
 import { brainById } from "@/lib/brandbook";
@@ -11,7 +12,9 @@ export default async function ChatGptPage({ params }: { params: Promise<{ id: st
   const b = await brainById(id);
   if (!b) notFound();
   const name = b.brain.meta.display_name;
-  const mcp = `${process.env.BB_PUBLIC_URL ?? ""}/mcp/${id}`;
+  const h = await headers();
+  const origin = process.env.BB_PUBLIC_URL?.replace(/\/$/, "") ?? `${h.get("x-forwarded-proto") ?? "http"}://${h.get("x-forwarded-host") ?? h.get("host") ?? "localhost:3000"}`;
+  const mcp = `${origin}/mcp/${id}`;
   return (
     <main id="main" className="min-h-screen p-3">
       <div className="frame mx-auto flex max-w-[760px] flex-col gap-7 px-7 py-10 md:px-11">

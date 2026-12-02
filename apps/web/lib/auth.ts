@@ -50,3 +50,14 @@ export async function currentSession(): Promise<Session | null> {
 export function sessionCookie(token: string) {
   return { name: SESSION_COOKIE, value: token, httpOnly: true, sameSite: "lax" as const, path: "/", maxAge: SESSION_DAYS * 86_400, secure: process.env.NODE_ENV === "production" };
 }
+
+/**
+ * Origin for links we send: BB_PUBLIC_URL in production (never request headers, which a client controls);
+ * outside production the request's host so local and e2e setups work.
+ */
+export function publicOrigin(req: Request): string {
+  if (process.env.BB_PUBLIC_URL) return process.env.BB_PUBLIC_URL.replace(/\/$/, "");
+  if (process.env.NODE_ENV === "production") throw new Error("BB_PUBLIC_URL must be set in production");
+  const host = req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? new URL(req.url).host;
+  return `http://${host}`;
+}

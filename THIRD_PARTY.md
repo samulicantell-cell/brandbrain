@@ -38,3 +38,5 @@ Append a row for every dependency before using it. Licences verified 2026-12-02 
 | cheerio | HTML parsing in the extractor | MIT | |
 | pdfjs-dist | guideline PDF text and font names | Apache-2.0 | legacy build, no worker |
 | @lhci/cli (Lighthouse CI) | performance budgets | Apache-2.0 | dev only; uses the pre-installed Chromium |
+| @tailwindcss/postcss | Tailwind 4 build plugin | MIT | |
+| (unused) distortion-waves, Magic UI border-beam, Voikko | listed in the kit as candidates; not installed. The URL submit uses the CSS ripple from the reference. | — | not in the dependency tree |

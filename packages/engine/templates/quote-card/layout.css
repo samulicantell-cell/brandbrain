@@ -4,4 +4,5 @@
 .number { font: 500 18vw/1 var(--bb-typography-heading); letter-spacing: -0.03em; max-height: 18vw; overflow: hidden; white-space: nowrap; color: var(--bb-color-role-accent); }
 .quote { margin: 0; font: 500 5vw/1.2 var(--bb-typography-heading); letter-spacing: -0.01em; max-height: calc(5 * 1.2 * 5vw); overflow: hidden; overflow-wrap: anywhere; hyphens: manual; }
 .quote::before { content: "”"; color: var(--bb-color-role-accent); }
+.bb-page[data-lang="en"] .quote::before { content: "“"; }
 .source { font: 500 2.4vw/1.3 var(--bb-typography-body); color: var(--bb-color-role-text); opacity: 1; max-height: calc(2 * 1.3 * 2.4vw); overflow: hidden; padding-left: 2.6vw; border-left: 0.3vw solid var(--bb-color-role-accent); }

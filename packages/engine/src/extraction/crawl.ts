@@ -56,9 +56,21 @@ export async function crawl(startUrl: string, opts: CrawlOptions = {}): Promise<
     } catch {}
     return url;
   };
-  const get = async (url: string, accept: string) => {
-    const u = await assertPublicUrl(rewrite(url), { allowLocalhost: o.allowLocalhost });
-    return f(u.href, { headers: { "user-agent": USER_AGENT, accept }, redirect: "follow", signal: AbortSignal.timeout(Math.min(15_000, remaining())) });
+  /** Fetch with manual redirects: every hop is validated against the SSRF guard and must stay on the site. */
+  const get = async (url: string, accept: string): Promise<Response> => {
+    let current = rewrite(url);
+    for (let hop = 0; hop < 5; hop++) {
+      const u = await assertPublicUrl(current, { allowLocalhost: o.allowLocalhost });
+      if (!sameSite(u, start) && !isAlias(u)) throw new Error(`redirect left the site: ${u.href}`);
+      const res = await f(u.href, { headers: { "user-agent": USER_AGENT, accept }, redirect: "manual", signal: AbortSignal.timeout(Math.min(15_000, remaining())) });
+      if (res.status >= 300 && res.status < 400 && res.headers.get("location")) {
+        current = rewrite(new URL(res.headers.get("location")!, u.href).href);
+        continue;
+      }
+      if (!res.url) Object.defineProperty(res, "url", { value: u.href });
+      return res;
+    }
+    throw new Error("too many redirects");
   };
   let robots = parseRobots("");
   try {
