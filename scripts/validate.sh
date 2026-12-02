@@ -8,6 +8,8 @@ PHASE_FILTER=""
 if [[ "${1:-}" == "--phase" ]]; then PHASE_FILTER="$2"; fi
 
 command -v jq >/dev/null || { echo "jq required"; exit 1; }
+export PATH="$PWD/bin:$PWD/node_modules/.bin:$PATH"
+export LLM_PROVIDER="${LLM_PROVIDER:-fixture}"
 
 fail=0
 printf "%-4s %-28s %-8s %s\n" "#" "phase" "passes" "result"

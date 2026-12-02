@@ -1,0 +1,21 @@
+# Blockers (agent writes, human decides)
+
+## Phase 0 · Golden snapshots need network access to the brand sites
+The cloud session's network policy allows only package registries, so `scripts/snapshot-site.ts` cannot reach
+granlund.fi, pinja.com, ilves.com … (`CONNECT tunnel failed, response 403`). A personal cloud environment
+**brandbrain** was created with 20 golden-set hosts allowed, but this running session could not be moved onto it.
+To unblock: start a new session on the **brandbrain** environment (add the remaining group A hosts there; the
+allowlist cap per call was 20), then run `pnpm snapshot:golden`. Until then `scripts/check-snapshots.sh 25` is red
+and phase 0 stays `passes: false` although every other phase 0 check is green.
+
+## Phases 2, 4, 5 · No Anthropic API key in this environment
+Network secrets cannot be saved for api.anthropic.com. Add `ANTHROPIC_API_KEY` as an environment variable on the
+**brandbrain** cloud environment (visible to every session on it) and start a new session. Until then the LLM
+gateway runs with `LLM_PROVIDER=fixture` (recorded responses in `packages/engine/fixtures/llm/`). Model-dependent
+thresholds (brief→variants ≤ 60 s with Sonnet, extraction accuracy/cost) are therefore measured against the fixture
+provider, not a live model, and must be re-run with a key before they count.
+
+## Fonts · OFL licence
+Brand fonts (Inter, Fraunces, DM Sans, Antonio, Instrument Serif) are SIL OFL 1.1, not MIT/Apache/BSD/ISC.
+OFL permits bundling and embedding; it is listed in THIRD_PARTY.md. Confirm this is acceptable (no alternative exists:
+the fonts are the brands' own choices).

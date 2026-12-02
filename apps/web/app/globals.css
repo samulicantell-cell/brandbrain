@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #5646df;
+  --ink: #141413;
+  --paper: #ededef;
+  --card: #ffffff;
+  --muted: #5f5e5a;
+  --line: #dedee1;
+  --motion-fast: 110ms;
+  --motion-base: 220ms;
+  --motion-slow: 400ms;
+  --ease: cubic-bezier(0.2, 0, 0.1, 1);
+}
+html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+.lbl { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
