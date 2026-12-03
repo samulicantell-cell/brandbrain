@@ -6,7 +6,7 @@ import { hardRules } from "../brain/load.ts";
 import type { Brain, Language } from "../brain/types.ts";
 import { check, checkVoice, claimCandidates, slotTexts } from "../checker/index.ts";
 import type { CheckReport } from "../checker/types.ts";
-import type { LlmGateway } from "../llm/gateway.ts";
+import { anthropicKey, type LlmGateway } from "../llm/gateway.ts";
 import { buildHtml } from "../renderer/html.ts";
 import { render } from "../renderer/render.ts";
 import { type SlotValues, type Template, validateSlots } from "../templates/index.ts";
@@ -159,7 +159,7 @@ export const stubWriter: Writer = async ({ brain, template, brief, n }) => {
 
 /** The Writer to use: the model when a key is configured, else the stub (announced on stderr). */
 export function writerFromEnv(gateway: LlmGateway): Writer {
-  if (gateway.provider.name === "fixture" && !process.env.ANTHROPIC_API_KEY) {
+  if (gateway.provider.name === "fixture" && !anthropicKey()) {
     process.stderr.write("[studio] no model available: using the deterministic stub writer\n");
     return stubWriter;
   }

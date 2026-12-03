@@ -6,7 +6,7 @@ Unpack into an empty git repository. Then:
 chmod +x loop.sh scripts/*.sh .claude/hooks/*.sh
 git init && git add -A && git commit -m "build kit"
 # brains/kulps/brand.md is the real hand-written pilot brain (import test)
-export ANTHROPIC_API_KEY=...        # set a spend cap in the Console first
+export ANTHROPIC_API_KEY=...        # set a spend cap in the Console first (BB_LLM_API_KEY works as a fallback name)
 claude --help | grep -E "max-turns|max-budget" # confirm flag names, adjust loop.sh if they differ
 claude                              # first run interactively: ask it to read CLAUDE.md and do phase 0
 ./loop.sh --max-iterations 40 --max-budget-usd 300   # then let it run

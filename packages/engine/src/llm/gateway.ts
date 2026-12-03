@@ -124,19 +124,27 @@ function parseJson<T>(text: string): T {
   }
 }
 
+/** The Anthropic key: ANTHROPIC_API_KEY, else BB_LLM_API_KEY (a BrandBrain-specific name for hosts that reserve the
+ * standard one). The fallback is copied into ANTHROPIC_API_KEY so the SDK and every "is a key present" check see it. */
+export function anthropicKey(): string | undefined {
+  if (!process.env.ANTHROPIC_API_KEY && process.env.BB_LLM_API_KEY) process.env.ANTHROPIC_API_KEY = process.env.BB_LLM_API_KEY;
+  return process.env.ANTHROPIC_API_KEY;
+}
+
 /** LLM_PROVIDER: anthropic (default) | bedrock-eu | fixture. fixture wraps the real provider so LLM_RECORD=1 can record. */
 export function providerFromEnv(): LlmProvider {
+  const key = anthropicKey();
   const name = process.env.LLM_PROVIDER ?? "anthropic";
   if (name === "fixture") {
-    const inner = process.env.ANTHROPIC_API_KEY ? new AnthropicProvider() : undefined;
+    const inner = key ? new AnthropicProvider() : undefined;
     return new FixtureProvider(inner);
   }
   if (name === "bedrock-eu") return new BedrockEuProvider();
   if (name === "anthropic") {
-    if (!process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN) {
-      if (process.env.NODE_ENV === "production") throw new Error("ANTHROPIC_API_KEY is required in production (or set LLM_PROVIDER=bedrock-eu)");
+    if (!key && !process.env.ANTHROPIC_AUTH_TOKEN) {
+      if (process.env.NODE_ENV === "production") throw new Error("ANTHROPIC_API_KEY or BB_LLM_API_KEY is required in production (or set LLM_PROVIDER=bedrock-eu)");
       // No key outside production: fall back to fixtures so offline test runs stay deterministic. Logged, not hidden.
-      process.stderr.write("[llm] no ANTHROPIC_API_KEY; using fixture provider\n");
+      process.stderr.write("[llm] no ANTHROPIC_API_KEY or BB_LLM_API_KEY; using fixture provider\n");
       return new FixtureProvider();
     }
     return new AnthropicProvider();

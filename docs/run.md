@@ -9,7 +9,7 @@ scripts/validate.sh # every phase's checks from manifest.json
 ```
 
 Environment (see `.env.example`): `BB_STORAGE=dev|prod`, `DATABASE_URL`, `S3_*`, `LLM_PROVIDER=anthropic|bedrock-eu|fixture`,
-`ANTHROPIC_API_KEY`, `LLM_DAILY_BUDGET_EUR`, `RESEND_FROM`, `BB_PUBLIC_URL`.
+`ANTHROPIC_API_KEY` (or `BB_LLM_API_KEY`), `LLM_DAILY_BUDGET_EUR`, `RESEND_FROM`, `BB_PUBLIC_URL`.
 
 Without a model key the gateway falls back to the fixture provider: extraction keeps the deterministic pass (colours,
 fonts, logo), Studio and samples use the stub writer, and the UI says so.

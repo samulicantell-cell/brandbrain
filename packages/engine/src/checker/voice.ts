@@ -3,7 +3,7 @@
  * (no findings) when no model provider is configured.
  */
 import type { Brain, Language } from "../brain/types.ts";
-import type { LlmGateway } from "../llm/gateway.ts";
+import { anthropicKey, type LlmGateway } from "../llm/gateway.ts";
 import type { Finding } from "./types.ts";
 
 const SCHEMA = {
@@ -14,7 +14,7 @@ const SCHEMA = {
 };
 
 export async function checkVoice(texts: Record<string, string>, brain: Brain, lang: Language, gateway: LlmGateway): Promise<Finding[]> {
-  if (gateway.provider.name === "fixture" && !process.env.ANTHROPIC_API_KEY) return [];
+  if (gateway.provider.name === "fixture" && !anthropicKey()) return [];
   const examples = brain.voice[lang] ?? brain.voice.en ?? "";
   if (!examples.trim()) return [];
   try {
