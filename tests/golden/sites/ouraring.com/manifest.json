@@ -1,0 +1,489 @@
+{
+  "url": "https://ouraring.com/",
+  "retrieved_at": "2026-12-03T08:56:05.663Z",
+  "pages": [
+    {
+      "url": "https://ouraring.com/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://ouraring.com/store/rings/oura-ring-5/silver",
+      "file": "pages/_store_rings_oura-ring-5_silver.html",
+      "status": 200
+    },
+    {
+      "url": "https://ouraring.com/why-oura",
+      "file": "pages/_why-oura.html",
+      "status": 200
+    },
+    {
+      "url": "https://ouraring.com/how-it-works",
+      "file": "pages/_how-it-works.html",
+      "status": 200
+    },
+    {
+      "url": "https://ouraring.com/membership",
+      "file": "pages/_membership.html",
+      "status": 200
+    },
+    {
+      "url": "https://ouraring.com/health-radar",
+      "file": "pages/_health-radar.html",
+      "status": 200
+    },
+    {
+      "url": "https://ouraring.com/blog/how-oura-measures-sleep-and-validates-accuracy/",
+      "file": "pages/_blog_how-oura-measures-sleep-and-validates-accuracy_.html",
+      "status": 200
+    },
+    {
+      "url": "https://ouraring.com/privacy-policy",
+      "file": "pages/_privacy-policy.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://ouraring.com/b/a/ecom-website/v1.147.0-hotfix.11/_next/static/css/1755f243f7e18417.css",
+      "file": "assets/ouraring.com_b_a_ecom-website_v1.147.0-hotfix.11__next_static_css_1755f243f7e18417.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/assets/icons/favicon.ico",
+      "file": "assets/ouraring.com_assets_icons_favicon.ico",
+      "type": "image/vnd.microsoft.icon"
+    },
+    {
+      "url": "https://ouraring.com/assets/icons/favicon-16x16.png",
+      "file": "assets/ouraring.com_assets_icons_favicon-16x16.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ouraring.com/assets/icons/favicon-32x32.png",
+      "file": "assets/ouraring.com_assets_icons_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ouraring.com/assets/icons/apple-touch-icon.png",
+      "file": "assets/ouraring.com_assets_icons_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ouraring.com/assets/icons/opengraph-400x400.png",
+      "file": "assets/ouraring.com_assets_icons_opengraph-400x400.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/ajax/libs/font-awesome/6.7.2/css/all.min.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_ajax_libs_font-awesome_6.7.2_css_all.min.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Raleway%3A400%2C500%2C600%2C700%7CRaleway%3A100%2C200%2C300%2C400%2C500%2C600%2C700%2C800%2C900%2C100italic%2C200italic%2C300italic%2C400italic%2C500italic%2C600italic%2C700italic%2C800italic%2C900italic&#038;subset=latin-ext&#038;display=swap",
+      "file": "assets/fonts.googleapis.com_css_family_Raleway_3A400_2C500_2C600_2C700_7CRaleway_3A100_2C200_2C300_2C400_2C500_2C600_2C700_2C80",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4WjNDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4WjNDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4ejMDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4ejMDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4TbMDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4TbMDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4WjMDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4WjMDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4VrMDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4VrMDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4bbLDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4bbLDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4Y_LDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4Y_LDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4ejLDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4ejLDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4cHLDrMfJQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4cHLDrMfJQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvao7CIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvao7CIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtaorCIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtaorCIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVuEorCIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVuEorCIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvaorCIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvaorCIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvoorCIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvoorCIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVsEpbCIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVsEpbCIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVs9pbCIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVs9pbCIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtapbCIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtapbCIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtzpbCIPrQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_raleway_v37_1Ptxg8zYS_SKggPN4iEgvnHyvveLxVtzpbCIPrQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/plugins/look-ruby-core/assets/core.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_plugins_look-ruby-core_assets_core.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/plugins/search-filter/style.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_plugins_search-filter_style.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-dropdown/style.min.css?ver=520000",
+      "file": "assets/ouraring.com_blog_wp-content_plugins_sitepress-multilingual-cms_templates_language-switchers_legacy-dropdown_style.min.c",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/plugins/wpml-cms-nav/res/css/cms-navigation-base.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_plugins_wpml-cms-nav_res_css_cms-navigation-base.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/plugins/wpml-cms-nav/res/css/cms-navigation.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_plugins_wpml-cms-nav_res_css_cms-navigation.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/themes/look-child/assets/external/external-style.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_themes_look-child_assets_external_external-style.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/MessinaSansWeb-Regular.woff2?v=4.6.3",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_MessinaSansWeb-Regular.woff2_v_4.6.3",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/MessinaSansWeb-Regular.woff?v=4.6.3",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_MessinaSansWeb-Regular.woff_v_4.6.3",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/AkkuratLL-Light.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_AkkuratLL-Light.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/AkkuratLL-Light.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_AkkuratLL-Light.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/fonts/AkkuratLL-Regular.woff2",
+      "file": "assets/ouraring.com_fonts_AkkuratLL-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/AkkuratLL-Bold.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_AkkuratLL-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/AkkuratLL-Bold.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_AkkuratLL-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/fontawesome-webfont.woff2?v=4.6.3",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_fontawesome-webfont.woff2_v_4.6.3",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/fontawesome-webfont.woff?v=4.6.3",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_fontawesome-webfont.woff_v_4.6.3",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/external/fonts/fontawesome-webfont.ttf?v=4.6.3",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_external_fonts_fontawesome-webfont.ttf_v_4.6.3",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/themes/look/assets/css/theme-style.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_themes_look_assets_css_theme-style.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/themes/look/assets/css/theme-responsive.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_themes_look_assets_css_theme-responsive.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/themes/look-child/style.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_themes_look-child_style.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Ultralight.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Ultralight.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-UltralightItalic.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-UltralightItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/themes/look/dist/styles/main.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_themes_look_dist_styles_main.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Light.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Light.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Light.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Light.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Light.ttf",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Light.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Regular.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Regular.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Regular.ttf",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Regular.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Bold.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Bold.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look/dist/fonts/AkkuratLL-Bold.ttf",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look_dist_fonts_AkkuratLL-Bold.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/themes/look-child/assets/css/custom.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_themes_look-child_assets_css_custom.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Bold.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Bold.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Light.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Light.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Light.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Light.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Heavy.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Heavy.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Heavy.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Heavy.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-BoldItalic.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-BoldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-BoldItalic.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-BoldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Italic.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Italic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Italic.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Italic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Ultrabold.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Ultrabold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Ultrabold.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Ultrabold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Regular.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Regular.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-HeavyItalic.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-HeavyItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-HeavyItalic.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-HeavyItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-ThinItalic.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-ThinItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-ThinItalic.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-ThinItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Thin.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Thin.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Thin.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Thin.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-UltraboldItalic.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-UltraboldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-UltraboldItalic.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-UltraboldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-UltralightItalic.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-UltralightItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-UltralightItalic.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-UltralightItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Ultralight.woff2",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Ultralight.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/themes/look-child/assets/fonts/PPEditorialNew-Ultralight.woff",
+      "file": "assets/ouraring.com_blog_wp-content_themes_look-child_assets_fonts_PPEditorialNew-Ultralight.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/cache/min/1/wp-content/themes/look-child/assets/css/global-style.css?ver=1795630679",
+      "file": "assets/ouraring.com_blog_wp-content_cache_min_1_wp-content_themes_look-child_assets_css_global-style.css_ver_1795630679",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/uploads/2026/11/favicon-32x32-1.png",
+      "file": "assets/ouraring.com_blog_wp-content_uploads_2026_11_favicon-32x32-1.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ouraring.com/blog/wp-content/uploads/2026/03/Blog-Hero-Image-2026-03-10T085736.749.png",
+      "file": "assets/ouraring.com_blog_wp-content_uploads_2026_03_Blog-Hero-Image-2026-03-10T085736.749.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ouraring.com/b/a/ecom-website/v1.147.0-hotfix.11/_next/static/css/7e8400fa33e5c67a.css",
+      "file": "assets/ouraring.com_b_a_ecom-website_v1.147.0-hotfix.11__next_static_css_7e8400fa33e5c67a.css",
+      "type": "text/css"
+    }
+  ],
+  "robots": "robots.txt"
+}

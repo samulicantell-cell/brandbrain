@@ -1,0 +1,189 @@
+{
+  "url": "https://tyrnava.fi/",
+  "retrieved_at": "2026-12-03T08:11:18.327Z",
+  "pages": [
+    {
+      "url": "https://www.tyrnava.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.tyrnava.fi/asiointi/sentraali.html",
+      "file": "pages/_asiointi_sentraali.html.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.tyrnava.fi/asiointi/arkisto.html",
+      "file": "pages/_asiointi_arkisto.html.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.tyrnava.fi/asiointi/talouspalvelut/laskutusosoite.html",
+      "file": "pages/_asiointi_laskutusosoite-2.html.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.tyrnava.fi/asiointi/lomakkeet.html",
+      "file": "pages/_asiointi_lomakkeet.html.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.tyrnava.fi/asuminen-ja-ymparisto/rakentaminen/lupapiste.html",
+      "file": "pages/_asiointi_lupapiste.html.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.tyrnava.fi/asiointi/talouspalvelut.html",
+      "file": "pages/_asiointi_talouspalvelut.html.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.tyrnava.fi/kulttuuri-ja-vapaa-aika/tilavaraus.html",
+      "file": "pages/_asiointi_tilavaraus.html.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,400;0,700;1,400;1,700&display=swap",
+      "file": "assets/fonts.googleapis.com_css2_family_Source_Sans_Pro_ital_wght_0_400_0_700_1_400_1_700_display_swap",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK1dSBYKcSV-LCoeQqfX1RYOo3qPa7g.ttf",
+      "file": "assets/fonts.gstatic.com_s_sourcesanspro_v24_6xK1dSBYKcSV-LCoeQqfX1RYOo3qPa7g.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZclRdr.ttf",
+      "file": "assets/fonts.gstatic.com_s_sourcesanspro_v24_6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZclRdr.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3aPw.ttf",
+      "file": "assets/fonts.gstatic.com_s_sourcesanspro_v24_6xK3dSBYKcSV-LCoeQqfX1RYOo3aPw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vAkA.ttf",
+      "file": "assets/fonts.gstatic.com_s_sourcesanspro_v24_6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vAkA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/vendor/ab-datepicker-master/css/datepicker.css",
+      "file": "assets/www.tyrnava.fi_media_layout_vendor_ab-datepicker-master_css_datepicker.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/vendor/shariff/shariff.min.css",
+      "file": "assets/www.tyrnava.fi_media_layout_vendor_shariff_shariff.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/build/css/main.css?_=1761205068",
+      "file": "assets/www.tyrnava.fi_media_layout_build_css_main.css___1761205068",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/build/css/print.css?_=1761205070",
+      "file": "assets/www.tyrnava.fi_media_layout_build_css_print.css___1761205070",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/favicon.ico",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_favicon.ico",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/favicon-96x96.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_favicon-96x96.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/favicon-16x16.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_favicon-16x16.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/favicon-32x32.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-57x57.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-57x57.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-60x60.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-60x60.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-72x72.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-72x72.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-76x76.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-76x76.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-114x114.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-114x114.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-120x120.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-120x120.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-144x144.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-144x144.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-152x152.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-152x152.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/apple-icon-180x180.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_apple-icon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/android-icon-192x192.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_android-icon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/favicon/android-icon-144x144.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_favicon_android-icon-144x144.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/cache/tyrna-cc-88va-cc-88_logo_merkki_keskitetty_rgb-9999x125.png",
+      "file": "assets/www.tyrnava.fi_media_cache_tyrna-cc-88va-cc-88_logo_merkki_keskitetty_rgb-9999x125.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/cache/logo_2-688x387.jpg",
+      "file": "assets/www.tyrnava.fi_media_cache_logo_2-688x387.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/layout/img/logos/tyrnava_tyrnava_tunnus_k-cropped-1.png",
+      "file": "assets/www.tyrnava.fi_media_layout_img_logos_tyrnava_tyrnava_tunnus_k-cropped-1.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.tyrnava.fi/media/tyrna-cc-88va-cc-88_logo_merkki_keskitetty_rgb.png",
+      "file": "assets/www.tyrnava.fi_media_tyrna-cc-88va-cc-88_logo_merkki_keskitetty_rgb.png",
+      "type": "image/png"
+    }
+  ],
+  "robots": ""
+}

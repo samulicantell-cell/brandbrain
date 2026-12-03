@@ -1,0 +1,184 @@
+{
+  "url": "https://ilvesfootball.com/",
+  "retrieved_at": "2026-12-03T08:08:58.541Z",
+  "pages": [
+    {
+      "url": "https://www.ilvesfootball.com/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilvesfootball.com/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilvesfootball.com/ottelut/",
+      "file": "pages/_ottelut_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilvesfootball.com/otteluliput/",
+      "file": "pages/_otteluliput_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilvesfootball.com/kausikortit/",
+      "file": "pages/_kausikortit_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilvesfootball.com/kausikorttiedut/",
+      "file": "pages/_kausikorttiedut_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilvesfootball.com/mercedes-club/",
+      "file": "pages/_mercedes-club_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilvesfootball.com/otteluinfo/",
+      "file": "pages/_otteluinfo_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.ilvesfootball.com/fav/apple-touch-icon.png",
+      "file": "assets/www.ilvesfootball.com_fav_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/fav/favicon-32x32.png",
+      "file": "assets/www.ilvesfootball.com_fav_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/fav/favicon-16x16.png",
+      "file": "assets/www.ilvesfootball.com_fav_favicon-16x16.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/fav/android-chrome-192x192.png",
+      "file": "assets/www.ilvesfootball.com_fav_android-chrome-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/fav/android-chrome-512x512.png",
+      "file": "assets/www.ilvesfootball.com_fav_android-chrome-512x512.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/fav/favicon.ico",
+      "file": "assets/www.ilvesfootball.com_fav_favicon.ico",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.6",
+      "file": "assets/www.ilvesfootball.com_wp-content_plugins_contact-form-7_includes_css_styles.css_ver_6.1.6",
+      "type": "text/css"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Poppins:500%2C700&#038;display=swap&#038;ver=7.0.2",
+      "file": "assets/fonts.googleapis.com_css_family_Poppins_500_2C700_038_display_swap_038_ver_7.0.2",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf",
+      "file": "assets/fonts.gstatic.com_s_poppins_v24_pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf",
+      "file": "assets/fonts.gstatic.com_s_poppins_v24_pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/themes/football/css/style-143.min.css?ver=8.33.1",
+      "file": "assets/www.ilvesfootball.com_wp-content_themes_football_css_style-143.min.css_ver_8.33.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/uploads/2026/10/Ilves_Logoplanssi_Vaaka-1500x844.jpg",
+      "file": "assets/www.ilvesfootball.com_wp-content_uploads_2026_10_Ilves_Logoplanssi_Vaaka-1500x844.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/uploads/2024/11/ilvescom-logo.png",
+      "file": "assets/www.ilvesfootball.com_wp-content_uploads_2024_11_ilvescom-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/uploads/2024/04/ilves_social-share.jpg",
+      "file": "assets/www.ilvesfootball.com_wp-content_uploads_2024_04_ilves_social-share.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/Ilves.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_Ilves.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/KuPS.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_KuPS.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/VPS.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_VPS.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/SJK.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_SJK.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/HJK.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_HJK.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/TPS.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_TPS.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/Stjarnan.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_Stjarnan.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/P-Iirot.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_P-Iirot.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/media/teams/MP.webp",
+      "file": "assets/www.ilvesfootball.com_media_teams_MP.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/uploads/2025/02/1W1A5860-1300x867.jpg",
+      "file": "assets/www.ilvesfootball.com_wp-content_uploads_2025_02_1W1A5860-1300x867.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/uploads/2026/11/Ilves_Kausikortit2027_Hero-1300x731.jpg",
+      "file": "assets/www.ilvesfootball.com_wp-content_uploads_2026_11_Ilves_Kausikortit2027_Hero-1300x731.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/uploads/2025/02/R62_4249-1300x867.jpg",
+      "file": "assets/www.ilvesfootball.com_wp-content_uploads_2025_02_R62_4249-1300x867.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.ilvesfootball.com/wp-content/uploads/2024/10/Ilves-SJK-02-1300x867.jpg",
+      "file": "assets/www.ilvesfootball.com_wp-content_uploads_2024_10_Ilves-SJK-02-1300x867.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

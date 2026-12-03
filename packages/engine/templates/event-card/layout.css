@@ -4,7 +4,7 @@
 .logos { display: flex; gap: 1.5vw; height: 6.6vw; }
 .logos img { height: 100%; width: auto; }
 .main { display: flex; flex-direction: column; gap: 2vw; }
-.type { font: 500 2.6vw/1.2 var(--bb-typography-body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--bb-color-role-accent); max-height: 3.2vw; overflow: hidden; white-space: nowrap; }
+.type { font: 500 2.6vw/1.2 var(--bb-typography-body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--bb-color-derived-accent-text); max-height: 3.2vw; overflow: hidden; white-space: nowrap; }
 .name { font: 600 6.4vw/1.05 var(--bb-typography-heading); letter-spacing: -0.02em; max-height: calc(2 * 1.05 * 6.4vw); overflow: hidden; overflow-wrap: anywhere; hyphens: manual; }
 .facts { display: flex; flex-direction: column; gap: 1.2vw; }
 .rule { border: 0; border-top: 0.25vw solid var(--bb-color-role-text); margin: 0 0 1.5vw; }

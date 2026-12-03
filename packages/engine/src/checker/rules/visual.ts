@@ -41,11 +41,14 @@ export const typographyRule: Rule = (ctx) => {
   const { layout, brain } = ctx;
   if (!layout) return out;
   const fonts = fontFamilies(brain.tokens);
-  const allowed = new Set(fonts.all.map((f) => f.toLowerCase()));
+  const subs = ctx.fontSubstitutes ?? {};
+  const allowed = new Set([...fonts.all, ...Object.values(subs)].map((f) => f.toLowerCase()));
+  const substituted = new Set(Object.values(subs).map((f) => f.toLowerCase()));
   for (const s of layout.slots) {
     if (!s.text || s.kind === "logo") continue;
     const fam = firstFamily(s.fontFamily).toLowerCase();
     if (!allowed.has(fam)) out.push({ id: "typography.brand-fonts", severity: "block", location: s.slot, message: `font "${firstFamily(s.fontFamily)}" is not a brand font (${fonts.all.join(", ")})` });
+    else if (substituted.has(fam)) out.push({ id: "typography.substitute", severity: "warn", location: s.slot, message: `brand font substituted with ${firstFamily(s.fontFamily)} (no font file; licence or file missing)` });
     const ratio = s.lineHeight / s.fontSize;
     if (ratio < 1.0 || ratio > 1.6) out.push({ id: "typography.line-height", severity: "warn", location: s.slot, message: `line-height ${ratio.toFixed(2)} outside 1.0–1.6` });
     if (s.kind === "headline" && s.lines >= 2 && s.lastLineWords === 1 && s.text.split(/\s+/).length >= 4) {

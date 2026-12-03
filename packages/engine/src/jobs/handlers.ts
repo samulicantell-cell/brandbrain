@@ -61,6 +61,14 @@ function writeProgress(stores: Stores, p: BuildProgress): Promise<void> {
   return next;
 }
 
+/** Deterministic shortening for a text that did not fit: first clause, else the first ~60 % of the words. */
+export function shortenText(text: string): string {
+  const clause = text.split(/[,;:–—(]/)[0]!.trim();
+  if (clause.length >= 8 && clause.length < text.length) return clause.replace(/[.!?]$/, "");
+  const words = text.split(/\s+/);
+  return words.slice(0, Math.max(2, Math.ceil(words.length * 0.6))).join(" ").replace(/[,.;:!?]$/, "");
+}
+
 /** The brief for the samples comes from the site itself (one-line brand), never from a model. */
 export function sampleBrief(brain: Brain): string {
   const line = brain.brandMd.split("\n").find((l) => l.trim() && !l.startsWith("#"))?.trim() ?? brain.meta.display_name;
@@ -91,9 +99,21 @@ export async function renderSamples(brain: Brain, stores: Stores, buildId: strin
     // text autofixes first, then render + full check
     const pre = check({ brain, lang, texts: slotTexts(slots), slots, template, formatId: s.formatId });
     for (const [k, v] of Object.entries(pre.fixedTexts)) if (typeof slots[k] === "string") slots[k] = v;
-    const withB = buildHtml({ template, formatId: s.formatId, variant: "a", slots, brain, lang });
-    const r1 = await render(withB);
-    const rep1 = check({ brain, lang, texts: slotTexts(slots), slots, template, formatId: s.formatId, layout: r1.layout });
+    let withB = buildHtml({ template, formatId: s.formatId, variant: "a", slots, brain, lang });
+    let r1 = await render(withB);
+    let rep1 = check({ brain, lang, texts: slotTexts(slots), slots, template, formatId: s.formatId, layout: r1.layout, fontSubstitutes: withB.substitutes });
+    // layout blocks (too many lines / overflow in a wide font): shorten the offending text once and re-render
+    const layoutBlocks = rep1.findings.filter((f) => f.severity === "block" && /^layout\.(lines|overflow)$/.test(f.id) && typeof slots[f.location] === "string");
+    if (layoutBlocks.length) {
+      for (const f of layoutBlocks) {
+        const shorter = shortenText(slots[f.location] as string);
+        // a shortened text must still pass the text rules (a cut can expose a number); otherwise the brand name
+        slots[f.location] = check({ brain, lang, texts: { t: shorter }, template, formatId: s.formatId }).blocks ? brain.meta.display_name : shorter;
+      }
+      withB = buildHtml({ template, formatId: s.formatId, variant: "a", slots, brain, lang });
+      r1 = await render(withB);
+      rep1 = check({ brain, lang, texts: slotTexts(slots), slots, template, formatId: s.formatId, layout: r1.layout, fontSubstitutes: withB.substitutes });
+    }
     const withoutB = buildHtml({ template: loadTemplate(s.template), formatId: s.formatId, variant: "a", slots, brain: plain, lang });
     const r2 = await render(withoutB);
     const rep2 = check({ brain: plain, lang, texts: slotTexts(slots), slots, template, formatId: s.formatId, layout: r2.layout });
@@ -194,7 +214,7 @@ export const handlers: Record<string, JobHandler> = {
     const r = await render(built, { pdf: p.pdf ?? template.def.export === "pdf" });
     for (const [i, png] of r.pngs.entries()) await stores.blobs.put(`renders/${p.key}-${i + 1}.png`, png, "image/png");
     if (r.pdf) await stores.blobs.put(`renders/${p.key}.pdf`, r.pdf, "application/pdf");
-    const report = check({ brain, lang: p.lang, texts: slotTexts(p.slots), slots: p.slots, template, formatId: p.formatId, layout: r.layout });
+    const report = check({ brain, lang: p.lang, texts: slotTexts(p.slots), slots: p.slots, template, formatId: p.formatId, layout: r.layout, fontSubstitutes: built.substitutes });
     return { pages: r.pngs.length, blocks: report.blocks, warns: report.warns, findings: report.findings.map(({ apply, ...f }) => f) };
   },
 

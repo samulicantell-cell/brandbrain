@@ -1,0 +1,124 @@
+{
+  "url": "https://granlund.fi/",
+  "retrieved_at": "2026-12-03T08:07:20.672Z",
+  "pages": [
+    {
+      "url": "https://www.granlund.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.granlund.fi/meista/",
+      "file": "pages/_meista_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.granlund.fi/ura-meilla/",
+      "file": "pages/_ura-meilla_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.granlund.fi/medialle/",
+      "file": "pages/_medialle_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.granlund.fi/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.granlund.fi/palvelut/",
+      "file": "pages/_palvelut_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.granlund.fi/blog/palvelut/talotekniikkasuunnittelu/",
+      "file": "pages/_blog_palvelut_talotekniikkasuunnittelu_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.granlund.fi/blog/palvelut/lvi-suunnittelu/",
+      "file": "pages/_blog_palvelut_lvi-suunnittelu_.html",
+      "status": 503
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.granlund.fi/wp-content/plugins/polylang-pro/css/build/language-switcher.min.css",
+      "file": "assets/www.granlund.fi_wp-content_plugins_polylang-pro_css_build_language-switcher.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/plugins/polylang-pro/css/build/navigation-language-switcher.min.css",
+      "file": "assets/www.granlund.fi_wp-content_plugins_polylang-pro_css_build_navigation-language-switcher.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/themes/everblox/dist/slider.bb2caa4d0e3b0b8ea49d.css",
+      "file": "assets/www.granlund.fi_wp-content_themes_everblox_dist_slider.bb2caa4d0e3b0b8ea49d.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/themes/everblox/dist/frontend.ce6dca3f6e81fe87fa98.css",
+      "file": "assets/www.granlund.fi_wp-content_themes_everblox_dist_frontend.ce6dca3f6e81fe87fa98.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2021/05/cropped-granlund_favicon_color_512x512px-32x32.png",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2021_05_cropped-granlund_favicon_color_512x512px-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2021/05/cropped-granlund_favicon_color_512x512px-192x192.png",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2021_05_cropped-granlund_favicon_color_512x512px-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2021/05/cropped-granlund_favicon_color_512x512px-180x180.png",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2021_05_cropped-granlund_favicon_color_512x512px-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/themes/everblox/assets/img/logo-white-square.png",
+      "file": "assets/www.granlund.fi_wp-content_themes_everblox_assets_img_logo-white-square.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/plugins/webtoffee-cookie-consent/lite/frontend/images/webtoffee.svg",
+      "file": "assets/www.granlund.fi_wp-content_plugins_webtoffee-cookie-consent_lite_frontend_images_webtoffee.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2025/07/2025-kaide-nainen-3-web.jpg",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2025_07_2025-kaide-nainen-3-web.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2021/04/Rakennuttaja-tyomaalla-2024-tyomaa-taustalla-web.jpg",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2021_04_Rakennuttaja-tyomaalla-2024-tyomaa-taustalla-web.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2021/05/kokoushuone-kaytava-tulossa-lahella-ppt-1.jpg",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2021_05_kokoushuone-kaytava-tulossa-lahella-ppt-1.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2025/08/2025-rakennus-nainen-puita-3-ppt-1.jpg",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2025_08_2025-rakennus-nainen-puita-3-ppt-1.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2026/11/2026-seinajoki-naiset-web-2.jpg",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2026_11_2026-seinajoki-naiset-web-2.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.granlund.fi/wp-content/uploads/2023/05/OYS-asiantuntijat-kavelevat-kaukaa-ppt-800x450.jpg",
+      "file": "assets/www.granlund.fi_wp-content_uploads_2023_05_OYS-asiantuntijat-kavelevat-kaukaa-ppt-800x450.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

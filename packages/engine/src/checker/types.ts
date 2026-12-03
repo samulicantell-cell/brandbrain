@@ -26,6 +26,8 @@ export interface CheckContext {
   template?: Template;
   formatId?: string;
   layout?: LayoutReport;
+  /** brand family → pinned family the renderer substituted (allowed by the brand-fonts rule, reported as a warn). */
+  fontSubstitutes?: Record<string, string>;
   /** Flags the brief or template may set (ad, discount, b2b_email, ai_image). */
   flags?: { paid?: boolean; discount?: boolean; b2bEmail?: boolean; aiImage?: boolean };
 }

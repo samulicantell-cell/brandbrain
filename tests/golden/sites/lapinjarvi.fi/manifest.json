@@ -1,0 +1,369 @@
+{
+  "url": "https://lapinjarvi.fi/",
+  "retrieved_at": "2026-12-03T08:11:42.217Z",
+  "pages": [
+    {
+      "url": "https://lapinjarvi.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://lapinjarvi.fi/sv/",
+      "file": "pages/_sv_.html",
+      "status": 200
+    },
+    {
+      "url": "https://lapinjarvi.fi/asioi-ja-vaikuta/",
+      "file": "pages/_asioi-ja-vaikuta_.html",
+      "status": 200
+    },
+    {
+      "url": "https://lapinjarvi.fi/asuminen-ja-ymparisto/",
+      "file": "pages/_asuminen-ja-ymparisto_.html",
+      "status": 200
+    },
+    {
+      "url": "https://lapinjarvi.fi/hyvinvointipalvelut/",
+      "file": "pages/_hyvinvointipalvelut_.html",
+      "status": 200
+    },
+    {
+      "url": "https://lapinjarvi.fi/kulttuuri-ja-vapaa-aika/",
+      "file": "pages/_kulttuuri-ja-vapaa-aika_.html",
+      "status": 200
+    },
+    {
+      "url": "https://lapinjarvi.fi/paatoksenteko/",
+      "file": "pages/_paatoksenteko_.html",
+      "status": 200
+    },
+    {
+      "url": "https://lapinjarvi.fi/tietoa/",
+      "file": "pages/_tietoa_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://fonts.googleapis.com/css?family=Lato:100,100italic,300,300italic,regular,italic,700,700italic,900,900italic|EB+Garamond:regular",
+      "file": "assets/fonts.googleapis.com_css_family_Lato_100_100italic_300_300italic_regular_italic_700_700italic_900_900italic_EB_Garamond_",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGDmQSNjdsmc35JDF1K5E55YMjF_7DPuGi-6_RkBI96.ttf",
+      "file": "assets/fonts.gstatic.com_s_ebgaramond_v33_SlGDmQSNjdsmc35JDF1K5E55YMjF_7DPuGi-6_RkBI96.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u-w4BMUTPHjxsIPx-oPCc.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u-w4BMUTPHjxsIPx-oPCc.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI9w2_Gwfo.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u_w4BMUTPHjxsI9w2_Gwfo.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAXC-v.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u8w4BMUTPHjxsAXC-v.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_Gwfo.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u_w4BMUTPHjxsI5wq_Gwfo.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI3wi_Gwfo.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u_w4BMUTPHjxsI3wi_Gwfo.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHh30AXC-v.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u8w4BMUTPHh30AXC-v.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwiPHA.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u9w4BMUTPHh7USSwiPHA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wWw.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6uyw4BMUTPHjx4wWw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPHA.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u9w4BMUTPHh6UVSwiPHA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50XSwiPHA.ttf",
+      "file": "assets/fonts.gstatic.com_s_lato_v25_S6u9w4BMUTPHh50XSwiPHA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-includes/css/dist/block-library/style.min.css?ver=7.0.9",
+      "file": "assets/lapinjarvi.fi_wp-includes_css_dist_block-library_style.min.css_ver_7.0.9",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/polylang-pro/css/build/language-switcher.min.css?ver=3.9.2",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_polylang-pro_css_build_language-switcher.min.css_ver_3.9.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/polylang-pro/css/build/navigation-language-switcher.min.css?ver=3.9.2",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_polylang-pro_css_build_navigation-language-switcher.min.css_ver_3.9.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/syntax-highlighting-code-block/vendor/scrivo/highlight-php/styles/default.css?ver=1.5.2",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_syntax-highlighting-code-block_vendor_scrivo_highlight-php_styles_default.css_ver_1.5.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_contact-form-7_includes_css_styles.css_ver_6.1.7",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/cubescom_event_annouce/style.css?ver=7.0.9",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_cubescom_event_annouce_style.css_ver_7.0.9",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/devvn-image-hotspot/frontend/css/jquery.powertip.min.css?ver=1.2.0",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_devvn-image-hotspot_frontend_css_jquery.powertip.min.css_ver_1.2.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/devvn-image-hotspot/frontend/css/maps_points.css?ver=1.3.0",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_devvn-image-hotspot_frontend_css_maps_points.css_ver_1.3.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/the-events-calendar/build/css/tribe-events-single-skeleton.css?ver=6.18.4.1",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_the-events-calendar_build_css_tribe-events-single-skeleton.css_ver_6.18.4.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/the-events-calendar/build/css/tribe-events-single-full.css?ver=6.18.4.1",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_the-events-calendar_build_css_tribe-events-single-full.css_ver_6.18.4.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/the-events-calendar/build/css/integrations/plugins/elementor/widgets/widget-base.css?ver=6.18.4.1",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_the-events-calendar_build_css_integrations_plugins_elementor_widgets_widget-base.css_ve",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/themes/generatepress/style.css?ver=1.0.2",
+      "file": "assets/lapinjarvi.fi_wp-content_themes_generatepress_style.css_ver_1.0.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/themes/generatepress/assets/css/all.min.css?ver=3.6.1",
+      "file": "assets/lapinjarvi.fi_wp-content_themes_generatepress_assets_css_all.min.css_ver_3.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/themes/generatepress/assets/css/components/font-icons.min.css?ver=3.6.1",
+      "file": "assets/lapinjarvi.fi_wp-content_themes_generatepress_assets_css_components_font-icons.min.css_ver_3.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/themes/generatepress/assets/fonts/generatepress.woff2",
+      "file": "assets/lapinjarvi.fi_wp-content_themes_generatepress_assets_fonts_generatepress.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/themes/generatepress/assets/fonts/generatepress.woff",
+      "file": "assets/lapinjarvi.fi_wp-content_themes_generatepress_assets_fonts_generatepress.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/themes/generatepress/assets/fonts/generatepress.ttf",
+      "file": "assets/lapinjarvi.fi_wp-content_themes_generatepress_assets_fonts_generatepress.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/themes/gene-lapinjarvi/style.css?ver=1736747436",
+      "file": "assets/lapinjarvi.fi_wp-content_themes_gene-lapinjarvi_style.css_ver_1736747436",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/searchwp-live-ajax-search/assets/styles/frontend/search-forms.min.css?ver=1.8.8",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_searchwp-live-ajax-search_assets_styles_frontend_search-forms.min.css_ver_1.8.8",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/searchwp-live-ajax-search/assets/styles/style.min.css?ver=1.8.8",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_searchwp-live-ajax-search_assets_styles_style.min.css_ver_1.8.8",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/add-to-any/addtoany.min.css?ver=1.16",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_add-to-any_addtoany.min.css_ver_1.16",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/gdpr-cookie-compliance/dist/styles/gdpr-main.css?ver=5.3.1",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_gdpr-cookie-compliance_dist_styles_gdpr-main.css_ver_5.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/gdpr-cookie-compliance/dist/fonts/nunito-v8-latin-regular.woff2",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_gdpr-cookie-compliance_dist_fonts_nunito-v8-latin-regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/gdpr-cookie-compliance/dist/fonts/nunito-v8-latin-regular.woff",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_gdpr-cookie-compliance_dist_fonts_nunito-v8-latin-regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/gdpr-cookie-compliance/dist/fonts/nunito-v8-latin-regular.ttf",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_gdpr-cookie-compliance_dist_fonts_nunito-v8-latin-regular.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/gdpr-cookie-compliance/dist/fonts/nunito-v8-latin-700.woff2",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_gdpr-cookie-compliance_dist_fonts_nunito-v8-latin-700.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/gdpr-cookie-compliance/dist/fonts/nunito-v8-latin-700.woff",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_gdpr-cookie-compliance_dist_fonts_nunito-v8-latin-700.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/gdpr-cookie-compliance/dist/fonts/nunito-v8-latin-700.ttf",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_gdpr-cookie-compliance_dist_fonts_nunito-v8-latin-700.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap",
+      "file": "assets/fonts.googleapis.com_css2_family_Montserrat_wght_100_200_300_400_500_600_700_800_900_display_swap",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Uw-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Uw-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Ew-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Ew-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC70w-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC70w-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap",
+      "file": "assets/fonts.googleapis.com_css2_family_Playfair_Display_wght_400_500_600_700_display_swap",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_playfairdisplay_v40_nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKd3vUDQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_playfairdisplay_v40_nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKd3vUDQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_playfairdisplay_v40_nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_playfairdisplay_v40_nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/uploads/icon.png",
+      "file": "assets/lapinjarvi.fi_wp-content_uploads_icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/resources/flow-flow/css/stream-id3.css?ver=1677752742",
+      "file": "assets/lapinjarvi.fi_wp-content_resources_flow-flow_css_stream-id3.css_ver_1677752742",
+      "type": "text/css"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/uploads/2023logo.png",
+      "file": "assets/lapinjarvi.fi_wp-content_uploads_2023logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/plugins/gdpr-cookie-compliance/dist/images/gdpr-logo.png",
+      "file": "assets/lapinjarvi.fi_wp-content_plugins_gdpr-cookie-compliance_dist_images_gdpr-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/uploads/kirkonkylan-raitti-1-1-scaled.jpg",
+      "file": "assets/lapinjarvi.fi_wp-content_uploads_kirkonkylan-raitti-1-1-scaled.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/uploads/kunnantalo_syksy-scaled.jpg",
+      "file": "assets/lapinjarvi.fi_wp-content_uploads_kunnantalo_syksy-scaled.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/uploads/02-2-1024x683.jpg",
+      "file": "assets/lapinjarvi.fi_wp-content_uploads_02-2-1024x683.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/uploads/IMG_0215-1-1024x768.jpg",
+      "file": "assets/lapinjarvi.fi_wp-content_uploads_IMG_0215-1-1024x768.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://lapinjarvi.fi/wp-content/uploads/20230228_131549-rotated.jpg",
+      "file": "assets/lapinjarvi.fi_wp-content_uploads_20230228_131549-rotated.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

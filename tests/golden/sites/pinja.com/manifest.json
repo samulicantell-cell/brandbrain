@@ -1,0 +1,349 @@
+{
+  "url": "https://pinja.com/",
+  "retrieved_at": "2026-12-03T07:58:45.606Z",
+  "pages": [
+    {
+      "url": "https://pinja.com/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://pinja.com/knowledge-base",
+      "file": "pages/_knowledge-base.html",
+      "status": 200
+    },
+    {
+      "url": "https://pinja.com/contact-us/support-and-customer-service",
+      "file": "pages/_contact-us_support-and-customer-service.html",
+      "status": 200
+    },
+    {
+      "url": "https://pinja.com/pinja-fusion",
+      "file": "pages/_pinja-fusion.html",
+      "status": 200
+    },
+    {
+      "url": "https://pinja.com/industries/wood-and-forestry",
+      "file": "pages/_industries_wood-and-forestry.html",
+      "status": 200
+    },
+    {
+      "url": "https://pinja.com/industries/manufacturing",
+      "file": "pages/_industries_manufacturing.html",
+      "status": 200
+    },
+    {
+      "url": "https://pinja.com/industries/bioenergy-and-recycling",
+      "file": "pages/_industries_bioenergy-and-recycling.html",
+      "status": 200
+    },
+    {
+      "url": "https://pinja.com/industries/food-and-beverage",
+      "file": "pages/_industries_food-and-beverage.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://pinja.com/hubfs/Logos/pinja_favicon.png",
+      "file": "assets/pinja.com_hubfs_Logos_pinja_favicon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582064/1795168265928/template_pwr.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582064_1795168265928_template_pwr.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524667067/1795168269681/template_pwr-defer.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524667067_1795168269681_template_pwr-defer.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296496695534/1795168247005/template_pinja-2025.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296496695534_1795168247005_template_pinja-2025.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582029/1795168250469/template_pwr-burger.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582029_1795168250469_template_pwr-burger.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582032/1795168257457/template_scroll-shadow.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582032_1795168257457_template_scroll-shadow.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582027/1795168268609/template_pwr-search.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582027_1795168268609_template_pwr-search.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334876/1795168254835/template_pwr-form.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334876_1795168254835_template_pwr-form.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334850/1795168267575/template_advanced-content.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334850_1795168267575_template_advanced-content.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334869/1795168247726/template_pwr-sec-clients.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334869_1795168247726_template_pwr-sec-clients.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486103235/1795168266633/template__swiper-bundle.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486103235_1795168266633_template__swiper-bundle.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/313252448445/1795168252842/template_pwr-slider.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_313252448445_1795168252842_template_pwr-slider.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334843/1795168250340/template_pwr-sec-txt.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334843_1795168250340_template_pwr-sec-txt.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/463421398240/1795168251012/template_pwr-image.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_463421398240_1795168251012_template_pwr-image.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524666058/1795168269401/template_pwr-touch.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524666058_1795168269401_template_pwr-touch.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524666086/1795168261484/template_pwr-sec-image.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524666086_1795168261484_template_pwr-sec-image.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582035/1795168247462/template_pwr-sec-testimonials.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582035_1795168247462_template_pwr-sec-testimonials.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524666083/1795168252040/template_pwr-testimonial.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524666083_1795168252040_template_pwr-testimonial.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524666068/1795168250218/template_pwr-avatar.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524666068_1795168250218_template_pwr-avatar.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582037/1795168276203/template_pwr-mini.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582037_1795168276203_template_pwr-mini.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486102262/1795168247729/template_pwr-sec-simple.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486102262_1795168247729_template_pwr-sec-simple.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582033/1795168280073/template_pwr-filter.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582033_1795168280073_template_pwr-filter.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486102254/1795168257899/template_pwr-simple.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486102254_1795168257899_template_pwr-simple.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486102233/1795168268770/template_pwr-sec-cta.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486102233_1795168268770_template_pwr-sec-cta.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334873/1795168260333/template_pwr-boxed.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334873_1795168260333_template_pwr-boxed.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486102211/1795168262674/template_pwr-sec-services.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486102211_1795168262674_template_pwr-sec-services.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524666078/1795168250207/template_pwr-services.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524666078_1795168250207_template_pwr-services.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524665074/1795168249376/template_pwr-link.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524665074_1795168249376_template_pwr-link.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524666095/1795168278973/template__plyr.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524666095_1795168278973_template__plyr.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582019/1795168269128/template_pwr-footer.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582019_1795168269128_template_pwr-footer.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582034/1795168255237/template_pwr-social.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582034_1795168255237_template_pwr-social.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524667068/1795168255004/template_pwr-transitions.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524667068_1795168255004_template_pwr-transitions.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486103250/1795168245183/template_custom-styles.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486103250_1795168245183_template_custom-styles.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/2025/Pinja_nimilogo.svg",
+      "file": "assets/pinja.com_hubfs_2025_Pinja_nimilogo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/Images%20from%20old%20site/tekoaly-ja-koneoppiminen-header.jpg?width=300&amp;name=tekoaly-ja-koneoppiminen-header.jpg",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_Images_20from_20old_20site_tekoaly-ja-koneoppiminen-header.jpg_width_300_amp_name_tekoaly-ja-",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/Images%20from%20old%20site/tekoaly-ja-koneoppiminen-header.jpg?width=767&amp;name=tekoaly-ja-koneoppiminen-header.jpg",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_Images_20from_20old_20site_tekoaly-ja-koneoppiminen-header.jpg_width_767_amp_name_tekoaly-ja-",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/Images%20from%20old%20site/tekoaly-ja-koneoppiminen-header.jpg?width=991&amp;name=tekoaly-ja-koneoppiminen-header.jpg",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_Images_20from_20old_20site_tekoaly-ja-koneoppiminen-header.jpg_width_991_amp_name_tekoaly-ja-",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/Images%20from%20old%20site/tekoaly-ja-koneoppiminen-header.jpg?width=1199&amp;name=tekoaly-ja-koneoppiminen-header.jpg",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_Images_20from_20old_20site_tekoaly-ja-koneoppiminen-header.jpg_width_1199_amp_name_tekoaly-ja",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/Images%20from%20old%20site/tekoaly-ja-koneoppiminen-header.jpg?width=2000&amp;name=tekoaly-ja-koneoppiminen-header.jpg",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_Images_20from_20old_20site_tekoaly-ja-koneoppiminen-header.jpg_width_2000_amp_name_tekoaly-ja",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/Placeholders/Pinja.webp?width=300&amp;name=Pinja.webp",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_Placeholders_Pinja.webp_width_300_amp_name_Pinja.webp",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582010/1795168270762/template_pwr-sec-posts.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582010_1795168270762_template_pwr-sec-posts.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334842/1795168273302/template_pwr-post.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334842_1795168273302_template_pwr-post.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/hero-images/Logo-transparent.png?width=300&amp;name=Logo-transparent.png",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_hero-images_Logo-transparent.png_width_300_amp_name_Logo-transparent.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/hero-images/Logo-transparent.png?width=767&amp;name=Logo-transparent.png",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_hero-images_Logo-transparent.png_width_767_amp_name_Logo-transparent.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/hero-images/Logo-transparent.png?width=991&amp;name=Logo-transparent.png",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_hero-images_Logo-transparent.png_width_991_amp_name_Logo-transparent.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/hero-images/Logo-transparent.png?width=1199&amp;name=Logo-transparent.png",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_hero-images_Logo-transparent.png_width_1199_amp_name_Logo-transparent.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/2025/hero-images/Logo-transparent.png?width=2000&amp;name=Logo-transparent.png",
+      "file": "assets/pinja.com_hs-fs_hubfs_2025_hero-images_Logo-transparent.png_width_2000_amp_name_Logo-transparent.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://pinja.com/hs-fs/hubfs/Pinja/headerkuva_tietopankki_01.jpg?width=300&amp;name=headerkuva_tietopankki_01.jpg",
+      "file": "assets/pinja.com_hs-fs_hubfs_Pinja_headerkuva_tietopankki_01.jpg_width_300_amp_name_headerkuva_tietopankki_01.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486102224/1795168272200/template_pwr-sec-split.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486102224_1795168272200_template_pwr-sec-split.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296524666043/1795168263070/template_pwr-sec-stats.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296524666043_1795168263070_template_pwr-sec-stats.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582018/1795168275710/template_pwr-stat.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582018_1795168275710_template_pwr-stat.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485582031/1795168254027/template_pwr-sec-accordion.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485582031_1795168254027_template_pwr-sec-accordion.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334846/1795168266629/template_pwr-accordion.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334846_1795168266629_template_pwr-accordion.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334879/1795168262388/template_pwr-tabs.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334879_1795168262388_template_pwr-tabs.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486102253/1795168266486/template_pwr-sec-form.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486102253_1795168266486_template_pwr-sec-form.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485581031/1795168258711/template_pwr-sec-steps.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485581031_1795168258711_template_pwr-sec-steps.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296485581041/1795168275613/template_pwr-step.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296485581041_1795168275613_template_pwr-step.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486102212/1795168250120/template_pwr-sec-video.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486102212_1795168250120_template_pwr-sec-video.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296523334888/1795168245917/template__glightbox.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296523334888_1795168245917_template__glightbox.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://pinja.com/hubfs/hub_generated/template_assets/1/296486102248/1795168253986/template_pwr-sub-steps.min.css",
+      "file": "assets/pinja.com_hubfs_hub_generated_template_assets_1_296486102248_1795168253986_template_pwr-sub-steps.min.css",
+      "type": "text/css; charset=utf-8"
+    }
+  ],
+  "robots": "robots.txt"
+}

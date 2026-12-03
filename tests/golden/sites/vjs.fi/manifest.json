@@ -1,0 +1,324 @@
+{
+  "url": "https://vjs.fi/",
+  "retrieved_at": "2026-12-03T08:00:23.365Z",
+  "pages": [
+    {
+      "url": "https://vjs.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://vjs.fi/etusivu/uutiset/",
+      "file": "pages/_etusivu_uutiset-2_.html",
+      "status": 200
+    },
+    {
+      "url": "https://vjs.fi/etusivu/etsi-oikea-joukkue/",
+      "file": "pages/_etusivu_etsi-oikea-joukkue_.html",
+      "status": 200
+    },
+    {
+      "url": "https://vjs.fi/etusivu/joukkuetoiminta/",
+      "file": "pages/_etusivu_joukkuetoiminta_.html",
+      "status": 200
+    },
+    {
+      "url": "https://vjs.fi/etusivu/jalkapalloliikunta/",
+      "file": "pages/_etusivu_jalkapalloliikunta_.html",
+      "status": 200
+    },
+    {
+      "url": "https://vjs.fi/vjskeltainen/",
+      "file": "pages/_vjskeltainen_.html",
+      "status": 200
+    },
+    {
+      "url": "https://vjs.fi/etusivu/jalkapalloliikunta/harrasteryhmat/vjs-kipa/",
+      "file": "pages/_etusivu_jalkapalloliikunta_harrasteryhmat_vjs-kipa_.html",
+      "status": 200
+    },
+    {
+      "url": "https://vjs.fi/etusivu/jalkapalloliikunta/harrasteryhmat/miehet-7v7-harraste/",
+      "file": "pages/_etusivu_jalkapalloliikunta_harrasteryhmat_miehet-7v7-harraste_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://vjs.fi/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.5.2",
+      "file": "assets/vjs.fi_wp-content_themes_hello-elementor_assets_css_theme.css_ver_3.5.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/jet-menu/integration/themes/hello-elementor/assets/css/style.css?ver=2.4.18",
+      "file": "assets/vjs.fi_wp-content_plugins_jet-menu_integration_themes_hello-elementor_assets_css_style.css_ver_2.4.18",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/jet-engine/assets/css/frontend.css?ver=3.8.3",
+      "file": "assets/vjs.fi_wp-content_plugins_jet-engine_assets_css_frontend.css_ver_3.8.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/themes/hello-elementor/style.css?ver=6.7.12",
+      "file": "assets/vjs.fi_wp-content_themes_hello-elementor_style.css_ver_6.7.12",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.5.2",
+      "file": "assets/vjs.fi_wp-content_themes_hello-elementor_assets_css_reset.css_ver_3.5.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.5.2",
+      "file": "assets/vjs.fi_wp-content_themes_hello-elementor_assets_css_header-footer.css_ver_3.5.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_css_frontend.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-111988.css?ver=1794481929",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-111988.css_ver_1794481929",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/03/Roboto-Regular-1.ttf",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_03_Roboto-Regular-1.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/03/RobotoSlab-VariableFont_wght.ttf",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_03_RobotoSlab-VariableFont_wght.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Roboto%3A400&#038;subset&#038;ver=6.7.12",
+      "file": "assets/fonts.googleapis.com_css_family_Roboto_3A400_038_subset_038_ver_6.7.12",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf",
+      "file": "assets/fonts.gstatic.com_s_roboto_v51_KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/jet-menu/assets/public/css/public.css?ver=2.4.18",
+      "file": "assets/vjs.fi_wp-content_plugins_jet-menu_assets_public_css_public.css_ver_2.4.18",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.0.4",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor-pro_assets_css_modules_sticky.min.css_ver_4.0.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_css_widget-image.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_lib_animations_styles_e-animation-grow.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor-pro/assets/css/widget-mega-menu.min.css?ver=4.0.4",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor-pro_assets_css_widget-mega-menu.min.css_ver_4.0.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_css_widget-heading.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_css_widget-social-icons.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_css_conditionals_apple-webkit.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_css_widget-spacer.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor-pro/assets/css/widget-call-to-action.min.css?ver=4.0.4",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor-pro_assets_css_widget-call-to-action.min.css_ver_4.0.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor-pro/assets/css/conditionals/transitions.min.css?ver=4.0.4",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor-pro_assets_css_conditionals_transitions.min.css_ver_4.0.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor-pro/assets/css/widget-posts.min.css?ver=4.0.4",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor-pro_assets_css_widget-posts.min.css_ver_4.0.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-112162.css?ver=1794481930",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-112162.css_ver_1794481930",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-111989.css?ver=1794481930",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-111989.css_ver_1794481930",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-111993.css?ver=1794481930",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-111993.css_ver_1794481930",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-115168.css?ver=1794481930",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-115168.css_ver_1794481930",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-113322.css?ver=1794481930",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-113322.css_ver_1794481930",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2023/12/VJS_logo_kilpi_512-150x150.png",
+      "file": "assets/vjs.fi_wp-content_uploads_2023_12_VJS_logo_kilpi_512-150x150.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2023/12/VJS_logo_kilpi_512-300x300.png",
+      "file": "assets/vjs.fi_wp-content_uploads_2023_12_VJS_logo_kilpi_512-300x300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2019/02/VJS_logo_2016_RGB.png",
+      "file": "assets/vjs.fi_wp-content_uploads_2019_02_VJS_logo_2016_RGB.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor-pro/assets/css/widget-breadcrumbs.min.css?ver=4.0.4",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor-pro_assets_css_widget-breadcrumbs.min.css_ver_4.0.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-116468.css?ver=1794484958",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-116468.css_ver_1794484958",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-112802.css?ver=1794481947",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-112802.css_ver_1794481947",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.0.4",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor-pro_assets_css_widget-nav-menu.min.css_ver_4.0.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/css/widget-nested-accordion.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_css_widget-nested-accordion.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-112082.css?ver=1795604630",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-112082.css_ver_1795604630",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/03/Roboto-Regular-1.ttf",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_03_Roboto-Regular-1.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/02/8A7A3197.jpg",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_02_8A7A3197.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-106011.css?ver=1794493845",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-106011.css_ver_1794493845",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/03/Roboto-Regular-1.ttf",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_03_Roboto-Regular-1.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-114688.css?ver=1794489706",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-114688.css_ver_1794489706",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/03/Roboto-Regular-1.ttf",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_03_Roboto-Regular-1.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/01/VJS-CANVA-5X4-3.png",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_01_VJS-CANVA-5X4-3.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.1.3",
+      "file": "assets/vjs.fi_wp-content_plugins_elementor_assets_css_widget-divider.min.css_ver_4.1.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-113014.css?ver=1795092868",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-113014.css_ver_1795092868",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/03/Roboto-Regular-1.ttf",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_03_Roboto-Regular-1.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://vjs.fi/wp-includes/css/dist/block-library/style.min.css?ver=6.7.12",
+      "file": "assets/vjs.fi_wp-includes_css_dist_block-library_style.min.css_ver_6.7.12",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-113016.css?ver=1796198339",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-113016.css_ver_1796198339",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/03/Roboto-Regular-1.ttf",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_03_Roboto-Regular-1.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2025/08/KiPa_2313.png",
+      "file": "assets/vjs.fi_wp-content_uploads_2025_08_KiPa_2313.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/elementor/css/post-113018.css?ver=1796198895",
+      "file": "assets/vjs.fi_wp-content_uploads_elementor_css_post-113018.css_ver_1796198895",
+      "type": "text/css"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2024/03/Roboto-Regular-1.ttf",
+      "file": "assets/vjs.fi_wp-content_uploads_2024_03_Roboto-Regular-1.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://vjs.fi/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-25-at-11.46.36-e1756111685712.jpeg",
+      "file": "assets/vjs.fi_wp-content_uploads_2025_08_WhatsApp-Image-2025-08-25-at-11.46.36-e1756111685712.jpeg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

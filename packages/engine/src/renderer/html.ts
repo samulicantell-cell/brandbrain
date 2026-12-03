@@ -1,7 +1,7 @@
 import { allColors, colorRoles, fontFamilies, tokensToCss } from "../brain/tokens.ts";
 import type { Brain, Language } from "../brain/types.ts";
 import { escapeHtml, formatPx, getFormat, renderTemplate, type SlotValues, type Template } from "../templates/index.ts";
-import { bestOn } from "./color.ts";
+import { bestOn, contrast } from "./color.ts";
 import { fontAvailable, fontFaceCss } from "./fonts.ts";
 
 export interface BuildInput {
@@ -19,6 +19,8 @@ export interface BuiltHtml {
   pageCount: number;
   /** Fonts the brain asks for that have no renderable file: the renderer fell back to the next family in the stack. */
   missingFonts: string[];
+  /** brand family → pinned family actually rendered (serif-looking names → Fraunces, else Inter) */
+  substitutes: Record<string, string>;
   derived: { onAccent: string; onAction: string };
 }
 
@@ -97,6 +99,22 @@ export function buildHtml(input: BuildInput): BuiltHtml {
   const onAction = bestOn(roles.action ?? roles.accent ?? "#000000", palette);
   const fonts = fontFamilies(brain.tokens);
   const missingFonts = fonts.all.filter((f) => !/^(system-ui|sans-serif|serif|monospace|Georgia|Arial|Helvetica)$/i.test(f) && !fontAvailable(f, brain.files));
+  // substitute: a pinned family of the same class, so the render is deterministic and the checker knows the mapping
+  const substitutes: Record<string, string> = {};
+  for (const f of missingFonts) substitutes[f] = /serif|garamond|playfair|merriweather|lora|baskerville|crimson|cormorant|times|georgia/i.test(f) && !/sans/i.test(f) ? "Fraunces" : "Inter";
+  const typo = (brain.tokens as { typography?: Record<string, { $value?: unknown }> }).typography ?? {};
+  const substituteCss = Object.keys(substitutes).length
+    ? `:root{${Object.entries(typo)
+        .map(([role, t]) => {
+          const v = t?.$value;
+          const stack = Array.isArray(v) ? (v as string[]) : typeof v === "string" ? [v] : null;
+          if (!stack || !substitutes[stack[0]!]) return "";
+          return `--bb-typography-${role}: "${substitutes[stack[0]!]}", ${stack.slice(1).map((s) => (/\s/.test(s) ? `"${s}"` : s)).join(", ")};`;
+        })
+        .join("")}}`
+    : "";
+  // accent used as text on the ground: keep it only when it reads (AA for large text), else the text colour
+  const accentText = roles.accent && roles.background && contrast(roles.accent, roles.background) >= 3 ? roles.accent : (roles.text ?? "#000000");
   const safe = fmt.safe_zone ?? {};
   const scale = fmt.unit === "mm" ? width / fmt.width : 1; // safe zones are given in px of the rendered page unless mm
   const sz = (v?: number) => `${Math.round((v ?? 0) * (fmt.unit === "mm" ? 1 : 1) * (scale === 1 ? 1 : 1))}px`;
@@ -122,9 +140,10 @@ export function buildHtml(input: BuildInput): BuiltHtml {
 <head>
 <meta charset="utf-8">
 <style>
-${fontFaceCss(fonts.all, brain.files)}
+${fontFaceCss([...fonts.all, ...Object.values(substitutes)], brain.files)}
 ${tokensToCss(brain.tokens)}
-:root { --bb-w: ${width}px; --bb-h: ${height}px; --bb-safe-top: ${sz(safe.top)}; --bb-safe-bottom: ${sz(safe.bottom)}; --bb-safe-left: ${sz(safe.left)}; --bb-safe-right: ${sz(safe.right)}; --bb-color-derived-on-accent: ${onAccent}; --bb-color-derived-on-action: ${onAction}; }
+${substituteCss}
+:root { --bb-w: ${width}px; --bb-h: ${height}px; --bb-safe-top: ${sz(safe.top)}; --bb-safe-bottom: ${sz(safe.bottom)}; --bb-safe-left: ${sz(safe.left)}; --bb-safe-right: ${sz(safe.right)}; --bb-color-derived-on-accent: ${onAccent}; --bb-color-derived-on-action: ${onAction}; --bb-color-derived-accent-text: ${accentText}; }
 @page { size: ${width}px ${height}px; margin: 0; }
 ${BASE_CSS}
 ${template.layoutCss}
@@ -137,7 +156,7 @@ ${body}
 </div>
 </body>
 </html>`;
-  return { html, width, height, pageCount, missingFonts, derived: { onAccent, onAction } };
+  return { html, width, height, pageCount, missingFonts, substitutes, derived: { onAccent, onAction } };
 }
 
 function luminanceIsDark(hex: string): boolean {

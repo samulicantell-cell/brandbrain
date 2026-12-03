@@ -1,0 +1,734 @@
+{
+  "url": "https://hel.fi/",
+  "retrieved_at": "2026-12-03T08:10:31.259Z",
+  "pages": [
+    {
+      "url": "https://www.hel.fi/fi",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.hel.fi/fi/uutiset",
+      "file": "pages/_fi_uutiset.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.hel.fi/fi/helsinki-lahellasi",
+      "file": "pages/_fi_helsinki-lahellasi.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.hel.fi/fi/avoimet-tyopaikat",
+      "file": "pages/_fi_avoimet-tyopaikat.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.hel.fi/fi/paatoksenteko-ja-hallinto/osallistu-ja-vaikuta",
+      "file": "pages/_fi_paatoksenteko-ja-hallinto_osallistu-ja-vaikuta.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.hel.fi/fi/asioi-verkossa",
+      "file": "pages/_fi_asioi-verkossa.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.hel.fi/fi",
+      "file": "pages/_fi.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.hel.fi/sv",
+      "file": "pages/_sv.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/src/images/favicon/favicon-32x32.ico",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_src_images_favicon_favicon-32x32.ico",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/src/images/favicon/favicon.svg",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_src_images_favicon_favicon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/src/images/favicon/apple-touch-icon.png",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_src_images_favicon_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_xKbW7lrT-KyapUtRg44aD2skcb-_5mosVHvAe7KU91A.css?delta=0&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyEsOwyAMANELQTgSMsFgS-YjbBLl9lXTRTcjzaOcLAgX29PfbOS5QUVHX-5w-SojgbwfdScjbBh-6NUe4V4doRSOU8DKWC2eoxeu4SSweHOuaG7Cgrpgkoa89gQ5_nLsPncSVsLs9FHDFhIouovx1vD2aCNvwQ_EKEN5",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_xKbW7lrT-KyapUtRg44aD2skcb-_5mosVHvAe7KU91A.css_delta_0_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_C9lYnxUxqpRNgPlGgmh51p2Kqmvh_APGoxXlWfE9h3I.css?delta=1&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyEsOwyAMANELQTgSMsFgS-YjbBLl9lXTRTcjzaOcLAgX29PfbOS5QUVHX-5w-SojgbwfdScjbBh-6NUe4V4doRSOU8DKWC2eoxeu4SSweHOuaG7Cgrpgkoa89gQ5_nLsPncSVsLs9FHDFhIouovx1vD2aCNvwQ_EKEN5",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_C9lYnxUxqpRNgPlGgmh51p2Kqmvh_APGoxXlWfE9h3I.css_delta_1_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_ORWwUKaTk_Yc6NQ1rqMZ1NesiT4pvG5w6xsE524ormg.css?delta=0&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyEsKgDAMANEL1eZIktDQFNIPTaN4e0UXbgbmSaIFDY8tayfUIM_v5rSEK8OHm61LS8th4MQ8cYhBmj5Q4y_R23DSYsIp2GWLKxAah6PwafA21p5c-QZLgS1Q",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_ORWwUKaTk_Yc6NQ1rqMZ1NesiT4pvG5w6xsE524ormg.css_delta_0_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_T3mexaBTRzA-CXnQoqJf8Ruhl9xyIjaXQ9zUqjfAD98.css?delta=1&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyEsKgDAMANEL1eZIktDQFNIPTaN4e0UXbgbmSaIFDY8tayfUIM_v5rSEK8OHm61LS8th4MQ8cYhBmj5Q4y_R23DSYsIp2GWLKxAah6PwafA21p5c-QZLgS1Q",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_T3mexaBTRzA-CXnQoqJf8Ruhl9xyIjaXQ9zUqjfAD98.css_delta_1_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/modules/contrib/helfi_platform_config/fixtures/og-global.png",
+      "file": "assets/www.hel.fi_etusivu-assets_modules_contrib_helfi_platform_config_fixtures_og-global.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_qNYnPDoTL3DhnJXh2SWNUby3fDRKuLhS7C01kDXxRp0.css?delta=0&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJwlyNsNgCAMAMCF0I5ECpRHUiihReP2Jvp5F2URpLUn8onbJEqfTEaupmAw8DoKS0D-7HUHq9QJ_jzUHm6juEqcm5-MlmV1H2XkViBWNH-3VMicPmrUIaDSCydmLPw",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_qNYnPDoTL3DhnJXh2SWNUby3fDRKuLhS7C01kDXxRp0.css_delta_0_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_mdWqO45Adj8RGZE77P3i2rXwGsyoMA5rTOV7nezn5IM.css?delta=1&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJwlyNsNgCAMAMCF0I5ECpRHUiihReP2Jvp5F2URpLUn8onbJEqfTEaupmAw8DoKS0D-7HUHq9QJ_jzUHm6juEqcm5-MlmV1H2XkViBWNH-3VMicPmrUIaDSCydmLPw",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_mdWqO45Adj8RGZE77P3i2rXwGsyoMA5rTOV7nezn5IM.css_delta_1_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/custom/hdbt_subtheme/src/images/walking_by_houses-1026x1026.png",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_custom_hdbt_subtheme_src_images_walking_by_houses-1026x1026.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/src/images/favicon/favicon-32x32.ico",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_src_images_favicon_favicon-32x32.ico",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/src/images/favicon/favicon.svg",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_src_images_favicon_favicon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/src/images/favicon/apple-touch-icon.png",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_src_images_favicon_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/sites/default/files/css/css_Ez-qYhgHVjAG4t__llySwh5p6qE9suSbplbSShFM7nc.css?delta=0&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyEEOAyEIAMAP6fqkDUQqJGiJwDb7-6btoccZ7hhN5RFp9SXBVSYMKvzpBVcd-kTQr09PDKZJ7ZfV41ZZoxhsGBuMvfWdBnr858hliSrO1IvfHjQbgtMb5hsujw",
+      "file": "assets/www.hel.fi_rekry-assets_sites_default_files_css_css_Ez-qYhgHVjAG4t__llySwh5p6qE9suSbplbSShFM7nc.css_delta_0_amp_language",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/sites/default/files/css/css_DlstHSgCkFGFuHVLpEFUR5451-fIHptWH10ExW3nqgQ.css?delta=1&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyEEOAyEIAMAP6fqkDUQqJGiJwDb7-6btoccZ7hhN5RFp9SXBVSYMKvzpBVcd-kTQr09PDKZJ7ZfV41ZZoxhsGBuMvfWdBnr858hliSrO1IvfHjQbgtMb5hsujw",
+      "file": "assets/www.hel.fi_rekry-assets_sites_default_files_css_css_DlstHSgCkFGFuHVLpEFUR5451-fIHptWH10ExW3nqgQ.css_delta_1_amp_language",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff2",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff2",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff2",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff2",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff2",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff2",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff2",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff2",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/rekry-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff",
+      "file": "assets/www.hel.fi_rekry-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/src/images/favicon/favicon-32x32.ico",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_src_images_favicon_favicon-32x32.ico",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/src/images/favicon/favicon.svg",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_src_images_favicon_favicon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/src/images/favicon/apple-touch-icon.png",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_src_images_favicon_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/sites/default/files/css/css_LuCok711geVzk3s6seRzlvCqy0JT3Z3ZotIqUQz4iSk.css?delta=0&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyEEOwyAMBMAPkfAktASDkQxY2KTq73vsHIdL9jjxXk1WhgQmqT2pwOvaIz1r1t7iw_D06aWRB8VG21C2WPZRyP2f-0w9WboxlWBfcxoxw-gHATAoAw",
+      "file": "assets/www.hel.fi_hallinto-assets_sites_default_files_css_css_LuCok711geVzk3s6seRzlvCqy0JT3Z3ZotIqUQz4iSk.css_delta_0_amp_langu",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/sites/default/files/css/css_02HUXMTClCGp8i7fRmWqtpneY4UfmQuZo8CEwo6jZts.css?delta=1&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyEEOwyAMBMAPkfAktASDkQxY2KTq73vsHIdL9jjxXk1WhgQmqT2pwOvaIz1r1t7iw_D06aWRB8VG21C2WPZRyP2f-0w9WboxlWBfcxoxw-gHATAoAw",
+      "file": "assets/www.hel.fi_hallinto-assets_sites_default_files_css_css_02HUXMTClCGp8i7fRmWqtpneY4UfmQuZo8CEwo6jZts.css_delta_1_amp_langu",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff2",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff2",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff2",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff2",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff2",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff2",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff2",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff2",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/hallinto-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff",
+      "file": "assets/www.hel.fi_hallinto-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_DMNMaOhni7nUpJ24UAMrka0gMSkkQf53rJN5X7K6Yj4.css?delta=0&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyFEKwCAIANALVR5pKEkGrknaoNtvsI99vieVAgbeuelFqEleH74ohE-GL7PH1j5aMpzYJpo41LkMtfxT1rBF2l24Jt8efAKh8wMy6yXl",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_DMNMaOhni7nUpJ24UAMrka0gMSkkQf53rJN5X7K6Yj4.css_delta_0_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_T3mexaBTRzA-CXnQoqJf8Ruhl9xyIjaXQ9zUqjfAD98.css?delta=1&amp;language=fi&amp;theme=hdbt_subtheme&amp;include=eJxFyFEKwCAIANALVR5pKEkGrknaoNtvsI99vieVAgbeuelFqEleH74ohE-GL7PH1j5aMpzYJpo41LkMtfxT1rBF2l24Jt8efAKh8wMy6yXl",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_T3mexaBTRzA-CXnQoqJf8Ruhl9xyIjaXQ9zUqjfAD98.css_delta_1_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_xKbW7lrT-KyapUtRg44aD2skcb-_5mosVHvAe7KU91A.css?delta=0&amp;language=sv&amp;theme=hdbt_subtheme&amp;include=eJxFyEsOwyAMANELQTgSMsFgS-YjbBLl9lXTRTcjzaOcLAgX29PfbOS5QUVHX-5w-SojgbwfdScjbBh-6NUe4V4doRSOU8DKWC2eoxeu4SSweHOuaG7Cgrpgkoa89gQ5_nLsPncSVsLs9FHDFhIouovx1vD2aCNvwQ_EKEN5",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_xKbW7lrT-KyapUtRg44aD2skcb-_5mosVHvAe7KU91A.css_delta_0_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/sites/default/files/css/css_C9lYnxUxqpRNgPlGgmh51p2Kqmvh_APGoxXlWfE9h3I.css?delta=1&amp;language=sv&amp;theme=hdbt_subtheme&amp;include=eJxFyEsOwyAMANELQTgSMsFgS-YjbBLl9lXTRTcjzaOcLAgX29PfbOS5QUVHX-5w-SojgbwfdScjbBh-6NUe4V4doRSOU8DKWC2eoxeu4SSweHOuaG7Cgrpgkoa89gQ5_nLsPncSVsLs9FHDFhIouovx1vD2aCNvwQ_EKEN5",
+      "file": "assets/www.hel.fi_etusivu-assets_sites_default_files_css_css_C9lYnxUxqpRNgPlGgmh51p2Kqmvh_APGoxXlWfE9h3I.css_delta_1_amp_langua",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Regular.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-RegularItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-RegularItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Medium.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Medium.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-MediumItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-MediumItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Bold.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Bold.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BoldItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BoldItalic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-Black.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-Black.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff2",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.hel.fi/etusivu-assets/themes/contrib/hdbt/dist/fonts/HelsinkiGrotesk-BlackItalic.woff",
+      "file": "assets/www.hel.fi_etusivu-assets_themes_contrib_hdbt_dist_fonts_HelsinkiGrotesk-BlackItalic.woff",
+      "type": "font/woff"
+    }
+  ],
+  "robots": "robots.txt"
+}

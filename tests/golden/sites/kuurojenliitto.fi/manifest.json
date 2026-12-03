@@ -1,0 +1,199 @@
+{
+  "url": "https://kuurojenliitto.fi/",
+  "retrieved_at": "2026-12-03T08:12:44.155Z",
+  "pages": [
+    {
+      "url": "https://kuurojenliitto.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/",
+      "file": "pages/_yhdistyshuone.html",
+      "status": 200
+    },
+    {
+      "url": "https://kuurojenliitto.fi/tapahtumakalenteri/",
+      "file": "pages/_tapahtumakalenteri_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kuurojenliitto.fi/sv/hem/",
+      "file": "pages/_sv_hem_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kuurojenliitto.fi/ajankohtaista/",
+      "file": "pages/_ajankohtaista_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kuurojenliitto.fi/tilaa-uutiskirje/",
+      "file": "pages/_tilaa-uutiskirje_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kuurojenliitto.fi/avoimet-tyopaikat/",
+      "file": "pages/_avoimet-tyopaikat_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kuurojenliitto.fi/kategoria/silma-tarkkana-blogi/",
+      "file": "pages/_kategoria_silma-tarkkana-blogi_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/assets/images/favicons/blue/apple-touch-icon.png",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_assets_images_favicons_blue_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/assets/images/favicons/blue/favicon-32x32.png",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_assets_images_favicons_blue_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/assets/images/favicons/blue/favicon-16x16.png",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_assets_images_favicons_blue_favicon-16x16.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/assets/images/favicons/blue/safari-pinned-tab.svg",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_assets_images_favicons_blue_safari-pinned-tab.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/public/bundle.css?ver=0.0.151",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_public_bundle.css_ver_0.0.151",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/public/fonts/icomoon.ttf?xrrntt",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_public_fonts_icomoon.ttf_xrrntt",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/public/fonts/icomoon.woff?xrrntt",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_public_fonts_icomoon.woff_xrrntt",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/public/theme/custom-1.css?ver=0.0.151",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_public_theme_custom-1.css_ver_0.0.151",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/plugins/searchwp-live-ajax-search/assets/styles/style.min.css?ver=1.8.8",
+      "file": "assets/kuurojenliitto.fi_wp-content_plugins_searchwp-live-ajax-search_assets_styles_style.min.css_ver_1.8.8",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/plugins/tablepress/css/build/default.css?ver=3.4.1",
+      "file": "assets/kuurojenliitto.fi_wp-content_plugins_tablepress_css_build_default.css_ver_3.4.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/assets/images/kl-nega-fi.svg",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_assets_images_kl-nega-fi.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/uploads/2025/02/Kuurojen-Liitto-logo-sininen-1280x720.png",
+      "file": "assets/kuurojenliitto.fi_wp-content_uploads_2025_02_Kuurojen-Liitto-logo-sininen-1280x720.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/uploads/2020/06/kuurojenliitto-FB.jpg",
+      "file": "assets/kuurojenliitto.fi_wp-content_uploads_2020_06_kuurojenliitto-FB.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/assets/images/favicons/moss/apple-touch-icon.png",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_assets_images_favicons_moss_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/assets/images/favicons/moss/favicon-32x32.png",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_assets_images_favicons_moss_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/assets/images/favicons/moss/favicon-16x16.png",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_assets_images_favicons_moss_favicon-16x16.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/assets/images/favicons/moss/safari-pinned-tab.svg",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_assets_images_favicons_moss_safari-pinned-tab.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/public/bundle.css?ver=0.0.151",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_public_bundle.css_ver_0.0.151",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/public/fonts/icomoon.ttf?xrrntt",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_public_fonts_icomoon.ttf_xrrntt",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/public/fonts/icomoon.woff?xrrntt",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_public_fonts_icomoon.woff_xrrntt",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/public/theme/custom-11.css?ver=0.0.151",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_public_theme_custom-11.css_ver_0.0.151",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/plugins/searchwp-live-ajax-search/assets/styles/style.min.css?ver=1.8.8",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_plugins_searchwp-live-ajax-search_assets_styles_style.min.css_ver_1.8.8",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/plugins/tablepress/css/build/default.css?ver=3.4.1",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_plugins_tablepress_css_build_default.css_ver_3.4.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/themes/kuurojenliitto/assets/images/yhdistyshuone-fi.svg",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_themes_kuurojenliitto_assets_images_yhdistyshuone-fi.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/yhdistyshuone/wp-content/uploads/sites/11/2020/06/yhdistyshuone-verkossa.jpg",
+      "file": "assets/kuurojenliitto.fi_yhdistyshuone_wp-content_uploads_sites_11_2020_06_yhdistyshuone-verkossa.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/uploads/2020/06/kuurojenliitto-twitter.jpg",
+      "file": "assets/kuurojenliitto.fi_wp-content_uploads_2020_06_kuurojenliitto-twitter.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/themes/kuurojenliitto/assets/images/kl-nega-sv.svg",
+      "file": "assets/kuurojenliitto.fi_wp-content_themes_kuurojenliitto_assets_images_kl-nega-sv.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/uploads/2025/02/Kuurojen-Liitto-logo-sininen-SVE-1280x720.png",
+      "file": "assets/kuurojenliitto.fi_wp-content_uploads_2025_02_Kuurojen-Liitto-logo-sininen-SVE-1280x720.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/uploads/2020/06/kuurojenliitto-FB-sv.jpg",
+      "file": "assets/kuurojenliitto.fi_wp-content_uploads_2020_06_kuurojenliitto-FB-sv.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kuurojenliitto.fi/wp-content/uploads/2020/11/mobile-phone-791644_1920-e1606203592526.jpg",
+      "file": "assets/kuurojenliitto.fi_wp-content_uploads_2020_11_mobile-phone-791644_1920-e1606203592526.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": ""
+}

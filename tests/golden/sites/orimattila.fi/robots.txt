@@ -1,0 +1,6 @@
+ User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://orimattila.fi/sitemap.xml
+Sitemap: https://orimattila.fi/en/sitemap.xml

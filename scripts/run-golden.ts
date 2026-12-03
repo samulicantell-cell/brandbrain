@@ -31,6 +31,7 @@ async function serve(site: Site) {
   const byPath = new Map<string, { file: string; type?: string }>();
   if (manifest) {
     for (const p of manifest.pages) byPath.set(new URL(p.url).pathname.replace(/\/$/, "") || "/", { file: p.file });
+    if (!byPath.has("/")) byPath.set("/", { file: "index.html" });
     for (const a of manifest.assets) byPath.set(new URL(a.url).pathname + new URL(a.url).search, { file: a.file, type: a.type });
     if (existsSync(join(site.dir, "robots.txt"))) byPath.set("/robots.txt", { file: "robots.txt", type: "text/plain" });
   }

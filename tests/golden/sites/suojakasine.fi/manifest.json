@@ -1,0 +1,59 @@
+{
+  "url": "https://suojakasine.fi/",
+  "retrieved_at": "2026-12-03T08:07:52.419Z",
+  "pages": [
+    {
+      "url": "https://www.suojakasine.fi/",
+      "file": "index.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.suojakasine.fi/favicon.ico",
+      "file": "assets/www.suojakasine.fi_favicon.ico",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.suojakasine.fi/static/css/72.e9650695.chunk.css",
+      "file": "assets/www.suojakasine.fi_static_css_72.e9650695.chunk.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.suojakasine.fi/static/media/fontawesome-webfont.af7ae505.woff2",
+      "file": "assets/www.suojakasine.fi_static_media_fontawesome-webfont.af7ae505.woff2",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://www.suojakasine.fi/static/media/fontawesome-webfont.fee66e71.woff",
+      "file": "assets/www.suojakasine.fi_static_media_fontawesome-webfont.fee66e71.woff",
+      "type": "application/font-woff"
+    },
+    {
+      "url": "https://www.suojakasine.fi/static/media/fontawesome-webfont.b06871f2.ttf",
+      "file": "assets/www.suojakasine.fi_static_media_fontawesome-webfont.b06871f2.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://www.suojakasine.fi/static/css/main.b9e85d4a.chunk.css",
+      "file": "assets/www.suojakasine.fi_static_css_main.b9e85d4a.chunk.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.suojakasine.fi/static/media/poppins-latin-300-normal.8d91ec1c.woff2",
+      "file": "assets/www.suojakasine.fi_static_media_poppins-latin-300-normal.8d91ec1c.woff2",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://www.suojakasine.fi/static/media/poppins-latin-400-normal.9212f6f9.woff2",
+      "file": "assets/www.suojakasine.fi_static_media_poppins-latin-400-normal.9212f6f9.woff2",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://www.suojakasine.fi/static/media/poppins-latin-700-normal.25b0e113.woff2",
+      "file": "assets/www.suojakasine.fi_static_media_poppins-latin-700-normal.25b0e113.woff2",
+      "type": "application/octet-stream"
+    }
+  ],
+  "robots": "robots.txt"
+}

@@ -1,0 +1,204 @@
+{
+  "url": "https://svensktnaringsliv.se/",
+  "retrieved_at": "2026-12-03T08:08:39.841Z",
+  "pages": [
+    {
+      "url": "https://www.svensktnaringsliv.se/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/kalendarium/",
+      "file": "pages/_kalendarium_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/pressrum/",
+      "file": "pages/_pressrum_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/nyhetsbrev/",
+      "file": "pages/_nyhetsbrev_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/sakomraden/lonestatistik/lonerapportering_1147444.html",
+      "file": "pages/_sakomraden_lonestatistik_lonerapportering_1147444.html.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/english/",
+      "file": "pages/_english_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/om_oss/",
+      "file": "pages/_om_oss_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/c2d8635ccf1bf599.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_c2d8635ccf1bf599.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/86f4eb493eb6b252-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_86f4eb493eb6b252-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/8a5a2271391d44db-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_8a5a2271391d44db-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/83b8c90013e24c51-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_83b8c90013e24c51-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/27663a41c2720376-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_27663a41c2720376-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/df373cb3cda80d97-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_df373cb3cda80d97-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/253eaaace6601e53-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_253eaaace6601e53-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/33f3cefcd355fc86-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_33f3cefcd355fc86-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/7662edce7f825acc-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_7662edce7f825acc-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/d50adb152873a47f-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_d50adb152873a47f-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/f0d131f92609c4a0-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_f0d131f92609c4a0-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/f9a958883f53df50-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_f9a958883f53df50-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/60d9f75c109e6165-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_60d9f75c109e6165-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/0580c55b95723199-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_0580c55b95723199-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/31e2b1b46baad4b6-s.p.woff2",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_31e2b1b46baad4b6-s.p.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/bee67ce657151d08.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_bee67ce657151d08.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/62a15be48bcb000f.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_62a15be48bcb000f.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/6db0dbda43679797.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_6db0dbda43679797.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/82385ef8655c58cb.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_82385ef8655c58cb.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/cd1a01630a419064.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_cd1a01630a419064.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/f27f9a7b22ff15dc.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_f27f9a7b22ff15dc.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/d68b62a915678efd.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_d68b62a915678efd.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/b7415e1ed8c4ad8a.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_b7415e1ed8c4ad8a.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/css/d34f3fe25594a9a7.css",
+      "file": "assets/www.svensktnaringsliv.se__next_static_css_d34f3fe25594a9a7.css",
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/favicon.ico?745692d7e2a5e90b",
+      "file": "assets/www.svensktnaringsliv.se_favicon.ico_745692d7e2a5e90b",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/icon.svg?f50e0eba0c428d28",
+      "file": "assets/www.svensktnaringsliv.se_icon.svg_f50e0eba0c428d28",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/icon1.png?cfd570e530f1e411",
+      "file": "assets/www.svensktnaringsliv.se_icon1.png_cfd570e530f1e411",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/apple-icon.png?aa7ec072c20f1be3",
+      "file": "assets/www.svensktnaringsliv.se_apple-icon.png_aa7ec072c20f1be3",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/_next/static/media/tnLogo.6e001df8.svg",
+      "file": "assets/www.svensktnaringsliv.se__next_static_media_tnLogo.6e001df8.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/og-default.webp",
+      "file": "assets/www.svensktnaringsliv.se_og-default.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.svensktnaringsliv.se/bilder_och_dokument/t9m5qv_nstatjpg_1165631.html/alternates/BASE_FACEBOOK/nstat.jpg",
+      "file": "assets/www.svensktnaringsliv.se_bilder_och_dokument_t9m5qv_nstatjpg_1165631.html_alternates_BASE_FACEBOOK_nstat.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

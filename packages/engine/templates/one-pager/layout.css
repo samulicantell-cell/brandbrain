@@ -5,5 +5,5 @@
 .lead { font: 400 3.2vw/1.4 var(--bb-typography-body); max-height: calc(5 * 1.4 * 3.2vw); overflow: hidden; overflow-wrap: anywhere; }
 .benefits { list-style: none; counter-reset: b; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4vw; }
 .benefit { counter-increment: b; font: 500 2.6vw/1.35 var(--bb-typography-body); border-top: 0.3vw solid var(--bb-color-role-accent); padding-top: 2.4vw; max-height: calc(2.4vw + 0.3vw + 4.4vw + 2vw + 4 * 1.35 * 2.6vw); overflow: hidden; overflow-wrap: anywhere; }
-.benefit::before { content: counter(b); display: block; font: 600 4.4vw/1 var(--bb-typography-heading); color: var(--bb-color-role-accent); margin-bottom: 2vw; }
+.benefit::before { content: counter(b); display: block; font: 600 4.4vw/1 var(--bb-typography-heading); color: var(--bb-color-derived-accent-text); margin-bottom: 2vw; }
 .contact { margin-top: auto; font: 400 2.4vw/1.45 var(--bb-typography-body); white-space: pre-line; max-height: calc(4 * 1.45 * 2.4vw); overflow: hidden; border-top: 0.2vw solid var(--bb-color-role-text); padding-top: 3vw; }

@@ -1,0 +1,1876 @@
+/*
+Theme Name: Football Club Child
+Theme URI: https://www.themeboy.com/football-club/
+Template: football-club
+Author: ThemeBoy
+Author URI: https://www.themeboy.com
+Description: Football Club is a fully responsive theme made for sports organisations looking to use the SportsPress plugin. Once you’ve installed the theme and SportsPress, you'll be able to select a preset for your sport and demo content to help you get started on building your sports website.
+Version: 4.2.1606066456
+Updated: 2020-11-22 19:34:16
+
+*/
+
+@font-face {
+	font-family: 'FontAwesome';
+	src: url("fonts/fontawesome-webfont.eot?v=4.3.0");
+	src: url("fonts/fontawesome-webfont.eot?#iefix&v=4.3.0") format("embedded-opentype"), url("fonts/fontawesome-webfont.woff2?v=4.3.0") format("woff2"), url("fonts/fontawesome-webfont.woff?v=4.3.0") format("woff"), url("fonts/fontawesome-webfont.ttf?v=4.3.0") format("truetype"), url("fonts/fontawesome-webfont.svg?v=4.3.0#fontawesomeregular") format("svg");
+	font-weight: normal;
+	font-style: normal;
+}
+
+.woocommerce-page  .widget_sp_facebook {display:none !important;}
+.forMobileOnly{
+        display: none;
+}
+.entry-header .entry-thumbnail{
+        background: #fff !important;
+}
+/* =============== 
+Developer: Sudip Karmakar 
+Company Name: Eclick Softwares
+==================== */
+header .site-logo img{
+    margin-top: 0;
+    max-height: 88px;
+}
+header .site-logo {
+    margin: 0 0;
+}
+.home .site, 
+.home .site-header,
+.home .site-content,
+.home .site-footer,
+.home .site-info
+{
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+}
+body .site-header,
+body .site-footer,
+.blog .site
+{
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+        margin: 0; 
+}
+body.blog{
+          background: #fff !important;
+}
+
+body.blog main#main {
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    gap: 15px;
+}
+
+body.home.custom-background,
+body#eclickCustiom.custom-background
+{
+        background: #fff !important;
+}
+
+/* ============== header start ================ */
+#eclickCustiom header.site-header .header-area #tertiary{
+        display: none;
+}
+#eclickCustiom header.site-header {
+        background: #fff;
+        padding: 10px 0;
+}
+#eclickCustiom header.site-header .header-area {
+        background: #fff;
+}
+#eclickCustiom header.site-header .header-area .header-inner {
+        max-width: 1440px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+#eclickCustiom header.site-header .header-area .site-branding{
+        padding: 0;
+        margin: 0;
+}
+#eclickCustiom header.site-header .header-area .site-menu .main-navigation{
+        background: transparent;
+        box-shadow: none;
+        min-height:inherit;
+}
+#eclickCustiom header.site-header .header-area .site-menu .main-navigation ul li,
+#eclickCustiom header.site-header .header-area .site-menu .main-navigation ul li a,
+#eclickCustiom header.site-header .header-area .site-menu .main-navigation ul li a.active
+{
+        border-right: none;
+        text-shadow: none;
+        color: #000;
+        text-transform: uppercase;
+}
+#eclickCustiom header.site-header .header-area .site-menu .main-navigation ul li a:hover,
+#eclickCustiom header.site-header .header-area .site-menu .main-navigation ul li:hover a
+{
+        color: #fff !important;
+}
+#eclickCustiom header.site-header .header-area .site-menu .main-navigation ul ul li a{
+        color: #fff;
+}
+#eclickCustiom header.site-header .site-identity hgroup{
+        padding-left: 0;
+}
+/* ============== header end ================ */
+/* ============== mega slider template ================ */
+.mega-slider-template .mega-slider .mega-slider__stage{
+        width: 100%;
+        height: 100vh;
+        float: none;
+        position: relative;
+}
+.mega-slider-template .mega-slider .mega-slider__sidebar{
+        width: 561px;
+        position: absolute;
+        left: 0;
+        bottom: 17%;
+        right: 0;
+        display: flex;
+        margin: 0 auto;
+}
+.mega-slider-template .mega-slider .mega-slider__sidebar .mega-slider__row__thumbnail{
+        margin-right: 0;
+}
+.mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label{
+        top: 0;
+        left: 0;
+        right: 0;
+        max-width: 1440px;
+        margin: 0 auto;
+        bottom: 0px;
+        background: none !important;
+        flex-direction: column;
+        justify-content: center;
+        display: flex;
+}
+.mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label span{
+        display: block;
+        padding: 0;
+        margin: 0;
+}
+.mega-slider-template .mega-slider .mega-slider__sidebar .mega-slider__row__label{
+        display: none;
+}
+.mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label .mega-slider__slide__date {
+        font-size: 20px;
+        opacity: 1;
+        float: none;
+        color: #fff;
+}
+.mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label .mega-slider__slide__title{
+        font-size: 45px;
+        font-weight: 700;
+        max-width: 600px;
+        line-height: 50px;
+}
+.mega-slider-template .mega-slider .mega-slider__slide:before{
+        position: absolute;
+        left: 0;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0,0,0,0.4);
+        content: "";
+}
+/* ============== mega slider template end================ */
+.home .forHomeOnly{
+        width: 100%;
+        padding: 50px 0;
+}
+.home .forHomeOnly .site-main{
+        /* display: grid;
+        grid-template-columns: 7fr 3fr;
+        column-gap: 20px; */
+        max-width: 1440px;
+        margin: 0 auto;
+}
+.home .homepage-widgets .widget_sp_event_blocks .sp-table-caption,
+.home .homepage-widgets .sp-template-league-table .sp-table-caption{
+        font-size: 18px;
+        padding: 15px;
+}
+.home .homepage-widgets .widget_sp_event_blocks .sp-event-blocks .team-logo{
+        margin-top: 0;
+        margin-bottom: 0;
+        max-width: inherit;
+        width: 30%;
+        height: 70px;
+}
+.home .homepage-widgets .widget_sp_event_blocks .sp-event-blocks td{
+        padding: 15px 8px;
+}
+.home .homepage-widgets .widget_sp_event_blocks .sp-data-table tbody tr.alternate td{
+        background: #ffd800;
+}
+.home #sportspress-league-table-2 table tr:nth-child(odd) td{
+        background: #f2f1f1;
+        font-size: 15px;
+}
+.home #sportspress-league-table-2 table tr:nth-child(even) td{
+        background: #fff;
+        font-size: 14px;
+}
+.home .homepage-widgets .widget_sp_event_blocks .sp-data-table tbody tr.alternate td a{
+        color: #000;
+}
+.home .widget_media_video{
+        display: none !important;
+} 
+.home .homepage-widgets .widget_sp_event_blocks {
+         padding: 0 !important;
+}
+.home aside[class*=" widget_sp_"]{
+        padding: 0;
+}
+.home .homepage-widgets .widget_sp_player_gallery{
+        border: none;
+        padding: 30px 0 0 0;
+}
+.home .homepage-widgets .widget_sp_player_gallery h1,
+.home .homepage-widgets .widget_sp_player_gallery h2
+{
+        background: none !important;
+        box-shadow: none !important;
+        font-size: 20px;
+        font-weight: 700;
+        max-width: inherit;
+        line-height: 30px;
+        color: #000;
+        padding: 0 0 10px 0;
+        width: 100%;
+        border-bottom: 1px solid #ccc;
+        text-transform: uppercase;
+        margin: 0 0 35px 0;
+}
+.sp-gallery-wrapper {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap:15px;
+}
+.sp-gallery-wrapper .gallery-item{
+        width: auto;
+        float: none;
+        padding: 0;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.16);
+        background-color: #fff;
+        max-width:inherit;
+}
+.sp-template,
+.home .homepage-widgets
+{
+        overflow: visible !important; 
+}
+.sp-template-gallery .gallery-caption.has-number,
+.sp-template-gallery a:hover .gallery-caption.has-number,
+.sp-template-gallery a:hover .gallery-caption.has-number,
+.sp-template-gallery .gallery-caption,
+.sp-template-gallery a:hover .gallery-caption,
+.sp-template-gallery a:hover .gallery-caption
+
+{
+        background-color: #FFD800;
+        padding:20px 15px;
+        display: grid !important;
+        grid-template-columns: 2fr 8fr;
+        font-size: 20px;
+        align-items: center;
+        column-gap: 10px;
+        color: #000;
+        border: none;
+        text-transform: uppercase;
+        font-size: 16px;
+        font-weight: 700;
+}
+
+.postid-14704 .sp-template-gallery .gallery-caption,
+.postid-14704 .sp-template-gallery .gallery-caption,
+.postid-14704 .sp-template-gallery a:hover .gallery-caption,
+.postid-14704 .sp-template-gallery a:hover .gallery-caption
+{
+        background-color: #FFD800;
+        padding:20px 15px;
+        display: block !important;
+        grid-template-columns: 2fr 8fr;
+        font-size: 20px;
+        align-items: center;
+        column-gap: 10px;
+        color: #000;
+        border: none;
+        text-transform: uppercase;
+        font-size: 16px;
+        font-weight: 700;
+}
+.sp-template-gallery .gallery-caption.has-number strong,
+.sp-template-gallery a:hover .gallery-caption.has-number strong,
+.sp-template-gallery .gallery-caption strong,
+.sp-template-gallery a:hover .gallery-caption strong
+{
+        position: relative;
+        padding: 0;
+        margin: 0;
+        left: 0;
+        top: 0;
+        background: none;
+        font-size: 45px;
+        color: #000;
+}
+ .home #HomeVideo .widget_media_video{
+        display: block !important;
+        padding: 0;
+        margin: 0;
+        border: none;
+}
+.container-main{
+        max-width: 1440px;
+        margin: 0 auto;
+}
+#HomeVideo .widget-title{
+        max-width: 1440px;
+        margin: 0 auto 40px auto;
+        background: none !important;
+        box-shadow: none !important;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 30px;
+        color: #000;
+        padding: 0 0 10px 0;
+        border-bottom: 1px solid #ccc;
+        text-transform: uppercase;
+}
+.video-container {
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+        position: relative;
+}
+
+.video-container iframe {
+        position: absolute;
+        top: -10%;
+        width: 100vw;
+        height: 117vh;
+        pointer-events: none;
+}
+#teamlist .sp-gallery-link{
+        padding: 50px 0;
+        margin: 0;
+        text-align: center;
+}
+#teamlist .sp-gallery-link a{
+        display: inline-block;
+        background-color: #000;
+        text-shadow: none;
+        box-shadow: none;
+        font-size: 18px;
+        color: #fff;
+        padding: 18px 30px;
+        text-transform: uppercase;
+}
+/* ========================= 
+Sports Press Slider 
+============== */
+#eclickCustiom .sportspressSlider {
+        display: grid;
+        grid-template-columns:repeat(5, 1fr);
+        align-items: center;
+        gap: 30px;
+        justify-content: center;
+}
+#eclickCustiom .sportspressSlider img{
+       max-width: 100% !important;
+       height: auto !important;
+}
+#eclickCustiom .sp-footer-sponsors{
+        background: #fff;
+}
+#eclickCustiom .sp-footer-sponsors .sp-sponsors{
+        margin: 0 auto;
+        max-width: 1440px;
+        border: none;
+}
+#eclickCustiom .sp-footer-sponsors .sp-sponsors .sp-sponsors-title{
+        background: none !important;
+        box-shadow: none !important;
+        font-size: 20px;
+        font-weight: 700;
+        max-width: inherit;
+        line-height: 30px;
+        color: #000;
+        padding: 0 0 10px 0;
+        width: 100%;
+        border-bottom: 1px solid #ccc;
+        text-transform: uppercase;
+        margin: 0 0 35px 0;
+        text-align: left;
+}
+#eclickCustiom .sp-footer-sponsors .sportspressSlider a{
+        margin: 0;
+        padding: 30px;
+        text-align: center;
+        border: 1px solid #ccc;
+        height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+#eclickCustiom .sp-footer-sponsors .sportspressSlider a img{
+        display: inline-block;
+}
+/* ========================= 
+Sports Press Slider 
+============== */
+#eclickCustiom #quaternary.footer-widgets{
+        max-width: 1440px;
+        margin: 0 auto;
+}
+#eclickCustiom .site-footer{
+        padding: 50px 0;
+}
+#eclickCustiom .site-info .info-area .info-inner{
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 15px 0;
+        display: flex;
+        justify-content: space-between;
+}
+#eclickCustiom.site-info .info-area .site-copyright,
+#eclickCustiom .site-info .info-area .site-credit{
+        float: none !important;
+}
+#eclickCustiom .site-info{
+        padding: 0;
+        width: auto;
+}
+
+/* ============== home page design start =============== */
+
+/* ============== home page design end =============== */
+/* =============== 
+Developer: Sudip Karmakar 
+Company Name: Eclick Softwares
+==================== */
+/* ============ blog page css ============= */
+#eclickCustiom.blog .site-content{
+        width:auto;
+        max-width:1440px;
+        margin: 0 auto;
+}
+#eclickCustiom.blog .site-content #secondary{
+        display: none;
+}
+#eclickCustiom.blog .content-area-right-sidebar {
+        box-shadow: none;
+        width: 100%;
+        padding:100px 0 0 0;
+        float: none;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main .bloglist{
+        display: grid;
+        grid-template-columns: repeat(4, 25%);
+        gap: 15px;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main article{
+        border-bottom: none;
+        margin: 0;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main .article-thumbnail{
+        float: none;
+        width: 100%;
+        display: block;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main .article-thumbnail img{
+        display: block;
+        width: 100%;
+        height: auto;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main article .article-details span{
+        display: block;
+        padding: 0;
+        margin: 0;
+        font-size: 15px;
+        color: #19690b;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main article .entry-title{
+        font-size: 22px;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        white-space: nowrap;
+        margin: 0 0 15px 0;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main article .entry-title a{
+        color: #000;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main article .article-content p{
+        font-size: 15px;
+        margin: 0;
+}
+#eclickCustiom.blog .content-area-right-sidebar .site-main article .article-content p .more-link{
+        margin: 20px 0 0 0;
+        display: inline-block;
+        background-color: #000;
+        text-shadow: none;
+        box-shadow: none;
+        font-size: 14px;
+        color: #fff;
+        padding: 10px 20px;
+        text-transform: uppercase;
+}
+#eclickCustiom.blog .paging-navigation .nav-previous{
+        float: none;
+        width: auto;
+        text-align: center;
+}
+#eclickCustiom.blog .navigation.paging-navigation .nav-previous{
+        border-top: 1px solid #ccc;
+        border-bottom: 1px solid #ccc;
+        padding: 10px 0;
+}
+/* ============ blog page css end============= */
+/* ============ default page ============= */
+#eclickCustiom #page,
+#eclickCustiom .site-content
+{
+        width: auto;
+        max-width: inherit;
+        padding: 0;
+        margin: 0;
+}
+#eclickCustiom #secondary{
+        display: none;
+}
+#eclickCustiom .site-main{
+       max-width: 1440px;
+       margin: 0 auto;
+}
+#eclickCustiom .content-area{
+        float: none;
+        width: auto;
+}
+#eclickCustiom .content-area .entry-header{
+        margin: 0;
+}
+#eclickCustiom.page-id-1133 .entry-header{
+        background: none;
+        box-shadow: inherit;
+        padding: 0 0 15px 0;
+}
+#eclickCustiom.page-id-1133 .entry-content p{
+        font-size: 15px;
+        line-height: 20px;
+        color: #000;
+        margin: 15px 0 20px 0;
+}
+#eclickCustiom.page-id-1133 .entry-content{
+        text-align: left;
+}
+#eclickCustiom.page-id-1133 .entry-content figure,
+#eclickCustiom.page-id-6158 .content-area-right-sidebar .entry-content figure
+{
+        display: inline-block;
+        border: 1px solid #ccc;
+        padding: 5px;
+        margin: 0 15px 15px 0;
+        vertical-align: top;
+}
+#eclickCustiom.page-id-1133 .entry-content figure a{
+        height: 283px;
+        overflow: hidden;
+        display: block;
+}
+#eclickCustiom.page-id-1133 .entry-content figure .wp-caption-text {
+        margin: 0;
+        padding: 10px 0;
+        background: #000;
+        color: #fff;
+}
+#eclickCustiom .content-area-right-sidebar .entry-header{
+        background:inherit;
+        box-shadow: none;
+        padding: 15px 0;
+        overflow: hidden;
+}
+#eclickCustiom .content-area-right-sidebar .entry-content p{
+        font-size: 15px;
+        line-height: 20px;
+        color: #000;
+        margin: 20px 0 20px 0;
+}
+#eclickCustiom .sp-template{
+        border: none;
+}
+#eclickCustiom .sp-template thead tr,
+#eclickCustiom .sp-template tr td
+{
+        font-size: 15px;
+}
+#eclickCustiom .entry-content ul{
+        padding: 0;
+        margin: 20px 0 0 20px;
+}
+#eclickCustiom .entry-content ul li{
+        padding: 0;
+        margin: 0;
+}
+#eclickCustiom .entry-content ul li a{
+        color: #000;
+}
+#eclickCustiom .e-con.e-flex > .e-con-inner{
+        max-width: inherit;
+}
+#eclickCustiom.page-id-6158 .content-area-right-sidebar .entry-content{
+        text-align: left;
+}
+#eclickCustiom.page-id-6158 .content-area-right-sidebar .entry-content figure{
+        max-width: 18%;
+        height: 300px;
+        overflow: hidden;
+}
+#eclickCustiom.page-id-6158 .content-area-right-sidebar .entry-content figure img{
+        display: block;
+        margin: 0 auto;
+        height: 287px;
+        object-fit: cover;
+}
+#eclickCustiom .entry-content ul li{
+        font-size: 15px;
+}
+#eclickCustiom .woocommerce-breadcrumb{
+        padding: 0.625em 0;
+}
+#eclickCustiom .page-description p{
+        font-size: 15px;
+        line-height: 20px;
+        color: #000;
+        margin: 0 0 5px 0;
+}
+#eclickCustiom .site-main .products{
+        border-top: 1px solid #ccc;
+        padding: 50px 0 0 0;
+}
+/* ============ default page end============= */
+/* ========== edustus ================ */
+#eclickCustiom .edustus-page-section{
+        padding: 0;
+}
+#eclickCustiom .edustus-page-section .elementor-widget-container{
+        text-align: left;
+}
+#eclickCustiom .edustus-page-section .elementor-widget-container figure{
+        display: inline-block;
+        width: 24% !important;
+        vertical-align: top;
+}
+#eclickCustiom .edustus-page-section .elementor-widget-container figure img{
+        height: 231px;
+        object-fit: cover;
+}
+#eclickCustiom .edustus-page-section .elementor-widget-container figure .wp-caption-text {
+        margin: 0;
+        padding: 10px 0;
+        background: #000;
+        color: #fff;
+}
+#eclickCustiom.postid-14620 .sp-table-caption,
+#eclickCustiom.postid-14620 .sp-table-caption,
+#eclickCustiom.postid-4492 .sp-table-caption,
+.listplay .sp-table-caption
+{
+        font-size: 18px;
+        padding: 15px;
+        margin: 35px 0 0 0;
+}
+#eclickCustiom.postid-14620 .sp-event-list td,
+#eclickCustiom.postid-4492 .sp-event-list td,
+.listplay .sp-event-list td
+
+{
+        padding: 15px 8px;
+}
+#eclickCustiom.postid-14620 .sp-event-list tr:nth-child(odd) td,
+#eclickCustiom.postid-4492 .sp-event-list tr:nth-child(odd) td,
+.listplay .sp-event-list tr:nth-child(odd) td
+
+{
+        background: #f2f1f1;
+        font-size: 15px;
+}
+#eclickCustiom.postid-14620 .sp-event-list tr:nth-child(even) td,
+#eclickCustiom.postid-4492 .sp-event-list tr:nth-child(even) td,
+.listplay .sp-event-list tr:nth-child(even) td
+
+{
+        background: #fff;
+        font-size: 14px;
+}
+#eclickCustiom.postid-14620 .sp-event-list tr td a,
+#eclickCustiom.postid-4492 .sp-event-list tr td a,
+.listplay .sp-event-list tr td a
+{
+        color: #000;
+}
+#eclickCustiom.postid-14620 .sp-template-event-list .paging_simple_numbers,
+#eclickCustiom.postid-4492 .sp-template-event-list .paging_simple_numbers
+{
+        border-top: 1px solid #ccc;
+        border-bottom: 1px solid #ccc;
+        padding: 10px 0;
+}
+#eclickCustiom.postid-14620 .sp-template-event-list .paging_simple_numbers > a,
+#eclickCustiom.postid-4492 .sp-template-event-list .paging_simple_numbers > a
+{
+        display: inline-block;
+        background-color: #000;
+        text-shadow: none;
+        box-shadow: none;
+        font-size:12px;
+        color: #fff;
+        padding: 8px 15px;
+        text-transform: uppercase;
+        margin: 0;
+}
+#eclickCustiom.postid-14620 .sp-template-event-list .paging_simple_numbers span a,
+#eclickCustiom.postid-4492 .sp-template-event-list .paging_simple_numbers span a
+{
+        display: inline-block;
+        background-color: #000;
+        text-shadow: none;
+        box-shadow: none;
+        font-size:12px;
+        color: #fff;
+        padding: 8px 15px;
+        text-transform: uppercase;
+        margin: 0 1px;
+}
+.commonsection{
+        max-width: 1440px !important;
+        margin: 0 auto;
+}
+.single .sp-player-gallery-wrapper{
+        margin: 30px 0 0 0;
+}
+.postid-14704 .gallery-size-sportspress-crop-medium{
+        margin: 30px 0 0 0;
+}
+/* ========== edustus end================ */
+.page-id-14930 .scheduletable,
+.page-id-14927 .scoretable,
+.page-id-251 .scoretable,
+.page-id-251 .scheduletable,
+.scheduletable,
+.scoretable{
+        border: 1px solid #ccc;
+} 
+.page-id-14930 .scheduletable thead th,
+.page-id-14927 .scoretable thead th,
+.page-id-251 .scheduletable thead th,
+.page-id-251 .scoretable thead th,
+.scheduletable thead th,
+.scoretable thead th
+{
+        background: #000;
+        color: #fff;
+        font-size: 16px;
+        padding: 15px 15px;
+        border-left: 1px solid #fff;
+}
+.page-id-14930 .scheduletable tbody tr td,
+.page-id-14927 .scoretable tbody tr td,
+.page-id-251 .scoretable tbody tr td,
+.page-id-251 .scheduletable tbody tr td,
+.scoretable tbody tr td,
+.scheduletable tbody tr td
+{
+        background: #e9e9e9;
+        color: #1b1b1b;
+        font-size: 15px;
+        padding: 15px 15px;
+        border-left: 1px solid #ccc;
+}
+.page-id-14930 .scheduletable tbody tr:nth-child(even) td,
+.page-id-14927 .scoretable tbody tr:nth-child(even) td,
+.page-id-251 .scoretable tbody tr:nth-child(even) td,
+.page-id-251 .scheduletable tbody tr:nth-child(even) td,
+.scoretable tbody tr:nth-child(even) td,
+.scheduletable tbody tr:nth-child(even) td
+{
+        background: #ffffff;
+        color: #1b1b1b;
+        font-size: 15px;
+        padding: 15px 15px;
+        border-left: 1px solid #ccc;
+}
+.page-id-14927 .scoretable caption,
+.page-id-251 .scoretable caption,
+.page-id-251 .scheduletable caption,
+.scoretable caption,
+.scheduletable caption
+{
+        background-color: #f3f3f3;
+        padding: 10px;
+        color: #000;
+}
+.page-id-15781 .sportspress{
+        margin: 30px 0 0 0;
+}
+/* ================= archive =============== */
+.shopContainer .woocommerce-result-count{
+        font-size: 15px;
+        line-height: 45px;
+}
+.shopContainer .woocommerce-ordering{
+        padding: 0;
+        margin: 0;
+}
+.shopContainer .woocommerce-ordering select{
+        height: 45px;
+        border: 1px solid #ccc;
+        background-color: #fff;
+        padding: 5px 15px;
+}
+.shopContainer .products li figure{
+        height: 220px;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+.woocommerce .shopContainer .products li figure img{
+        padding: 0;
+        margin: 0 !important;
+}
+.shopContainer .products li .event-date{
+        display: none;
+}
+.woocommerce .shopContainer .products li aside{
+        border: 1px solid #ccc;
+        padding: 15px;
+        height: 430px;
+}
+.woocommerce .shopContainer .products li aside h2{
+        display: block;
+        font-size: 18px !important;
+        color: #000;
+        line-height: 25px;
+        margin: 15px 0 !important;
+        padding: 0 !important;
+}
+.woocommerce .shopContainer .products li aside span.price{
+        font-size: 18px !important;
+        color: #000;
+        font-weight: 700;
+}
+.woocommerce .shopContainer .products li aside .woocommerce-loop-product__link{
+        display: block;
+        height: 124px;
+}
+.woocommerce .shopContainer .products li aside a.button{
+        display: inline-block;
+        background-color: #000;
+        text-shadow: none;
+        box-shadow: none;
+        font-size:12px;
+        font-weight: 700;
+        color: #fff;
+        padding: 8px 15px;
+        text-transform: uppercase;
+        margin: 0 0;
+        border: 1px solid transparent;
+}
+.woocommerce .shopContainer .products li aside a.button:hover{
+        border: 1px solid #ccc;
+        background-color: #fff;
+        color: #000;
+}
+.shopContainer .woocommerce-pagination .page-numbers a,
+.shopContainer .woocommerce-pagination .page-numbers span{
+        display: inline-block;
+        padding: 8px 10px;
+        background: #000;
+        color: #fff;
+}
+#eclickCustiom.page-id-666 {
+        
+}
+
+/* ================= archive end=============== */
+/* ========Indrani Naskar 28.06.2024 design starts====== */
+/* shop details page design starts */
+.single .product {
+  width: 100% !important;     
+}
+.single .product .summary{
+  width: 35% !important;    
+}
+.single .product .woocommerce-product-gallery{
+ width: 61% !important;
+}
+.woocommerce.single div.product .product_title {
+color: #000;
+font-size: 20px;
+line-height: 29px;
+text-transform: uppercase;
+}
+/* shop details page design ends */
+/* ========Indrani Naskar 28.06.2024 design ends====== */
+
+
+@media only screen and (max-width: 1400px){
+        .site-content{
+          padding:  0 15px !important;
+      }
+      }
+      @media only screen and (max-width: 1169px){
+         /* Home page responsive starts here */
+         .site-content{
+          padding:  0 0px !important;
+         }
+          .container-main {
+          padding: 0 15px;
+          }
+          #eclickCustiom .content-area {
+            padding: 50px 20px;
+          }
+          #eclickCustiom .sp-footer-sponsors {
+            padding: 0 15px;
+        }
+        #HomeVideo{
+            padding: 0 15px;
+        }
+        .main-navigation a {
+          font-size: 12px;
+          padding: 10px 8px;
+        }
+        .mega-slider-template .mega-slider .mega-slider__sidebar {
+          bottom: 9% !important;
+        }
+        .sp-template-gallery .gallery-caption.has-number, .sp-template-gallery a:hover .gallery-caption.has-number, .sp-template-gallery a:hover .gallery-caption.has-number, .sp-template-gallery .gallery-caption, .sp-template-gallery a:hover .gallery-caption, .sp-template-gallery a:hover .gallery-caption {
+          padding: 20px 6px !important;
+          font-size: 14px !important;
+        }
+        .sp-template-gallery .gallery-caption.has-number strong, .sp-template-gallery a:hover .gallery-caption.has-number strong, .sp-template-gallery .gallery-caption strong, .sp-template-gallery a:hover .gallery-caption strong {
+          font-size: 30px !important;
+        }
+        body#eclickCustiom header.site-header {
+          padding: 10px 20px !important;
+        }
+        #HomeVideo .video-container {
+          height: auto;
+          max-width: 100%;
+        }
+        .social-sidebar {
+          padding: 5px 0;
+        }
+        .mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label .mega-slider__slide__title {
+          font-size: 30px !important;
+          line-height: 40px !important;
+        }
+        body#eclickCustiom .sportspressSlider {
+          grid-template-columns: repeat(4, 1fr);
+          gap: 20px;
+        }
+        #teamlist .sp-gallery-wrapper {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .home #teamlist .sp-gallery-link {
+          padding: 30px 0;
+        }
+        #eclickCustiom #quaternary.footer-widgets {
+          display: flex;
+          flex-wrap: wrap;
+        }
+        .site-footer .footer-widget-region {
+          padding: 20px 10px 0;
+          width: 33%;
+        }
+        /* Home page responsive ends here */
+      }
+      /* =====For desktop part====== */
+      @media only screen and (min-width: 1025px) and (max-width: 1359px)  {
+        /* Home page responsive starts here */
+        .site-header .site-title {
+              font-size: 34px !important;
+      } 
+      .site-header .site-description {
+              font-size: 14px !important;
+      }
+        .site-branding .site-identity {
+              max-width: 190px;
+        }
+        .container-main {
+              padding: 0 15px;
+        }
+        #eclickCustiom .content-area {
+          padding: 50px 20px;
+        }
+        #eclickCustiom .sp-footer-sponsors {
+          padding: 0 15px;
+      }
+      #HomeVideo{
+          padding: 0 15px;
+      }
+      .main-navigation a {
+              font-size: 12px;
+              padding: 10px 8px;
+      }
+      .mega-slider-template .mega-slider .mega-slider__sidebar {
+              bottom: 9% !important;
+      }
+      .sp-template-gallery .gallery-caption.has-number, .sp-template-gallery a:hover .gallery-caption.has-number, .sp-template-gallery a:hover .gallery-caption.has-number, .sp-template-gallery .gallery-caption, .sp-template-gallery a:hover .gallery-caption, .sp-template-gallery a:hover .gallery-caption {
+              padding: 20px 6px !important;
+              font-size: 14px !important;
+      }
+      .sp-template-gallery .gallery-caption.has-number strong, .sp-template-gallery a:hover .gallery-caption.has-number strong, .sp-template-gallery .gallery-caption strong, .sp-template-gallery a:hover .gallery-caption strong {
+              font-size: 30px !important;
+      }
+      body#eclickCustiom header.site-header {
+              padding: 10px 20px !important;
+      }
+      #HomeVideo .video-container {
+              height: auto;
+              max-width: 100%;
+      }
+      .social-sidebar {
+              padding: 5px 0;
+      }
+        /*===== Home page responsive ends here====== */
+        /*===== blog details page responsive starts here====== */
+        .entry-header .entry-title {
+          font-size: 20px;
+        }
+        /*===== blog details page responsive ends here====== */
+        /*===== product details page responsive starts here====== */
+        .single .product-top {
+          column-gap: 70px !important;
+        }
+        /*===== product details page responsive ends here====== */
+      }
+      /*==== For tab part===== */
+      @media only screen and (min-width: 768px) and (max-width: 1024px)  {
+        /* Home page responsive starts here */
+        .site-header .site-title {
+          font-size: 34px !important;
+        } 
+        .site-header .site-description {
+          font-size: 14px !important;
+        }
+          .site-branding .site-identity {
+          max-width: 190px;
+          }
+          .container-main {
+          padding: 0 15px;
+          }
+          #eclickCustiom .content-area {
+            padding: 50px 20px;
+          }
+          #eclickCustiom .sp-footer-sponsors {
+            padding: 0 15px;
+        }
+        #HomeVideo{
+            padding: 0 15px;
+        }
+        .main-navigation a {
+          font-size: 12px;
+          padding: 10px 8px;
+        }
+        .mega-slider-template .mega-slider .mega-slider__sidebar {
+          bottom: 9% !important;
+        }
+        .sp-template-gallery .gallery-caption.has-number, .sp-template-gallery a:hover .gallery-caption.has-number, .sp-template-gallery a:hover .gallery-caption.has-number, .sp-template-gallery .gallery-caption, .sp-template-gallery a:hover .gallery-caption, .sp-template-gallery a:hover .gallery-caption {
+          padding: 20px 6px !important;
+          font-size: 14px !important;
+        }
+        .sp-template-gallery .gallery-caption.has-number strong, .sp-template-gallery a:hover .gallery-caption.has-number strong, .sp-template-gallery .gallery-caption strong, .sp-template-gallery a:hover .gallery-caption strong {
+          font-size: 30px !important;
+        }
+        body#eclickCustiom header.site-header {
+          padding: 10px 20px !important;
+        }
+        #HomeVideo .video-container {
+          height: auto;
+          max-width: 100%;
+        }
+        .social-sidebar {
+          padding: 5px 0;
+        }
+        .mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label .mega-slider__slide__title {
+          font-size: 30px !important;
+          line-height: 40px !important;
+        }
+        body#eclickCustiom .sportspressSlider {
+          grid-template-columns: repeat(4, 1fr);
+          gap: 20px;
+        }
+        body#eclickCustiom .sp-footer-sponsors .sp-sponsors .sp-sponsors-title {
+          font-size: 18px;
+        }
+        #teamlist .sp-gallery-link a {
+          font-size: 15px !important;
+          padding: 15px 30px !important;
+        }
+        #teamlist .sp-gallery-wrapper,
+        .sp-template-gallery .sp-gallery-wrapper {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .home #teamlist .sp-gallery-link {
+          padding: 30px 0;
+        }
+        #eclickCustiom #quaternary.footer-widgets {
+          display: flex;
+          flex-wrap: wrap;
+        }
+        .site-footer .footer-widget-region {
+          padding: 20px 10px 0;
+          width: 33%;
+        }
+        /* Home page responsive ends here */
+        /* blog page responsive starts here */
+        #eclickCustiom.blog .content-area-right-sidebar {
+          padding: 50px 0 0 0 !important;
+        }
+        #eclickCustiom.blog .content-area-right-sidebar .site-main article .entry-title {
+          font-size: 18px !important;
+        }
+        #eclickCustiom.blog .content-area-right-sidebar .site-main .bloglist {
+          grid-template-columns: repeat(3, 32%) !important;
+        }
+        /* blog page responsive ends here */
+        /*===== blog details page responsive starts here====== */
+        .entry-header .entry-title {
+          font-size: 20px;
+        }
+        .single-post .entry-details{
+          display: none;
+        }
+        /*===== blog details page responsive ends here====== */
+        /*===== Gentlemen page responsive starts here====== */
+        .page-id-238#eclickCustiom .edustus-page-section .elementor-widget-container figure {
+          width: 32% !important;
+        }
+        /*===== Gentlemen page responsive ends here====== */
+        /* =====naiset page responsive starts here====== */
+        .page-id-14924#eclickCustiom .content-area {
+          padding: 10px 20px;
+        }
+        .page-id-14924 h2 {
+          font-size: 20px;
+          line-height: 26px !important;
+        }
+        .page-id-14924 .elementor-14924 .elementor-element.elementor-element-4dc25ef{
+          margin: 0;
+        }
+        .page-id-14924 .listplay .sp-table-caption {
+          font-size: 18px;
+          padding: 15px;
+          margin: 0px 0 0 0;
+        }
+        /* =====naiset page responsive ends here====== */
+        /* =====cart page responsive starts here====== */
+        .cart-page .container {
+          grid-gap: 18px !important;
+        }
+        .woocommerce .woocommerce-cart-form table.shop_table tr{
+          margin-bottom: 20px;
+        }
+        .cart-page .woocommerce-cart-form .shop_table{
+          border: none !important;
+        }
+        .woocommerce .cart-page .woocommerce-cart-form table.shop_table td {
+          border-bottom: 1px solid rgba(0,0,0,.1);
+          border-top: none;
+        }
+        .woocommerce .cart-page .woocommerce-cart-form table.shop_table td{
+          color: #000;
+          font-size: 13px;
+          border-left: 1px solid rgba(0,0,0,.1);
+          border-right: 1px solid rgba(0,0,0,.1);
+        }
+        .cart-page table.shop_table tr td:nth-child(1) {
+          border-top: 1px solid rgba(0,0,0,.1) !important;
+        }
+        /* =====cart page responsive ends here====== */
+        /* =====checkout page responsive starts here====== */
+        .checkout #customer_details .col-1{
+          float: left;
+          width: 48%;
+        }
+        .checkout #customer_details .col-2{
+          float: right;
+          width: 48%;
+        }
+        /* =====checkout page responsive ends here====== */
+        /*===== product details page responsive starts here====== */
+        .single .product-top {
+          column-gap: 25px !important;
+        }
+        .single .product-top .tabwrap {
+          width: 61% !important;
+        }
+        .single-wrap .woocommerce-product-gallery__wrapper > .woocommerce-product-gallery__image > a {
+          height: 360px !important;
+        }
+        .single.single-product .single-wrap .gallery-part .product {
+          margin: 15px 0 0 0 !important;
+        }
+        .single#eclickCustiom .content-area {
+          padding: 30px 20px;
+        }
+        .single.single-product .product-top .woocommerce-product-gallery {
+          margin-bottom: 40px !important;
+        }
+        .single .product-top .tabwrap .tabtitle {
+          margin-bottom: 15px;
+        }
+        .single .product-top .desc-tab {
+          margin-bottom: 35px;
+        }
+        .single .single-wrap .single_add_to_cart_button {
+          font-size: 13px !important;
+          padding: 12px 25px !important;
+        }
+        /*===== product details page responsive ends here====== */
+      }
+      
+      @media only screen and (max-width: 992px)  {
+      /*  responsive menu starts  */
+      .woocommerce-MyAccount-navigation .profile_box {
+        padding: 18px;
+      }
+      .rightToggleMenu {
+              position: fixed;
+              width: 320px;
+              right: -320px;
+              top: 0;
+              bottom: 0;
+              background-color: #f2f1f1;
+              padding: 80px 30px 30px 30px;
+              z-index: 100;
+              transition: 0.5s;
+              visibility: hidden;
+      }
+      .rightToggleMenu.rightToggleMenuShow {
+        right: 0;
+        overflow-y: scroll;
+        height: 100%;
+        width: 100%;
+        visibility: visible;
+        transition: 0.5s;
+      }
+      .rightToggleMenu .menu-close-icon {
+        position: absolute;
+        top: 0;
+        left: 0px;
+        padding: 8px 12px;
+        background: #000;
+      }
+      .rightToggleMenu .menu-close-icon a{
+        font-size: 20px;
+        color: #fff;
+      }
+      .menu-icon a {
+        font-size: 26px;
+        color: #000;
+      }
+      .menu_area{
+          padding: 50px 30px 30px 30px;
+          display: flex;
+          align-items: center;
+      }
+      .menu_area ul li{
+        padding: 10px 0;
+        border-bottom: 1px solid #ccc;
+        list-style: none;
+      }
+      .menu_area ul li a {
+        font-size: 20px;
+        font-weight: 500;
+        color: #000;
+      }
+      
+      .menu_area ul ul li {
+        padding: 7px 0;
+      }
+      .menu_area ul ul li:last-child{
+        border-bottom: none;
+      }
+      .menu_area ul ul li a {
+        font-size:  16px ;
+        font-weight: 500;
+        line-height: 26px;
+      }
+      .menu_area ul ul ul li{
+        padding: 5px 0;
+      }
+      .menu_area ul ul ul li a{
+        font-size:  13px ;
+        font-weight: 500;
+        line-height: 2px;
+      }
+      .menu_area .menu-primary-menu-container{
+        width: 100%;
+      }
+      .menu_area  .menu{
+        margin: 0 0 0 0;
+      }
+      .menu-item-has-children span{
+        position: relative;
+        display: block;
+        float: right;
+        cursor: pointer;
+      }
+      .menu-item-has-children span::after{
+        position: absolute;
+        content: '\f107';
+        font-family: 'FontAwesome';
+        font-size: 16px;
+        color: #000;
+        right: 10px;
+        transition: 0.3s;
+      }
+      .menu-item-has-children span.active::after {
+        transform: rotate(180deg);
+        transition: 0.3s;
+      }
+      /*  responsive menu ends  */
+       /* header page responsive starts  */
+       .forDesktopOnly{
+        display: none;
+      }
+      .forMobileOnly{
+        display: flex !important ;
+        justify-content: space-between !important;
+      }
+      .forMobileOnly figure {
+        width: 120px;
+      }
+      .page-template-default .sp-footer-sponsors .sp-sponsors{
+        padding: 0 0 30px 0;
+      }
+      /* header page responsive ends  */
+      /* Wallpapers page responsive starts here */
+      #eclickCustiom.page-id-6158 .content-area-right-sidebar .entry-content figure {
+              max-width: 22% !important;
+      }
+      /* Wallpapers page responsive ends here */
+      /* ======my account filter responsive starts here==== */
+      .woocommerce-MyAccount-navigation .filter a{
+        display: block;
+      }
+      .woocommerce .woocommerce-MyAccount-navigation.account-page {
+              overflow: inherit;
+              background-color: inherit;
+              border-radius: 0;
+              margin-top: 0px;
+              margin-bottom: 0px;
+              padding: 0px;
+      }
+      .woocommerce .woocommerce-MyAccount-navigation .navigation-wrap {
+              position: fixed;
+              top: 0;
+              bottom: 0;
+              left: 0;
+              width: 300px;
+              background-color: #ccc !important;
+              border-radius: 0 !important;
+              z-index: 9;
+              padding: 0 !important;
+              margin: 0 0 0 -300px;
+      }
+      .woocommerce .woocommerce-MyAccount-navigation .navigation-wrap.showmenu{
+        margin: 0 0 0 0px;
+      }
+      .woocommerce .filter i {
+              color: #fff;
+      }
+      .woocommerce .filter {
+              position: fixed;
+              left: 0;
+              top: 25%;
+              background-color: #000;
+              color: #fff;
+              font-size: 16px;
+              width: 40px;
+              height: 40px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              cursor: pointer;
+              border-radius: 0 5px 5px 0;
+              z-index: 9;
+      }
+      .account-page.showicon .filter{
+        left: 300px;
+      }
+      .woocommerce .filter .fa-user{
+        padding:  0 5px 0 0;
+      }
+      .woocommerce .woocommerce-MyAccount-navigation ul li a {
+              border-radius: 4px;
+      }
+      /* ======my account filter responsive ends here==== */
+      /* =====Shop page responsive starts here===== */
+      .archive  h1{
+        font-size: 25px;
+      }
+      #eclickCustiom .site-main .products {
+              display: flex;
+              flex-wrap: wrap;
+              gap: 11px;
+      }
+      #eclickCustiom .site-main .products::after,
+      #eclickCustiom .site-main .products::before {
+        content: inherit;
+      }
+      .woocommerce ul.products li.product, .woocommerce-page ul.products li.product {
+              margin: 0 12px 12px 0 !important;
+              width: 32.05% !important;
+              float: none;
+              margin: 0 !important;
+      }
+      .woocommerce .shopContainer .products li aside h2.woocommerce-loop-product__title {
+              font-size: 16px !important;
+              line-height: 23px;
+      }
+      .woocommerce .shopContainer .products li.product aside span.price {
+              font-size: 16px !important;
+      }
+      /* =====Shop page responsive ends here===== */
+      }
+      /* mobile responsive starts from here */
+      @media only screen and (max-width: 767px)  {
+        /* Home page responsive starts here */
+        .home .mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label .mega-slider__slide__title {
+          font-size: 16px !important;
+          line-height: 22px !important;
+          max-width: 100% !important;
+          font-weight: 600 !important;
+        }
+        .home .mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label .mega-slider__slide__date {
+          font-size: 13px;
+        }
+        .home .mega-slider-template .mega-slider .mega-slider__stage {
+          height: 40vh;
+        }
+        #eclickCustiom .content-area {
+          padding: 35px 10px;
+        }
+        .home .homepage-widgets .widget_sp_event_blocks .sp-table-caption, .home .homepage-widgets .sp-template-league-table .sp-table-caption {
+          font-size: 14px !important;
+          padding: 12px !important;
+        }
+        .sp-event-blocks .sp-event-date {
+          line-height: 20px;
+          font-size: 12px;
+        }
+        .sp-event-blocks .sp-event-league, .sp-event-blocks .sp-event-season, .sp-event-blocks .sp-event-venue {
+          font-size: 15px;
+        }
+        .home .homepage-widgets .widget_sp_event_blocks .sp-data-table tbody tr td a {
+          font-size: 12px;
+          line-height: 18px;
+        }
+        .home #HomeVideo .widget-title {
+          font-size: 17px;
+        }
+        body#eclickCustiom .sportspressSlider {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 6px;
+        }
+        body#eclickCustiom .sp-footer-sponsors .sportspressSlider a {
+          padding: 15px;
+        }
+        .home .homepage-widgets .widget_sp_player_gallery h1, .home .homepage-widgets .widget_sp_player_gallery h2 {
+          font-size: 17px !important;
+        }
+       #eclickCustiom .sp-footer-sponsors .sp-sponsors h3.sp-sponsors-title {
+          font-size: 17px;
+        }
+        #teamlist .sp-gallery-wrapper,
+        .sp-template-gallery .sp-gallery-wrapper {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 8px;
+        }
+        .sp-template-gallery .gallery-caption.has-number strong, .sp-template-gallery a:hover .gallery-caption.has-number strong, .sp-template-gallery .gallery-caption strong, .sp-template-gallery a:hover .gallery-caption strong {
+          font-size: 22px !important;
+        }
+        .home .sp-template-gallery .gallery-caption.has-number,
+        .home .sp-template-gallery a:hover .gallery-caption.has-number,
+        .home .sp-template-gallery a:hover .gallery-caption.has-number,
+        .home .sp-template-gallery .gallery-caption,
+        .home .sp-template-gallery a:hover .gallery-caption, .home .sp-template-gallery a:hover .gallery-caption {
+          column-gap: 6px;
+          font-size: 12px !important;
+          font-weight: 700;
+          grid-template-columns: 1fr 9fr;
+        }
+        .sp-template-gallery .sp-gallery-wrapper .wp-caption-text {
+          column-gap: 6px !important;
+          font-size: 12px !important;
+          font-weight: 700;
+          grid-template-columns: 1fr 9fr !important;
+        }
+        .sp-template-gallery .gallery-caption.has-number, .sp-template-gallery a:hover .gallery-caption.has-number, .sp-template-gallery a:hover .gallery-caption.has-number, .sp-template-gallery .gallery-caption, .sp-template-gallery a:hover .gallery-caption, .sp-template-gallery a:hover .gallery-caption {
+          font-weight: 600 !important;
+          font-size: 12px !important;
+        }
+        .home .gallery-item {
+          min-height: 220px;
+        }
+        .home #teamlist .sp-gallery-link a {
+          font-size: 13px;
+          padding: 17px 30px;
+        }
+        .site-footer .footer-widget-region {
+          padding: 0px 10px 0;
+          width: 100%;
+        }
+        .home#eclickCustiom .site-footer {
+          padding: 50px 0 20px 0;
+        }
+        .social-sidebar-icon {
+          padding: 5px;
+          font-size: 14px;
+        }
+        #eclickCustiom .site-info .info-area {
+          padding: 10px 28px 12px 28px;
+        }
+        #eclickCustiom .site-info .info-area {
+          padding: 10px 10px 10px !important;
+        }
+        .home #sportspress-league-table-2 table tr td {
+          padding: 10px 20px;
+        }
+        .home .homepage-widgets .widget_sp_event_blocks .sp-table-caption, .home .homepage-widgets .sp-template-league-table .sp-table-caption {
+          padding: 12px 20px !important;
+        }
+        .mega-slider-template .mega-slider .mega-slider__sidebar {
+          bottom: 0 !important;
+          overflow-x: scroll;
+          width: 100% !important;
+          position: relative !important;
+        }
+        .home .homepage-widgets{
+          margin: 0px 0 0 0 !important;
+        }
+        .mega-slider {
+          overflow: visible !important;
+        }
+        .mega-slider-template .mega-slider .mega-slider__slide .mega-slider__slide__label {
+          top: 65% !important;
+        }
+        .mega-slider__row {
+          padding: 3px !important;
+        }
+        .home #sportspress-league-table-2 table tr:nth-child(2n+1) td {
+          font-size: 12px !important;
+          text-align: center !important;
+          line-height: 16px !important;
+        }
+        .home #sportspress-league-table-2 table tr:nth-child(2n) td {
+          font-size: 12px !important;
+          line-height: 16px !important;
+          text-align: center !important;
+        }
+        .sp-league-table .data-name .team-logo {
+          margin: 0 auto 5px auto !important;
+          display: block !important;
+        }
+        /* Home page responsive ends here */
+      
+        /* blog page responsive starts here */
+        #eclickCustiom.blog .content-area-right-sidebar {
+          padding: 40px 0 0 0 !important;
+        }
+        #eclickCustiom.blog .content-area-right-sidebar .site-main .bloglist {
+          padding: 0 10px !important;
+          grid-template-columns: repeat(2, 49%) !important;
+        }
+        #eclickCustiom.blog .content-area-right-sidebar .site-main article .entry-title {
+          font-size: 17px !important;
+          margin: 0 0 8px 0 !important;
+        }
+        /* blog page responsive ends here */
+        /*===== blog details page responsive starts here====== */
+        .entry-header .entry-title {
+          font-size: 17px;
+          margin: 0;
+        }
+        .entry-content h4{
+          font-size: 17px;
+        }
+        /*===== blog details page responsive ends here====== */
+        /* ====Wallpapers page responsive starts here======= */
+        #eclickCustiom.page-id-6158 .content-area-right-sidebar .entry-content figure {
+          max-width: 35% !important;
+        }
+        /*====== Wallpapers page responsive ends here======= */
+         /*===== Gentlemen page responsive starts here====== */
+        .page-id-238#eclickCustiom .edustus-page-section .elementor-widget-container figure {
+          width: 32% !important;
+        }
+        /*===== Gentlemen page responsive ends here====== */
+        .page h2 {
+          font-size: 17px;
+          line-height: 24px;
+        }
+         /* =====naiset page responsive starts here====== */
+          .page-id-14924#eclickCustiom .content-area {
+            padding: 10px 20px;
+          }
+          .page-id-14924 h2 {
+            font-size: 20px;
+            line-height: 26px !important;
+          }
+          .page-id-14924 .elementor-14924 .elementor-element.elementor-element-4dc25ef{
+            margin: 0;
+          }
+          .page-id-14924 .listplay .sp-table-caption {
+            font-size: 18px;
+            padding: 15px;
+            margin: 0px 0 0 0;
+          }
+          .page-id-14924 .e-con > .elementor-widget > .elementor-widget-container {
+            text-align: left;
+          }
+        /* =====naiset page responsive ends here====== */
+        /* =====cart page responsive starts here====== */
+        .cart-page .container {
+          grid-gap: 18px !important;
+        }
+        .woocommerce .woocommerce-cart-form table.shop_table tr{
+          margin-bottom: 20px;
+        }
+        .cart-page .woocommerce-cart-form .shop_table{
+          border: none !important;
+        }
+        .woocommerce .cart-page .woocommerce-cart-form table.shop_table td {
+          border-bottom: 1px solid rgba(0,0,0,.1);
+          border-top: none;
+        }
+        .woocommerce .cart-page .woocommerce-cart-form table.shop_table td{
+          color: #000;
+          font-size: 13px;
+          border-left: 1px solid rgba(0,0,0,.1);
+          border-right: 1px solid rgba(0,0,0,.1);
+        }
+        .cart-page table.shop_table tr td:nth-child(1) {
+          border-top: 1px solid rgba(0,0,0,.1) !important;
+        }
+        .cart-page .container {
+          grid-template-columns: 6fr 4fr !important;
+        }
+        /* =====cart page responsive ends here====== */
+        /* =====Shop page responsive starts here===== */
+        .woocommerce ul.products li.product, .woocommerce-page ul.products li.product {
+          width: 49.05% !important;
+        }
+        /* =====Shop page responsive ends here===== */
+        /* =====checkout page responsive starts here====== */
+        .checkout #customer_details .col-1{
+          float: left;
+          width: 49%;
+        }
+        .checkout #customer_details .col-2{
+          float: right;
+          width: 48%;
+        }
+        /* =====checkout page responsive ends here====== */
+         /*===== product details page responsive starts here====== */
+         .single .product-top {
+          column-gap: 25px !important;
+        }
+        .single .product-top .tabwrap {
+          width: 61% !important;
+        }
+        .single-wrap .woocommerce-product-gallery__wrapper > .woocommerce-product-gallery__image > a {
+          height: 360px !important;
+        }
+        .single.single-product .single-wrap .gallery-part .product {
+          margin: 15px 0 0 0 !important;
+        }
+        .single#eclickCustiom .content-area {
+          padding: 30px 20px;
+        }
+        .single.single-product .product-top .woocommerce-product-gallery {
+          margin-bottom: 40px !important;
+        }
+        .single .product-top .tabwrap .tabtitle {
+          margin-bottom: 15px;
+        }
+        .single .product-top .desc-tab {
+          margin-bottom: 35px;
+        }
+        .single .single-wrap .single_add_to_cart_button {
+          font-size: 13px !important;
+          padding: 12px 25px !important;
+        }
+        /*===== product details page responsive ends here====== */
+      }
+      @media only screen and (max-width: 599px)  {
+        .page-template-default .entry-content figure{
+          float: none;
+          display: block;
+          margin: 0;
+          padding: 0;
+          width: auto;
+        }
+        .page-template-default .site-main article{
+          margin-bottom: 0px;
+        }
+        /*====== Wallpapers page responsive starts here======= */
+        #eclickCustiom.page-id-6158 .content-area-right-sidebar .entry-content figure {
+          max-width: 46% !important;
+          margin: 0 9px 10px 0 !important;
+        }
+        /*====== Wallpapers page responsive ends here======= */
+        /*===== Gentlemen page responsive starts here====== */
+        .page-id-238#eclickCustiom .edustus-page-section .elementor-widget-container figure {
+          width: 48% !important;
+          margin-bottom: 8px;
+        }
+        /*===== Gentlemen page responsive ends here====== */
+        /* =====cart page responsive starts here====== */
+        .cart-page .container {
+          grid-template-columns: 1fr !important;
+        }
+        .cart-page .cart-collaterals {
+          margin-top: 5px !important;
+        }
+        .cart-page .shop_table{
+          margin: 0 -1px 0px 0 !important;
+        }
+        /* =====cart page responsive ends here====== */
+        /* =====Shop page responsive starts here===== */
+        .woocommerce .shopContainer .products li.product aside {
+          padding: 8px;
+          height: 430px;
+        }
+        .woocommerce ul.products li.product, .woocommerce-page ul.products li.product {
+          width: 48.05% !important;
+        }
+        /* =====Shop page responsive ends here===== */
+          /* =====checkout page responsive starts here====== */
+          .checkout #customer_details .col-1{
+            float: none;
+            width: 100%;
+          }
+          .checkout #customer_details .col-2{
+            float: none;
+            width: 100%;
+          }
+          #wpforms-form-713 {
+            padding: 14px !important;
+          }
+          /* =====checkout page responsive ends here====== */
+          /* =====Menu part responsive starts here====== */
+          .menu_area ul li a {
+            font-size: 16px;
+          }
+          .menu_area ul ul li a {
+            font-size: 14px;
+          }
+          .mega-slider-template .mega-slider .mega-slider__sidebar {
+            justify-content: center;
+          }
+          .woocommerce-MyAccount-content {
+            padding: 25px 12px !important;
+          }
+          /* =====Menu part responsive ends here====== */
+      }
+      @media only screen and (max-width: 415px)  {
+        /* blog page responsive starts here */
+        #eclickCustiom.blog .content-area-right-sidebar .site-main .bloglist {
+          padding: 0 10px !important;
+          grid-template-columns: repeat(1, 99%) !important;
+        }
+        /* blog page responsive ends here */
+        /*===== Gentlemen page responsive starts here====== */
+        .page-id-238#eclickCustiom .edustus-page-section .elementor-widget-container figure {
+          width:47% !important;
+          margin-bottom: 8px !important;
+        }
+        /*===== Gentlemen page responsive ends here====== */
+        /*===== shop page responsive starts here====== */
+        .woocommerce ul.products li.product, .woocommerce-page ul.products li.product {
+          width: 48.05% !important;
+        }
+        /*===== shop page responsive ends here====== */
+        /*===== product details page responsive starts here====== */
+        .single.single-product .product-top {
+          column-gap: 0px !important;
+        }
+        .single.single-product .product-top .tabwrap {
+          width: 100% !important;
+        }
+        .single.single-product .product-top .summary {
+          width: 100% !important;
+        }
+        .page-id-626 h1 {
+          font-size: 21px;
+        }
+       
+        /*===== product details page responsive ends here====== */
+        
+      }
+      @media only screen and (max-width: 360px)  {
+         /*===== Gentlemen page responsive starts here====== */
+         .page-id-238#eclickCustiom .edustus-page-section .elementor-widget-container figure {
+          width:98% !important;
+          margin-bottom: 8px !important;
+        }
+        /*===== Gentlemen page responsive ends here====== */
+        /* =========naiset page responsive starts here======= */
+        .page-id-14924#eclickCustiom .content-area {
+          padding: 10px 5px;
+        }
+        .page-id-14924 .gallery-item {
+          min-height: 222px;
+        }
+        .page-id-15781 .gallery-item {
+          min-height: 228px;
+        }
+        /* =========naiset page responsive ends here======= */
+        /*===== shop page responsive starts here====== */
+        .woocommerce ul.products li.product, .woocommerce-page ul.products li.product {
+          width: 98.05% !important;
+        }
+        .shopContainer .woocommerce-ordering select {
+          margin: 0 0 13px 0px;
+        }
+        /*===== shop page responsive ends here====== */
+
+      }
+
+    @media screen and (max-width: 1199px) {
+        .social-sidebar {
+          position: fixed;
+          top: 15%;
+          width: auto;
+          right: 10px;
+          z-index: 9999;
+        }
+        .social-sidebar a {
+          border-radius: 5px;
+          margin: 5px;
+          display: block;
+        }
+        .social-sidebar-icon {
+          font-size: 22px;
+        }
+    }
+
+      .single-sp_player .entry-header .entry-title strong{
+          margin: -12px 12px -12px 0 !important;
+          padding: 12px 0 !important;
+          line-height: 25px !important;
+          font-size: 25px !important;
+          width: 53px !important;
+          text-align: center;
+      }

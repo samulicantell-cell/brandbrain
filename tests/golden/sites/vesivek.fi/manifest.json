@@ -1,0 +1,179 @@
+{
+  "url": "https://vesivek.fi/",
+  "retrieved_at": "2026-12-03T08:07:30.389Z",
+  "pages": [
+    {
+      "url": "https://www.vesivek.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesivek.fi/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesivek.fi/ammattilaisille/",
+      "file": "pages/_ammattilaisille_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesivek.fi/taloyhtioille/",
+      "file": "pages/_taloyhtioille_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesivek.fi/en/",
+      "file": "pages/_en_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesivek.fi/sv/",
+      "file": "pages/_sv_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesivek.fi/kotiin/kattoremontti/",
+      "file": "pages/_kotiin_kattoremontti_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesivek.fi/kotiin/kattoremontti/peltikattoremontti/",
+      "file": "pages/_kotiin_kattoremontti_peltikattoremontti_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/critical/front.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_critical_front.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/uploads/2026/03/cropped-favicon.webp",
+      "file": "assets/www.vesivek.fi_wp-content_uploads_2026_03_cropped-favicon.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/styles.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_styles.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/hero-front-page.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_hero-front-page.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/cta-links.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_cta-links.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/cta-call.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_cta-call.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/link-list.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_link-list.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/image-and-text-large.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_image-and-text-large.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/fact-highlights.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_fact-highlights.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/key-figures.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_key-figures.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/trustmary-widget.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_trustmary-widget.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/content-highlights-wrapper.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_content-highlights-wrapper.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/contact-highlight.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_contact-highlight.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/uploads/2026/03/vesivek-logo.svg",
+      "file": "assets/www.vesivek.fi_wp-content_uploads_2026_03_vesivek-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/uploads/2026/03/vesivek-logo-white.svg",
+      "file": "assets/www.vesivek.fi_wp-content_uploads_2026_03_vesivek-logo-white.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/uploads/2026/05/Vesivek-header-aloitusframe.webp",
+      "file": "assets/www.vesivek.fi_wp-content_uploads_2026_05_Vesivek-header-aloitusframe.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/image-and-text-small.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_image-and-text-small.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/uploads/2026/05/Kattoturva4-1920x1280.webp",
+      "file": "assets/www.vesivek.fi_wp-content_uploads_2026_05_Kattoturva4-1920x1280.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/uploads/2026/05/Taloyhtio1-1920x1280.webp",
+      "file": "assets/www.vesivek.fi_wp-content_uploads_2026_05_Taloyhtio1-1920x1280.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/critical/page.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_critical_page.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/hero-page.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_hero-page.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/breadcrumb.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_breadcrumb.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/uploads/2026/05/Kattoremontti.webp",
+      "file": "assets/www.vesivek.fi_wp-content_uploads_2026_05_Kattoremontti.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/table.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_table.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/themes/vesivek/dist/css/blocks/accordion-list.css?ver=1795419506",
+      "file": "assets/www.vesivek.fi_wp-content_themes_vesivek_dist_css_blocks_accordion-list.css_ver_1795419506",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesivek.fi/wp-content/uploads/2026/05/Peltikatto2.webp",
+      "file": "assets/www.vesivek.fi_wp-content_uploads_2026_05_Peltikatto2.webp",
+      "type": "image/webp"
+    }
+  ],
+  "robots": "robots.txt"
+}

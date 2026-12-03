@@ -121,7 +121,19 @@ export const stubWriter: Writer = async ({ brain, template, brief, n }) => {
   // never use a number or superlative the brain cannot source
   const sourced = all.filter((x) => sentenceIsSourced(x, brain, brief.lang));
   const sentences = sourced.length ? sourced : [brain.meta.display_name];
-  const cut = (s: string, max: number) => ([...s].length <= max ? s : `${[...s].slice(0, max - 1).join("").trimEnd()}…`);
+  // cut at a word boundary: never leave a broken word or number fragment ("Pisa 2…") behind
+  const cut = (s: string, max: number) => {
+    if ([...s].length <= max) return s;
+    const words = s.split(/\s+/);
+    let out = "";
+    for (const w of words) {
+      const next = out ? `${out} ${w}` : w;
+      if ([...next].length > max - 1) break;
+      out = next;
+    }
+    out = out.replace(/[\s,;:–—(-]+$/g, "").replace(/\([^)]*$/, "").trim();
+    return `${out || [...s].slice(0, max - 1).join("").trim()}…`;
+  };
   const rules = hardRules(brain.brandMd);
   const out: SlotValues[] = [];
   for (let i = 0; i < n; i++) {
@@ -180,7 +192,7 @@ export async function generate(input: GenerateInput): Promise<Variant[]> {
     for (const [k, v] of Object.entries(pre.fixedTexts)) setText(slots, k, v);
     const built = buildHtml({ template, formatId, variant: d.variant, slots, brain, lang: brief.lang });
     const r = await render(built, { png: input.output !== false, pdf: input.output !== false && template.def.export === "pdf" });
-    const report = check({ brain, lang: brief.lang, texts: slotTexts(slots), slots, template, formatId, layout: r.layout });
+    const report = check({ brain, lang: brief.lang, texts: slotTexts(slots), slots, template, formatId, layout: r.layout, fontSubstitutes: built.substitutes });
     if (input.gateway) {
       const voice = await checkVoice(slotTexts(slots), brain, brief.lang, input.gateway);
       report.findings.push(...voice);

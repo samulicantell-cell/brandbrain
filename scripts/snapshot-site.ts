@@ -56,6 +56,10 @@ function safeName(url: string): string {
   return url.replace(/^https?:\/\//, "").replace(/[^a-zA-Z0-9._-]+/g, "_").slice(0, 120) || "index";
 }
 
+/** Public pages sometimes embed API tokens (map keys, analytics). They are not ours: redact them before saving. */
+const TOKEN_PATTERNS = /(sk|pk)\.eyJ[A-Za-z0-9_.-]{20,}|sk-ant-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{30,}|xox[baprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{30,}/g;
+export const redact = (text: string) => text.replace(TOKEN_PATTERNS, "REDACTED_TOKEN");
+
 export async function snapshot(startUrl: string, force = false): Promise<string> {
   const start = new URL(startUrl);
   const dir = join(OUT, start.hostname.replace(/^www\./, ""));
@@ -91,9 +95,9 @@ export async function snapshot(startUrl: string, force = false): Promise<string>
       console.error(`  ! ${u.href}: ${(e as Error).message}`);
       continue;
     }
-    if (!page.type.includes("html")) continue;
+    if (!page.type.includes("html") || page.status >= 400) continue; // error pages are not the brand
     const file = manifest.pages.length === 0 ? "index.html" : `pages/${safeName(u.pathname + u.search)}.html`;
-    writeFileSync(join(dir, file), page.body);
+    writeFileSync(join(dir, file), redact(page.body));
     manifest.pages.push({ url: page.finalUrl, file, status: page.status });
     for (const m of page.body.matchAll(/<a\s[^>]*href=["']([^"'#]+)["']/gi)) {
       try {
@@ -125,7 +129,7 @@ export async function snapshot(startUrl: string, force = false): Promise<string>
     const got = await fetchBytes(a);
     if (got?.status !== 200) continue;
     const file = `assets/${safeName(a)}`;
-    writeFileSync(join(dir, file), got.body);
+    writeFileSync(join(dir, file), /css|javascript|json|text/.test(got.type) ? redact(Buffer.from(got.body).toString("utf8")) : got.body);
     manifest.assets.push({ url: a, file, type: got.type });
     if (cssUrls.includes(a)) {
       const css = Buffer.from(got.body).toString("utf8");

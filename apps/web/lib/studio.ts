@@ -116,7 +116,7 @@ export async function editVariant(run: StudioRun, variantId: string, patch: { sl
   for (const [k, v] of Object.entries(pre.fixedTexts)) engine.setText(slots, k, v);
   const built = engine.buildHtml({ template, formatId: run.formatId, variant: variantCss, slots, brain, lang: run.lang });
   const r = await engine.render(built, { pdf: template.def.export === "pdf" });
-  const report = engine.check({ brain, lang: run.lang, texts: engine.slotTexts(slots), slots, template, formatId: run.formatId, layout: r.layout });
+  const report = engine.check({ brain, lang: run.lang, texts: engine.slotTexts(slots), slots, template, formatId: run.formatId, layout: r.layout, fontSubstitutes: built.substitutes });
   const updated: StoredVariant = { id: variantId, variant: variantCss, slots, report: scrubReport(report), html: built.html, pages: r.pngs.length };
   run.variants = run.variants.map((v) => (v.id === variantId ? updated : v));
   await saveRun(run);

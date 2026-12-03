@@ -1,0 +1,53 @@
+/*
+*
+* Announce events form
+*
+*/
+
+.c-event-message{    
+    color: green;
+    display: block;
+    border: 6px double;
+    padding: 15px;
+    margin: 15px 0;
+}
+.c-event-message[role="alert"]{
+    color: #9d2d18;
+}
+.c-required::after{
+    content: " *";
+    color: #9d2d18;
+}
+
+.c-announce-events{}
+
+.c-announce-events label{
+    display: block;
+}
+
+.c-announce-events input,
+.c-announce-events textarea{
+    display: block;
+}
+
+.c-input-row,
+.c-input-col{
+    margin-bottom: 15px;
+}
+
+.c-input-row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.c-input-col{
+    display: flex;
+    flex-direction: column;
+}
+.c-input-row *{
+    margin-right: 15px;
+}
+
+.c-announce-events *:invalid:required {
+    border: #9d2d18 solid 1px;
+}

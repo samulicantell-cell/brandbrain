@@ -6,7 +6,7 @@
       "id": 0,
       "name": "skeleton",
       "spec": "specs/00-skeleton.md",
-      "passes": false,
+      "passes": true,
       "checks": [
         "make lint",
         "make typecheck",

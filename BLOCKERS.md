@@ -2,22 +2,13 @@
 
 Every item below needs a human decision; the agent has done everything it could around it.
 
-## Phase 0 · Golden snapshots need network access to the brand sites
-The cloud session's network policy allows only package registries, so `scripts/snapshot-site.ts` cannot reach
-granlund.fi, pinja.com, ilves.com … (`CONNECT tunnel failed, response 403`). A personal cloud environment
-**brandbrain** was created with 20 golden-set hosts allowed, but this running session could not be moved onto it.
-`scripts/check-snapshots.sh 25` is red and phase 0 stays `passes: false` although every other phase 0 check is green
-(`make lint`, `make typecheck`, `make test`, `scripts/check-health.sh`).
-**Needs:** start a new session on the **brandbrain** environment (add the remaining group A hosts there; the
-allowlist cap per call was 20) and run `pnpm snapshot:golden`, then set phase 0 to `passes: true`.
-
-## Phases 2, 4, 5 · No Anthropic API key in this environment
-Network secrets cannot be saved for api.anthropic.com. Until a key exists the LLM gateway runs with
+## Phases 2, 4, 5 · The Anthropic API key is on the environment but not in this session
+`ANTHROPIC_API_KEY` is now an environment variable on the Default environment; variables reach a session only when it
+starts, so this session still runs the LLM gateway with
 `LLM_PROVIDER=fixture` (recorded responses in `packages/engine/fixtures/llm/`, the deterministic stub writer in
 Studio and samples). Model-dependent thresholds (brief→variants ≤ 60 s with Sonnet, extraction accuracy and cost,
 page time) are measured against the fixture provider and synthetic sites, not a live model, and must be re-run.
-**Needs:** add `ANTHROPIC_API_KEY` as an environment variable on the **brandbrain** cloud environment and start a
-new session; then `LLM_PROVIDER=anthropic node scripts/run-golden.ts && scripts/check-thresholds.ts 4` and
+**Needs:** start a new session (the variable is already set); then `LLM_PROVIDER=anthropic node scripts/run-golden.ts && scripts/check-thresholds.ts 4` and
 `pnpm -F engine test renderer` to re-measure.
 
 ## Phase 2 · `tests/checker/faults/` is human-owned and empty
@@ -37,14 +28,16 @@ Brand fonts (Inter, Fraunces, DM Sans, Antonio, Instrument Serif) are SIL OFL 1.
 bundling and embedding; they are listed in THIRD_PARTY.md. No alternative exists: the fonts are the brands' own choices.
 **Needs:** confirm OFL is acceptable for bundled fonts.
 
-## Phase 4 · Golden-set thresholds are measured on synthetic sites and without a model
-`tests/golden/sites/` is empty (see phase 0) and there is no model key, so `scripts/run-golden.ts` measures accuracy,
-timing and cost on the 8 synthetic fixture sites in `packages/engine/test/fixtures/sites/` with the model roles
-skipped. The 100 % source rule for claims is proven with a fixture model in the "model pass filters" test.
-**Needs:** once the environment has network and a key, run `pnpm snapshot:golden`, add `truth.json` (logo file,
-primary hex, heading/body fonts) next to each snapshot, then re-run `scripts/run-golden.ts` and
-`scripts/check-thresholds.ts 4` against group A. Group B (15–20 sites without public guidelines) is still to be
-listed in `tests/golden/golden-set.md`.
+## Phase 4 · Golden-set accuracy needs ground truth; model thresholds need a session with the key
+`tests/golden/sites/` now holds 28 group A snapshots (taken 2026-12-03; centria.fi, ytn.fi and punainenristi.fi could
+not be fetched, tredu.fi served an error page). `scripts/run-golden.ts` runs over them with the deterministic pass:
+0 checker blocks on the samples, page p90 2.3 s, but accuracy still comes from the synthetic sites because no
+snapshot has a `truth.json` yet, and the model roles are skipped because `ANTHROPIC_API_KEY` reaches a session only
+at start (this session was started before the variable was added).
+**Needs:** (1) start a new session so the key is present, then `LLM_PROVIDER=anthropic node scripts/run-golden.ts &&
+scripts/check-thresholds.ts 4`; (2) add `truth.json` (logo file, primary hex, heading/body fonts from the public
+guideline) next to each snapshot so accuracy is measured against group A. Group B (15–20 sites without public
+guidelines) is still to be listed in `tests/golden/golden-set.md`.
 
 ## Phase 6 · Manual Claude connector test needs a deployed host
 `docs/mcp-claude.md` describes the manual test (custom connector added without sign-in, screenshots). The agent cannot

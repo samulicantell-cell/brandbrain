@@ -147,7 +147,9 @@ export async function extract(url: string, opts: ExtractOptions = {}): Promise<E
 
 function assembleBrain(a: { cr: CrawlResult; det: Deterministic; teaser: Teaser; roles: NonNullable<Deterministic["roles"]>; headingFont: string; bodyFont: string; model: ModelPassResult | null; guidelines: GuidelineFacts[]; openPoints: string[]; opts: ExtractOptions; brainId: string }): Brain {
   const { cr, det, roles, model } = a;
-  const host = new URL(cr.origin).hostname.replace(/^www\./, "");
+  // offline replays crawl a local server for a real domain: name the brand after the real domain (first alias)
+  const originHost = new URL(cr.origin).hostname;
+  const host = (/^(localhost|127\.|\[?::1)/.test(originHost) && a.opts.aliases?.[0] ? a.opts.aliases[0] : originHost).replace(/^www\./, "");
   const displayName = det.og.siteName?.trim() || det.pages[0]?.title.split(/[|–\-·]/)[0]?.trim() || host;
   const retrieved = a.opts.retrievedAt ?? new Date().toISOString().slice(0, 10);
   const lang = det.lang;

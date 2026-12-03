@@ -1,0 +1,219 @@
+{
+  "url": "https://kkpjuniorit.fi/",
+  "retrieved_at": "2026-12-03T08:10:07.652Z",
+  "pages": [
+    {
+      "url": "https://www.kkpjuniorit.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/ilmoittaudu/harraste/",
+      "file": "pages/_ilmoittaudu_harraste_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/jaalihalli/",
+      "file": "pages/_jaalihalli_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/ilmoittaudu/jaakiekko/",
+      "file": "pages/_ilmoittaudu_jaakiekko_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/jaakiekko/u18-sininen/",
+      "file": "pages/_jaakiekko_u18-sininen_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/jaakiekko/u18-valkoinen/",
+      "file": "pages/_jaakiekko_u18-valkoinen_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/jaakiekko/u16-sininen/",
+      "file": "pages/_jaakiekko_u16-sininen_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-includes/css/dashicons.min.css?ver=7.1.5",
+      "file": "assets/www.kkpjuniorit.fi_wp-includes_css_dashicons.min.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-includes/fonts/dashicons.ttf?99ac726223c749443b642ce33df8b800",
+      "file": "assets/www.kkpjuniorit.fi_wp-includes_fonts_dashicons.ttf_99ac726223c749443b642ce33df8b800",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/plugins/instagram-feed/assets/tokens/sb-tokens-local.css?ver=6.16.0",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_plugins_instagram-feed_assets_tokens_sb-tokens-local.css_ver_6.16.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/plugins/instagram-feed/css/sbi-styles.min.css?ver=6.16.0",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_plugins_instagram-feed_css_sbi-styles.min.css_ver_6.16.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/plugins/LayerSlider/assets/static/layerslider/css/layerslider.css?ver=8.4.1",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_plugins_LayerSlider_assets_static_layerslider_css_layerslider.css_ver_8.4.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/plugins/myclub-bridge/public/css/myclub-bridge-public.css?ver=1.8.3",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_plugins_myclub-bridge_public_css_myclub-bridge-public.css_ver_1.8.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/plugins/custom-facebook-feed-pro/assets/css/cff-style.min.css?ver=4.16.0",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_plugins_custom-facebook-feed-pro_assets_css_cff-style.min.css_ver_4.16.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/themes/pro/framework/dist/css/site/stacks/integrity-light.css?ver=6.9.8",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_themes_pro_framework_dist_css_site_stacks_integrity-light.css_ver_6.9.8",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/themes/myclub-pro/style.css?ver=1.6.1",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_themes_myclub-pro_style.css_ver_1.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/cropped-favicon-32x32.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_cropped-favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/cropped-favicon-192x192.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_cropped-favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/cropped-favicon-180x180.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_cropped-favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/plugins/logos-showcase/css/styles.css?ver=7.1.5",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_plugins_logos-showcase_css_styles.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/kkp-logo-header-e1768403471894-300x215.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_kkp-logo-header-e1768403471894-300x215.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/12/kkp-logo-2.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_12_kkp-logo-2.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/plugins/instagram-feed/img/placeholder.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_plugins_instagram-feed_img_placeholder.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/bauer-logo.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_bauer-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/puma-logo-200x113.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_puma-logo-200x113.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/tahtiseura-jaakiekko-logo-200x200.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_tahtiseura-jaakiekko-logo-200x200.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/mehilainen-urheilu-logo-200x113.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_mehilainen-urheilu-logo-200x113.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/xxl-logo-200x103.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_xxl-logo-200x103.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/radio-mega-oulu-logo-200x67.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_radio-mega-oulu-logo-200x67.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/gutz-logo-200x121.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_gutz-logo-200x121.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/08/kkp-logo-header-300x300.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_08_kkp-logo-header-300x300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/themes/myclub-pro/assets/images/footer_myclub_login.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_themes_myclub-pro_assets_images_footer_myclub_login.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2025/11/jaalihalli-logo.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2025_11_jaalihalli-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2026/01/hatala-logo-200x104.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2026_01_hatala-logo-200x104.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2026/01/lovi-logo-200x108.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2026_01_lovi-logo-200x108.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2026/01/otakon-logo-200x200.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2026_01_otakon-logo-200x200.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2026/01/oulun-pysakointi-logo-200x48.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2026_01_oulun-pysakointi-logo-200x48.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2026/01/priima-ote-logo-200x200.jpg",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2026_01_priima-ote-logo-200x200.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2026/01/psykrtia-logo-200x55.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2026_01_psykrtia-logo-200x55.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2026/01/talepolar-lvi-logo-200x96.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2026_01_talepolar-lvi-logo-200x96.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.kkpjuniorit.fi/wp-content/uploads/2026/01/tili-tekno-logo-200x77.png",
+      "file": "assets/www.kkpjuniorit.fi_wp-content_uploads_2026_01_tili-tekno-logo-200x77.png",
+      "type": "image/png"
+    }
+  ],
+  "robots": "robots.txt"
+}

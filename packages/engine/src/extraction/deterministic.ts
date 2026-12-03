@@ -3,7 +3,7 @@
  * computed roles via a real render (Playwright) when available, logo candidates, OG/meta texts, page texts.
  */
 import * as cheerio from "cheerio";
-import { luminance, toHex } from "../renderer/color.ts";
+import { contrast, luminance, toHex } from "../renderer/color.ts";
 import type { CrawlResult } from "./crawl.ts";
 import { looksInjected } from "./sanitize.ts";
 
@@ -101,7 +101,8 @@ export function colorsFromCss(css: string, acc = new Map<string, ColorStat>()): 
 export function fontsFromCss(css: string, acc = new Map<string, FontStat>()): Map<string, FontStat> {
   const add = (fam: string, role: string, w = 1, face?: string) => {
     const name = fam.trim().replace(/^["']|["']$/g, "").replace(/\s+/g, " ");
-    if (!name || GENERIC.test(name) || name.startsWith("var(") || /^(inherit|initial)$/.test(name) || name.length > 40) return;
+    if (!name || GENERIC.test(name) || name.startsWith("var(") || /^(inherit|initial|normal|bold|italic|unset)$/i.test(name) || name.length > 40) return;
+    if (!/^[A-Za-z][A-Za-z0-9 .'_-]*$/.test(name) || /\d+(px|pt|em|rem|%)/i.test(name) || /^\d/.test(name)) return; // sizes, weights, junk
     const key = name.toLowerCase();
     const s = acc.get(key) ?? { family: name, count: 0, roles: {}, faces: [] };
     s.count += w;
@@ -117,7 +118,8 @@ export function fontsFromCss(css: string, acc = new Map<string, FontStat>()): Ma
   for (const m of css.matchAll(/([^{}]+)\{([^}]*)\}/g)) {
     const selector = m[1]!.trim();
     const body = m[2]!;
-    const ff = body.match(/font-family\s*:\s*([^;]+)/)?.[1] ?? body.match(/font\s*:\s*[^;]*?\d[^;]*?\s([^;,]+(?:,[^;]+)?)$/m)?.[1];
+    // font-family, or the family part of the `font:` shorthand (everything after the size[/line-height])
+    const ff = body.match(/font-family\s*:\s*([^;]+)/)?.[1] ?? body.match(/(?:^|;|\s)font\s*:\s*[^;]*?\d[\d.]*(?:px|pt|em|rem|%|vw)(?:\s*\/\s*[\d.]+(?:px|em|rem|%)?)?\s+([^;]+)/)?.[1];
     if (!ff) continue;
     const role = /h[1-4]|heading|title|display|hero/i.test(selector) ? "heading" : /body|html|:root|\bp\b|text/i.test(selector) ? "body" : "other";
     const first = ff.split(",")[0]!;
@@ -254,5 +256,10 @@ export function proposeRoles(colors: ColorStat[], computed?: ComputedStyles | nu
   // action: action custom properties, then button backgrounds (CSS and computed), else the accent
   const actionCandidates = [...byRole("action").map((c) => c.hex), ...(computed?.actionColors ?? []).map(hexOf)].filter(usable);
   const action = actionCandidates[0] ?? accent;
+  // text must read on the ground: otherwise take the best-contrast colour the site uses (white/black included)
+  if (contrast(text!, background!) < 4.5) {
+    const pool = [...colors.map((c) => c.hex), "#FFFFFF", "#000000"];
+    text = pool.filter((h) => isNeutral(h) || (colors.find((c) => c.hex === h)?.roles.text ?? 0) > 0).sort((a, b) => contrast(b, background!) - contrast(a, background!))[0] ?? text;
+  }
   return { background: background!, text: text!, accent, action };
 }
