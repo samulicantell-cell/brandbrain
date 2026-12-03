@@ -15,8 +15,10 @@ export interface LlmRequest {
   instructions?: string;
   messages: LlmMessage[];
   maxTokens?: number;
-  /** JSON Schema for structured output. Response is validated; invalid → one retry → error. */
+  /** JSON Schema for structured output. Response is validated; invalid → retries with the errors as feedback → error. */
   schema?: Record<string, unknown> | JSONSchemaType<unknown>;
+  /** Deterministic repair applied to the parsed JSON before validation (e.g. trim a text to its slot limit). */
+  repair?: (json: unknown, info: { attempt: number; lastAttempt: boolean }) => unknown;
   purpose: string;
   brainId?: string | null;
 }

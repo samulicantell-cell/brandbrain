@@ -14,7 +14,8 @@ const SCHEMA = {
 };
 
 export async function checkVoice(texts: Record<string, string>, brain: Brain, lang: Language, gateway: LlmGateway): Promise<Finding[]> {
-  if (gateway.provider.name === "fixture" && !anthropicKey()) return [];
+  // the fixture provider answers only from recordings: skip unless LLM_RECORD=1 lets it record from the real provider
+  if (gateway.provider.name === "fixture" && !(anthropicKey() && process.env.LLM_RECORD === "1")) return [];
   const examples = brain.voice[lang] ?? brain.voice.en ?? "";
   if (!examples.trim()) return [];
   try {

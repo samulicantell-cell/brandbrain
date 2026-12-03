@@ -164,7 +164,9 @@ function assembleBrain(a: { cr: CrawlResult; det: Deterministic; teaser: Teaser;
     names: "medium",
     rules: "medium",
   };
-  if (model?.checker) for (const [k, v] of Object.entries(model.checker.confidence)) if (conf[k] && conf[k] !== "confirmed") conf[k] = v;
+  // the checker reads the site's text only: it may re-rate what the model extracted (claims, offers, voice, names),
+  // never what the deterministic pass measured from the site's code (colours, typography, logo)
+  if (model?.checker) for (const [k, v] of Object.entries(model.checker.confidence)) if (["claims", "offers", "voice", "names"].includes(k) && conf[k] && conf[k] !== "confirmed") conf[k] = v;
 
   // colours → tokens
   const named = new Map<string, string>();

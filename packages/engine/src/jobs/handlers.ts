@@ -88,7 +88,11 @@ export async function renderSamples(brain: Brain, stores: Stores, buildId: strin
     let slots: SlotValues | undefined;
     let feedback = "";
     for (let attempt = 0; attempt < 2 && !slots; attempt++) {
-      const written = await writer({ brain, template, brief: feedback ? { ...brief, text: `${brief.text}\n\nChecker feedback on the previous attempt (fix these): ${feedback}` } : brief, n: 3 });
+      // a writer that cannot satisfy the slot schema (after the gateway's retries) is a failed attempt, not a failed build
+      const written = await writer({ brain, template, brief: feedback ? { ...brief, text: `${brief.text}\n\nChecker feedback on the previous attempt (fix these): ${feedback}` } : brief, n: 3 }).catch((e: Error) => {
+        process.stderr.write(`[samples] writer failed for ${brain.meta.name}/${s.template}: ${e.message.split("\n")[0]}\n`);
+        return [] as SlotValues[];
+      });
       const cand = written.find((w) => !check({ brain, lang, texts: slotTexts(w), slots: w, template, formatId: s.formatId }).blocks) ?? written[0];
       if (!cand) break;
       const pre = check({ brain, lang, texts: slotTexts(cand), slots: cand, template, formatId: s.formatId });

@@ -1,4 +1,5 @@
 import type { Brain, CheckReport, SlotValues, Template, Variant } from "engine";
+import { createHash } from "node:crypto";
 import { loadEngine } from "./engine";
 import { getStores } from "./stores";
 
@@ -56,7 +57,17 @@ export async function createRun(input: { email: string; brainId: string; templat
   if (!template.def.formats.some((f) => f.id === input.formatId)) throw new Error(`unknown format ${input.formatId}`);
   const gateway = new engine.LlmGateway({ telemetry: { log: (row) => stores.brains.logTelemetry(row) } });
   const writer = engine.writerFromEnv(gateway);
-  const variants = await engine.generate({ brain, template, formatId: input.formatId, brief: { text: input.brief, lang: input.lang, channel: input.channel }, writer, gateway });
+  // same input + same brain version → same slot texts (the render is deterministic), so the model is asked once
+  const cacheKey = createHash("sha256").update(JSON.stringify({ brainId: input.brainId, version, template: input.template, lang: input.lang, brief: input.brief.trim(), channel: input.channel ?? "" })).digest("hex");
+  const cachePath = `studio/writer-cache/${cacheKey}.json`;
+  const cachedWriter: typeof writer = async (w) => {
+    const hit = await stores.blobs.get(cachePath);
+    if (hit) return JSON.parse(new TextDecoder().decode(hit)) as SlotValues[];
+    const out = await writer(w);
+    await stores.blobs.put(cachePath, JSON.stringify(out), "application/json");
+    return out;
+  };
+  const variants = await engine.generate({ brain, template, formatId: input.formatId, brief: { text: input.brief, lang: input.lang, channel: input.channel }, writer: cachedWriter, gateway });
   const run: StudioRun = {
     id: engine.newId(24),
     email: input.email,

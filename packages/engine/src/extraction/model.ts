@@ -36,7 +36,7 @@ const S = {
     properties: {
       offers: { type: "array", maxItems: 20, items: { type: "object", additionalProperties: false, required: ["name", "description"], properties: { name: { type: "string", maxLength: 80 }, description: { type: "string", maxLength: 300 }, price: { type: "string", maxLength: 40 } } } },
       claims: { type: "array", maxItems: 30, items: { type: "object", additionalProperties: false, required: ["claim", "source_url", "quote"], properties: { claim: { type: "string", maxLength: 200 }, source_url: { type: "string", maxLength: 500 }, quote: { type: "string", maxLength: 400 } } } },
-      names: { type: "array", maxItems: 20, items: { type: "object", additionalProperties: false, required: ["canonical", "kind"], properties: { canonical: { type: "string", maxLength: 80 }, kind: { enum: ["brand", "product", "service", "person", "place", "other"] }, inflections: { type: "object", additionalProperties: { type: "string", maxLength: 80 } } } } },
+      names: { type: "array", maxItems: 20, items: { type: "object", additionalProperties: false, required: ["canonical", "kind"], properties: { canonical: { type: "string", maxLength: 80 }, kind: { enum: ["brand", "product", "service", "person", "place", "other"] }, inflections: { type: "object", description: "Finnish cases of the name; only the ones the site uses", additionalProperties: false, properties: Object.fromEntries(["nominative", "genitive", "partitive", "inessive", "elative", "illative", "adessive", "ablative", "allative", "essive", "translative"].map((c) => [c, { type: "string", maxLength: 80 }])) } } } },
     },
   },
   writer: {
@@ -61,7 +61,8 @@ const S = {
     additionalProperties: false,
     required: ["confidence", "open_points", "contradictions"],
     properties: {
-      confidence: { type: "object", additionalProperties: { enum: ["confirmed", "high", "medium", "low"] } },
+      // explicit keys: the structured-output API only accepts additionalProperties: false
+      confidence: { type: "object", additionalProperties: false, properties: Object.fromEntries(["colors", "typography", "logo", "voice", "claims", "offers", "names"].map((k) => [k, { enum: ["confirmed", "high", "medium", "low"] }])) },
       open_points: { type: "array", maxItems: 12, items: { type: "string", maxLength: 300 } },
       contradictions: { type: "array", maxItems: 12, items: { type: "string", maxLength: 300 } },
     },

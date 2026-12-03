@@ -12,6 +12,8 @@ export { BedrockEuProvider } from "./providers/bedrock.ts";
 export { modelForTier, costEur } from "./models.ts";
 
 const ajv = new Ajv2020({ allErrors: true, strict: false });
+/** One answer plus two corrections; every attempt is logged. */
+const MAX_ATTEMPTS = 3;
 
 export class BudgetExceededError extends Error {
   spentEur: number;
@@ -51,20 +53,25 @@ export class LlmGateway {
     const model = modelForTier(req.tier, this.provider.name);
     let attempt = 0;
     let lastError: Error | null = null;
-    while (attempt < 2) {
+    // The API enforces only a subset of the schema (see providers/anthropic.ts); the full schema is checked here.
+    // A failed attempt is retried with the validation errors appended as a user message so the model can fix them.
+    let messages = req.messages;
+    while (attempt < MAX_ATTEMPTS) {
       attempt++;
       const t0 = Date.now();
       try {
-        const res = await this.provider.complete(req, model);
+        const res = await this.provider.complete({ ...req, messages }, model);
         const durationMs = Date.now() - t0;
         const eur = costEur(model, res.usage);
         let json: T | null = null;
         if (req.schema) {
           json = parseJson<T>(res.text);
+          if (req.repair) json = req.repair(json, { attempt, lastAttempt: attempt >= MAX_ATTEMPTS }) as T;
           const validate = ajv.compile(req.schema as object);
           if (!validate(json)) {
             lastError = new Error(`schema validation failed: ${ajv.errorsText(validate.errors)}`);
             await this.log(req, model, res.usage, eur, durationMs, false, lastError.message);
+            messages = [...req.messages, { role: "user", content: `Your previous answer did not satisfy the schema: ${ajv.errorsText(validate.errors, { dataVar: "answer" })}. Return the corrected JSON only; keep every string within its maximum length and every list within its item limits.` }];
             continue;
           }
         }
@@ -73,6 +80,7 @@ export class LlmGateway {
       } catch (e) {
         if (e instanceof SyntaxError) {
           lastError = e;
+          messages = [...req.messages, { role: "user", content: "Your previous answer was not valid JSON. Return the JSON only." }];
           continue;
         }
         const err = e as Error;

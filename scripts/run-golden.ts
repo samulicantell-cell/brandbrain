@@ -87,19 +87,22 @@ for (const site of list) {
     const r = await extract(s.url, { allowLocalhost: true, gateway, brainId: site.id.replace(/[^a-z0-9-]/g, "-"), aliases: site.domain ? [site.domain, `www.${site.domain}`] : [], retrievedAt: new Date().toISOString().slice(0, 10) });
     teaser.push(r.timings.teaserMs / 1000);
     draft.push((Date.now() - t0) / 1000);
-    const tel = await stores.brains.telemetry({ brain_id: r.brain.meta.name });
-    costs.push(tel.reduce((n, t) => n + Number(t.cost_eur), 0));
     const pageText = new Map(r.deterministic.pages.map((p) => [p.url, [p.title, p.description, ...p.h1, ...p.h2, ...p.paragraphs].join("\n")]));
+    let siteSourced = 0;
     for (const c of r.brain.claims) {
       claimsTotal++;
-      if (c.source_url && pageText.has(c.source_url) && quoteInText(c.quote ?? "", pageText.get(c.source_url)!)) claimsSourced++;
+      if (c.source_url && pageText.has(c.source_url) && quoteInText(c.quote ?? "", pageText.get(c.source_url)!)) siteSourced++;
     }
+    claimsSourced += siteSourced;
     const v = validateBrain(r.brain);
     // brand book page = draft + three checked samples (with and without the brain)
     const pub = await publish(r.brain, stores);
     const published = await loadPublished(pub.id, stores, pub.version);
     const samples = await renderSamples(published, stores, `golden-${site.id}`, published.meta.languages[0] ?? "en");
     sampleBlocks += samples.reduce((n, x) => n + x.withBrain.blocks, 0);
+    // cost per brain: every model call made for this brain, extraction roles and the sample writer alike
+    const tel = await stores.brains.telemetry({ brain_id: r.brain.meta.name });
+    costs.push(tel.reduce((n, t) => n + Number(t.cost_eur), 0));
     pageTimes.push((Date.now() - t0) / 1000);
     const draftTruth = join(ROOT, "packages/engine/test/fixtures/golden-truth", `${site.id}.json`);
     const truthFile = existsSync(join(site.dir, "truth.json")) ? join(site.dir, "truth.json") : draftTruth;
@@ -131,7 +134,9 @@ for (const site of list) {
       mkdirSync(dirname(join(dir, path)), { recursive: true });
       writeFileSync(join(dir, path), bytes);
     }
-    rows.push(`${site.kind === "golden" ? "G" : "S"} ${site.id.padEnd(24)} pages ${String(r.crawl.pages.length).padStart(2)} teaser ${r.teaser.elapsedMs}ms page ${Date.now() - t0}ms claims ${r.brain.claims.length} ${acc} ${v.ok ? "valid" : `INVALID: ${v.errors[0]}`}${r.model?.errors.length ? ` model: ${r.model.errors.length} role(s) failed` : ""}`);
+    // model log per site: what the roles returned, what the post-filters dropped and why a role failed
+    if (r.model) writeFileSync(join(dir, "model-log.json"), `${JSON.stringify({ errors: r.model.errors, dropped: r.model.dropped, claims: r.brain.claims.length, offers: r.model.researcher?.offers.length ?? null, voice: r.model.writer?.voice.length ?? null, telemetry: tel.map((t) => ({ purpose: t.purpose, model: t.model, ok: t.ok, error: t.error, cost_eur: Number(t.cost_eur), duration_ms: t.duration_ms })) }, null, 2)}\n`);
+    rows.push(`${site.kind === "golden" ? "G" : "S"} ${site.id.padEnd(24)} pages ${String(r.crawl.pages.length).padStart(2)} teaser ${r.teaser.elapsedMs}ms page ${Date.now() - t0}ms claims ${r.brain.claims.length} (${siteSourced} quoted) ${acc} ${v.ok ? "valid" : `INVALID: ${v.errors[0]}`}${r.model?.errors.length ? ` model: ${r.model.errors.length} role(s) failed [${r.model.errors.join(" | ")}]` : ""}`);
   } catch (e) {
     rows.push(`${site.id}: FAILED ${(e as Error).message}`);
   } finally {
@@ -158,6 +163,7 @@ const metrics = {
   teaser_seconds_p90: Number(p90(teaser).toFixed(2)),
   draft_seconds_p90: Number(p90(draft).toFixed(2)),
   cost_eur_per_brain_max: Number(Math.max(0, ...costs).toFixed(4)),
+  cost_eur_per_brain_median: Number((costs.length ? [...costs].sort((a, b) => a - b)[Math.floor((costs.length - 1) / 2)]! : 0).toFixed(4)),
   model_provider: gateway.provider.name,
   note: `${list.some((x) => x.kind === "golden") ? "golden snapshots + synthetic fixture sites" : "synthetic fixture sites (tests/golden/sites is empty)"}; model provider ${gateway.provider.name}${gateway.provider.name === "fixture" ? " (no recordings: model roles skipped, cost ≈ 0)" : ""}`,
   measured_at: new Date().toISOString(),
