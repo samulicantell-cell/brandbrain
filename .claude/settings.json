@@ -7,7 +7,7 @@
       "Edit", "Write", "Read", "Glob", "Grep", "WebFetch(domain:docs.anthropic.com)", "WebFetch(domain:www.npmjs.com)", "WebFetch(domain:github.com)"
     ],
     "deny": [
-      "Bash(git push:*)", "Bash(git push --force:*)", "Bash(git reset --hard:*)", "Bash(rm -rf /*)", "Bash(sudo:*)",
+      "Bash(git push --force:*)", "Bash(git reset --hard:*)", "Bash(rm -rf /*)", "Bash(sudo:*)",
       "Bash(curl:*-X POST*)", "Edit(SPEC.md)", "Edit(specs/**)", "Edit(tests/golden/**)", "Edit(tests/checker/faults/**)",
       "Write(SPEC.md)", "Write(specs/**)", "Write(tests/golden/**)", "Write(tests/checker/faults/**)", "Read(.env)", "Read(.env.*)"
     ]
