@@ -21,8 +21,9 @@ interface Manifest { url: string; pages: { url: string; file: string }[]; assets
 
 function sites(): Site[] {
   const golden = existsSync(GOLDEN) ? readdirSync(GOLDEN).filter((d) => existsSync(join(GOLDEN, d, "manifest.json"))).map((d) => ({ id: d, dir: join(GOLDEN, d), kind: "golden" as const, domain: d })) : [];
-  if (golden.length) return golden;
-  return readdirSync(SYNTH).sort().map((d) => ({ id: d, dir: join(SYNTH, d), kind: "synthetic" as const }));
+  // synthetic fixture sites always run: their truth.json is ground truth by construction, so the accuracy threshold
+  // is measurable before a human has verified the golden drafts (which are reported separately as draft_truth_accuracy)
+  return [...golden, ...readdirSync(SYNTH).sort().map((d) => ({ id: d, dir: join(SYNTH, d), kind: "synthetic" as const }))];
 }
 
 /** Serve a site folder. Golden snapshots are served by manifest (original path → saved file); synthetic sites by path. */
@@ -69,6 +70,8 @@ const gateway = new LlmGateway({ telemetry: { log: (row) => stores.brains.logTel
 mkdirSync(OUT, { recursive: true });
 let checks = 0;
 let correct = 0;
+let draftChecks = 0;
+let draftCorrect = 0;
 let claimsTotal = 0;
 let claimsSourced = 0;
 const teaser: number[] = [];
@@ -98,19 +101,30 @@ for (const site of list) {
     const samples = await renderSamples(published, stores, `golden-${site.id}`, published.meta.languages[0] ?? "en");
     sampleBlocks += samples.reduce((n, x) => n + x.withBrain.blocks, 0);
     pageTimes.push((Date.now() - t0) / 1000);
-    const truthFile = join(site.dir, "truth.json");
+    const draftTruth = join(ROOT, "packages/engine/test/fixtures/golden-truth", `${site.id}.json`);
+    const truthFile = existsSync(join(site.dir, "truth.json")) ? join(site.dir, "truth.json") : draftTruth;
     let acc = "no truth";
     if (existsSync(truthFile)) {
-      const truth = JSON.parse(readFileSync(truthFile, "utf8")) as { logo?: string; primary?: string; fonts?: { heading: string; body: string } };
+      // an unverified draft (verified: false) is reported but does not count towards the threshold
+      const verified = truthFile !== draftTruth || (JSON.parse(readFileSync(truthFile, "utf8")) as { verified?: boolean }).verified === true;
+      const truth = JSON.parse(readFileSync(truthFile, "utf8")) as { logo?: string | null; primary?: string | null; fonts?: { heading: string | null; body: string | null } | null };
       const results: [string, boolean][] = [];
       if (truth.logo) results.push(["logo", truth.logo === "inline-svg" ? r.teaser.logo?.kind === "svg" : Boolean(r.teaser.logo?.url.endsWith(truth.logo))]);
       if (truth.primary) results.push(["colour", r.teaser.colors?.accent?.toUpperCase() === truth.primary.toUpperCase()]);
-      if (truth.fonts) results.push(["fonts", r.teaser.fonts?.heading?.toLowerCase() === truth.fonts.heading.toLowerCase() && r.teaser.fonts?.body?.toLowerCase() === truth.fonts.body.toLowerCase()]);
+      // font families compare by name stem: "Futura" ≙ "futura-pt", "SupercellText-Medium" ≙ "Supercell Text"
+      const stem = (f: string | null | undefined) => (f ?? "").toLowerCase().replace(/(-|\s)?(regular|medium|bold|light|book|heavy|black|thin|italic|pro|std|web|ll|pt|vf)\b/g, "").replace(/[^a-z]/g, "");
+      const sameFont = (a: string | null | undefined, b: string | null | undefined) => Boolean(a && b) && (stem(a) === stem(b) || stem(a).startsWith(stem(b)) || stem(b).startsWith(stem(a)));
+      if (truth.fonts?.heading) results.push(["fonts", sameFont(r.teaser.fonts?.heading, truth.fonts.heading) && sameFont(r.teaser.fonts?.body, truth.fonts.body ?? truth.fonts.heading)]);
       for (const [, ok] of results) {
-        checks++;
-        if (ok) correct++;
+        if (verified) {
+          checks++;
+          if (ok) correct++;
+        } else {
+          draftChecks++;
+          if (ok) draftCorrect++;
+        }
       }
-      acc = results.map(([k, ok]) => `${ok ? "✓" : "✗"}${k}`).join(" ");
+      acc = `${verified ? "" : "draft "}${results.map(([k, ok]) => `${ok ? "✓" : "✗"}${k}`).join(" ")}`;
     }
     const dir = join(OUT, site.id);
     for (const [path, bytes] of r.brain.files) {
@@ -136,6 +150,8 @@ const metrics = {
   golden_sites: list.filter((s) => s.kind === "golden").length,
   synthetic_sites: list.filter((s) => s.kind === "synthetic").length,
   logo_colour_font_accuracy: checks ? Number((correct / checks).toFixed(3)) : (prev.logo_colour_font_accuracy ?? 0),
+  draft_truth_accuracy: draftChecks ? Number((draftCorrect / draftChecks).toFixed(3)) : null,
+  draft_truth_checks: draftChecks,
   // with no model the pipeline keeps no claims; the value then comes from the fixture-model extraction test
   claims_with_source: claimsTotal ? claimsSourced / claimsTotal : (prev.claims_with_source ?? 0),
   claims_measured_here: claimsTotal,
@@ -143,7 +159,7 @@ const metrics = {
   draft_seconds_p90: Number(p90(draft).toFixed(2)),
   cost_eur_per_brain_max: Number(Math.max(0, ...costs).toFixed(4)),
   model_provider: gateway.provider.name,
-  note: `${list[0]!.kind === "golden" ? "golden snapshots" : "synthetic fixture sites (tests/golden/sites is empty)"}; model provider ${gateway.provider.name}${gateway.provider.name === "fixture" ? " (no recordings: model roles skipped, cost ≈ 0)" : ""}`,
+  note: `${list.some((x) => x.kind === "golden") ? "golden snapshots + synthetic fixture sites" : "synthetic fixture sites (tests/golden/sites is empty)"}; model provider ${gateway.provider.name}${gateway.provider.name === "fixture" ? " (no recordings: model roles skipped, cost ≈ 0)" : ""}`,
   measured_at: new Date().toISOString(),
 };
 writeFileSync(file, `${JSON.stringify(metrics, null, 2)}\n`);

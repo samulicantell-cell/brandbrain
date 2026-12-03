@@ -1,0 +1,41 @@
+{
+  "guideline_url": "https://supercell.com/assets/supercell-brand-guidelines-v1.pdf",
+  "verified": false,
+  "name": "Supercell",
+  "lang": "en",
+  "logo": "/_next/static/media/supercell_logo.e02d3635.png",
+  "primary": "#2D85F3",
+  "palette": [
+    "#FFFFFF",
+    "#000000",
+    "#2D85F3",
+    "#FB62AA",
+    "#F7DB1C",
+    "#21C49F",
+    "#191919",
+    "#666666"
+  ],
+  "fonts": {
+    "heading": null,
+    "body": null,
+    "all": []
+  },
+  "source": "guideline",
+  "guideline_pages": 20,
+  "drafted_at": "2026-12-03",
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#000000",
+    "#FFFFFF",
+    "#0F62D6",
+    "#FFB700",
+    "#FB4CFF",
+    "#8318F5"
+  ],
+  "site_fonts": [
+    "SupercellText-Medium",
+    "SupercellText-Bold",
+    "SupercellHeadline-Heavy",
+    "SupercellText-Regular"
+  ]
+}

@@ -2,43 +2,26 @@
 
 Every item below needs a human decision; the agent has done everything it could around it.
 
-## Phases 2, 4, 5 · The Anthropic API key is on the environment but not in this session
-`ANTHROPIC_API_KEY` is now an environment variable on the Default environment; variables reach a session only when it
-starts, so this session still runs the LLM gateway with
-`LLM_PROVIDER=fixture` (recorded responses in `packages/engine/fixtures/llm/`, the deterministic stub writer in
-Studio and samples). Model-dependent thresholds (brief→variants ≤ 60 s with Sonnet, extraction accuracy and cost,
-page time) are measured against the fixture provider and synthetic sites, not a live model, and must be re-run.
-**Needs:** start a new session (the variable is already set); then `LLM_PROVIDER=anthropic node scripts/run-golden.ts && scripts/check-thresholds.ts 4` and
-`pnpm -F engine test renderer` to re-measure.
+## Phases 2, 4, 5 · Model-dependent thresholds still measured without a live model
+`ANTHROPIC_API_KEY` is set as an environment variable on the Default environment, but neither this session nor a
+fresh child session started on 2026-12-03 saw it (`env` shows only `ANTHROPIC_BASE_URL`), so `LLM_PROVIDER=anthropic`
+falls back to the fixture provider: all four extraction roles are skipped on the 28 golden sites, claims are 0, cost is
+0, brief→variants p90 (0.6 s) and checker voice come from the stub writer. Everything deterministic is measured.
+**Needs:** make the key reach a session (check the variable name on the environment, or add it in the environment's
+settings and start a new session), then run `LLM_PROVIDER=anthropic node scripts/run-golden.ts && node scripts/check-thresholds.ts 4`
+and `pnpm -F engine test renderer`.
 
-## Phase 2 · `tests/checker/faults/` is human-owned and empty
-The seeded-fault suite lives in `packages/engine/test/fixtures/faults/` (63 fault cases + 20 clean cases); the
-checker test reads both folders, the human-owned one first. Recall / false-positive thresholds are measured against
-the agent's own suite.
-**Needs:** decide whether to adopt it as canonical (`git mv packages/engine/test/fixtures/faults tests/checker/faults`)
-or supply the human-owned suite.
-
-## Phase 3 · axe-core is MPL-2.0
-The spec requires "axe: 0 serious violations". axe-core and @axe-core/playwright are MPL-2.0 (weak copyleft), not in
-the MIT/Apache/BSD/ISC list. They are dev dependencies only (never shipped).
-**Needs:** confirm MPL-2.0 is acceptable for dev dependencies, or name an alternative engine.
-
-## Fonts · OFL licence
-Brand fonts (Inter, Fraunces, DM Sans, Antonio, Instrument Serif) are SIL OFL 1.1, not MIT/Apache/BSD/ISC. OFL permits
-bundling and embedding; they are listed in THIRD_PARTY.md. No alternative exists: the fonts are the brands' own choices.
-**Needs:** confirm OFL is acceptable for bundled fonts.
-
-## Phase 4 · Golden-set accuracy needs ground truth; model thresholds need a session with the key
-`tests/golden/sites/` now holds 28 group A snapshots (taken 2026-12-03; centria.fi, ytn.fi and punainenristi.fi could
-not be fetched, tredu.fi served an error page). `scripts/run-golden.ts` runs over them with the deterministic pass:
-0 checker blocks on the samples, page p90 2.3 s, but accuracy still comes from the synthetic sites because no
-snapshot has a `truth.json` yet, and the model roles are skipped because `ANTHROPIC_API_KEY` reaches a session only
-at start (this session was started before the variable was added).
-**Needs:** (1) start a new session so the key is present, then `LLM_PROVIDER=anthropic node scripts/run-golden.ts &&
-scripts/check-thresholds.ts 4`; (2) add `truth.json` (logo file, primary hex, heading/body fonts from the public
-guideline) next to each snapshot so accuracy is measured against group A. Group B (15–20 sites without public
-guidelines) is still to be listed in `tests/golden/golden-set.md`.
-
+## Phase 4 · Golden-set truth is drafted, not verified; accuracy is below 0.9 against the drafts
+`scripts/draft-truth.ts` drafted `truth.json` for 9 group A sites from their public guideline PDFs
+(`packages/engine/test/fixtures/golden-truth/`, `verified: false`, PDF URL kept as source; ilves.com's PDF is not
+reachable; 19 snapshots link no guideline PDF). `scripts/run-golden.ts` reads a draft when `tests/golden/sites/<domain>/truth.json`
+is absent. `logo_colour_font_accuracy` counts verified truths only (today: the 8 synthetic fixture sites, 1.0); the drafts are
+reported separately as `draft_truth_accuracy` (0.524 on 2026-12-03). The deterministic pass agrees with
+the PDF on logos and on about half of the primary colours; the misses are sites whose website palette differs from
+the manual (hel.fi, smamineral.se, vesilahti.fi, granlund.fi), and the drafts themselves need a human eye (a PDF's
+first colour is not always the primary). The group A threshold is therefore not yet measured against real brands.
+**Needs:** verify each draft (primary hex, heading/body font, logo file), move it to `tests/golden/sites/<domain>/truth.json`
+with `verified: true` (tests/golden is human-owned), and list group B in `tests/golden/golden-set.md`.
 ## Phase 6 · Manual Claude connector test needs a deployed host
 `docs/mcp-claude.md` describes the manual test (custom connector added without sign-in, screenshots). The agent cannot
 deploy or sign in to claude.ai. The automated conformance and load tests cover everything the server does.

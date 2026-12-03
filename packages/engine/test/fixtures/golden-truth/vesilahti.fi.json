@@ -1,0 +1,43 @@
+{
+  "guideline_url": "https://www.vesilahti.fi/wp-content/uploads/vesilahti-graafinenohjeisto2.0.pdf",
+  "verified": false,
+  "name": "Vesilahti",
+  "lang": "fi",
+  "logo": "/wp-content/uploads/vesilahti-logo-rgb.svg",
+  "primary": "#64D2C5",
+  "palette": [
+    "#64D2C5",
+    "#EDAACD",
+    "#CBAD7C",
+    "#FBD869",
+    "#2DCC72",
+    "#875FCF",
+    "#EC635E",
+    "#EF7949"
+  ],
+  "fonts": {
+    "heading": "Manrope",
+    "body": "Manrope",
+    "all": [
+      "Manrope"
+    ]
+  },
+  "source": "guideline",
+  "guideline_pages": 33,
+  "drafted_at": "2026-12-03",
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#FFFFFF",
+    "#223D90",
+    "#000000",
+    "#32373C",
+    "#DDDDDD",
+    "#00D084"
+  ],
+  "site_fonts": [
+    "Vesilahti",
+    "Manrope",
+    "open sans",
+    "ui-monospace"
+  ]
+}

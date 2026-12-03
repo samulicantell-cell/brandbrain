@@ -1,0 +1,40 @@
+{
+  "guideline_url": "https://www.granlund.fi/wp-content/uploads/2023/06/Granlund_graafinen_ohje.pdf",
+  "verified": false,
+  "name": "Granlund",
+  "lang": "fi",
+  "logo": "/wp-content/themes/everblox/assets/img/logo-white-square.png",
+  "primary": "#278062",
+  "palette": [
+    "#278062",
+    "#ED8113",
+    "#A2C037",
+    "#EEC216",
+    "#CD5B1C",
+    "#D3D726",
+    "#1501D7"
+  ],
+  "fonts": {
+    "heading": "Futura",
+    "body": "Roboto",
+    "all": [
+      "Futura",
+      "Roboto"
+    ]
+  },
+  "source": "guideline",
+  "guideline_pages": 18,
+  "drafted_at": "2026-12-03",
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#FFFFFF",
+    "#ED8113",
+    "#2F2F2F",
+    "#000000",
+    "#CD5B1C",
+    "#278062"
+  ],
+  "site_fonts": [
+    "futura-pt"
+  ]
+}

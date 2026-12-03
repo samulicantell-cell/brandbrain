@@ -29,11 +29,11 @@ Append a row for every dependency before using it. Licences verified 2026-12-02 
 | vitest | tests | MIT | |
 | @biomejs/biome | lint + format | MIT OR Apache-2.0 | |
 | TypeScript | typecheck | Apache-2.0 | 5.9 |
-| Fonts: Inter, Fraunces, DM Sans, Antonio, Instrument Serif | brand fonts pinned in the worker | SIL OFL 1.1 | not MIT-family; see BLOCKERS.md |
+| Fonts: Inter, Fraunces, DM Sans, Antonio, Instrument Serif | brand fonts pinned in the worker | SIL OFL 1.1 | accepted (DECISIONS.md, 2026-12-03) |
 | fflate | zip/unzip of brain bundles | MIT | deterministic zips |
 | border-beam 1.4.1 | the one "agent works here" effect | MIT | no custom accent colour; `ocean` variant used |
 | thinking-orbs 0.3.2 | waiting indicator | MIT | |
-| axe-core, @axe-core/playwright | accessibility gate (dev only) | MPL-2.0 | not MIT-family; dev dependency only, named by the spec; see BLOCKERS.md |
+| axe-core, @axe-core/playwright | accessibility gate (dev only) | MPL-2.0 | dev dependency only, named by the spec; accepted (DECISIONS.md, 2026-12-03) |
 | @playwright/test | e2e | Apache-2.0 | 1.63.0, matches the pre-installed browser |
 | cheerio | HTML parsing in the extractor | MIT | |
 | pdfjs-dist | guideline PDF text and font names | Apache-2.0 | legacy build, no worker |

@@ -98,11 +98,15 @@ export function colorsFromCss(css: string, acc = new Map<string, ColorStat>()): 
   return acc;
 }
 
+/** Icon and symbol fonts (Font Awesome, Material Symbols, Dashicons, slider glyphs…) never count as brand typography. */
+const ICON_FONT = /icon|awesome|glyph|symbol|dashicons|slick|swiper|eicons|woocommerce|fontello|genericons|elusive|ionicons|typicons|linearicons|pe-icon|flaticon|simple-line/i;
+
 export function fontsFromCss(css: string, acc = new Map<string, FontStat>()): Map<string, FontStat> {
   const add = (fam: string, role: string, w = 1, face?: string) => {
     const name = fam.trim().replace(/^["']|["']$/g, "").replace(/\s+/g, " ");
     if (!name || GENERIC.test(name) || name.startsWith("var(") || /^(inherit|initial|normal|bold|italic|unset)$/i.test(name) || name.length > 40) return;
     if (!/^[A-Za-z][A-Za-z0-9 .'_-]*$/.test(name) || /\d+(px|pt|em|rem|%)/i.test(name) || /^\d/.test(name)) return; // sizes, weights, junk
+    if (ICON_FONT.test(name)) return; // icon fonts are not typography
     const key = name.toLowerCase();
     const s = acc.get(key) ?? { family: name, count: 0, roles: {}, faces: [] };
     s.count += w;

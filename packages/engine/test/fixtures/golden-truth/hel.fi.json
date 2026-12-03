@@ -1,0 +1,39 @@
+{
+  "guideline_url": "https://www.hel.fi/static/hkr/ohjeita_suunnittelijoille/HKI_GRAAFINEN_Ohjeisto_21_ilme.pdf",
+  "verified": false,
+  "name": "Helsingin kaupunki",
+  "lang": "fi",
+  "logo": "/etusivu-assets/themes/contrib/hdbt/src/images/favicon/favicon.svg",
+  "primary": "#0000BF",
+  "palette": [
+    "#FFFFFF",
+    "#0000BF",
+    "#C2A251",
+    "#DEDFE1",
+    "#0072C6",
+    "#009246",
+    "#FD4F00",
+    "#00D7A7"
+  ],
+  "fonts": {
+    "heading": null,
+    "body": null,
+    "all": []
+  },
+  "source": "guideline",
+  "guideline_pages": 70,
+  "drafted_at": "2026-12-03",
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#000000",
+    "#FFFFFF",
+    "#F2F2F2",
+    "#1A1A1A",
+    "#0072C6",
+    "#595959"
+  ],
+  "site_fonts": [
+    "HelsinkiGrotesk",
+    "HelsinkiGroteskPro"
+  ]
+}
