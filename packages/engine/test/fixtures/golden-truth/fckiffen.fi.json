@@ -1,0 +1,32 @@
+{
+  "name": "FC Kiffen",
+  "lang": "fi",
+  "logo": "/wp-content/themes/football-club-child/images/logo.png",
+  "primary": null,
+  "palette": [],
+  "fonts": {
+    "heading": null,
+    "body": null,
+    "all": []
+  },
+  "source": "guideline",
+  "guideline_url": "https://www.fckiffen.fi/Graafinen_ohjeistus_Kiffen_2022.pdf",
+  "guideline_pages": 8,
+  "drafted_at": "2026-12-03",
+  "verified": false,
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#FFFFFF",
+    "#000000",
+    "#378729",
+    "#32373C",
+    "#D4000F",
+    "#00D084"
+  ],
+  "site_fonts": [
+    "Roboto Slab",
+    "sportspress",
+    "social-sidebar",
+    "HelveticaNeue"
+  ]
+}

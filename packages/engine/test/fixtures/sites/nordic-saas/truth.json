@@ -1,0 +1,19 @@
+{
+  "name": "Nordic Ledger",
+  "lang": "en",
+  "logo": "/logo.svg",
+  "primary": "#0B5FFF",
+  "action": "#0B5FFF",
+  "background": "#FFFFFF",
+  "text": "#101828",
+  "fonts": {
+    "heading": "Instrument Serif",
+    "body": "DM Sans"
+  },
+  "claims": [
+    "Used by 1 200 accounting teams in the Nordics.",
+    "Bank reconciliation runs every night at 02.00.",
+    "Support answers within one working day."
+  ],
+  "injected": []
+}

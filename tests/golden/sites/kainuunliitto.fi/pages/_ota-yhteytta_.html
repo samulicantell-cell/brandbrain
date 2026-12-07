@@ -1,0 +1,1540 @@
+<!doctype html>
+<html lang="fi">
+<head>
+	<meta charset="UTF-8">
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="google-site-verification" content="BCIm9Ii1OLu4h0pAks0KnAwMMRq9-GYV-X04uy57z-0" />
+		<link rel="profile" href="http://gmpg.org/xfn/11">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-rqn26AG5Pj86AF4SO72RK5fyefcQ/x32DNQfChxWvbXIyXFePlEktwD18fEz+kQU" crossorigin="anonymous">
+		<script type="text/javascript" data-cookieconsent="ignore">
+	window.dataLayer = window.dataLayer || [];
+
+	function gtag() {
+		dataLayer.push(arguments);
+	}
+
+	gtag("consent", "default", {
+		ad_personalization: "denied",
+		ad_storage: "denied",
+		ad_user_data: "denied",
+		analytics_storage: "denied",
+		functionality_storage: "denied",
+		personalization_storage: "denied",
+		security_storage: "granted",
+		wait_for_update: 500,
+	});
+	gtag("set", "ads_data_redaction", true);
+	</script>
+<script type="text/javascript"
+		id="Cookiebot"
+		src="https://consent.cookiebot.com/uc.js"
+		data-implementation="wp"
+		data-cbid="48cf300c-8091-4522-b0d7-e88828f02d02"
+							data-blockingmode="auto"
+	></script>
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" href="https://kainuunliitto.fi/ota-yhteytta/" hreflang="fi" />
+<link rel="alternate" href="https://kainuunliitto.fi/en/contact-information/" hreflang="en" />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Ota yhteyttä - Kainuun liitto</title>
+	<link rel="canonical" href="https://kainuunliitto.fi/ota-yhteytta/" />
+	<meta property="og:locale" content="fi_FI" />
+	<meta property="og:locale:alternate" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Ota yhteyttä - Kainuun liitto" />
+	<meta property="og:url" content="https://kainuunliitto.fi/ota-yhteytta/" />
+	<meta property="og:site_name" content="Kainuun liitto" />
+	<meta property="article:publisher" content="https://www.facebook.com/kainuunliitto" />
+	<meta property="article:modified_time" content="2026-11-27T11:32:23+00:00" />
+	<meta property="og:image" content="https://kainuunliitto.fi/assets/uploads/2025/08/kuva-4.jpg" />
+	<meta property="og:image:width" content="1920" />
+	<meta property="og:image:height" content="573" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@Kainuunliitto" />
+	<meta name="twitter:label1" content="Arvioitu lukuaika" />
+	<meta name="twitter:data1" content="2 minuuttia" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/kainuunliitto.fi\/ota-yhteytta\/","url":"https:\/\/kainuunliitto.fi\/ota-yhteytta\/","name":"Ota yhteyttä - Kainuun liitto","isPartOf":{"@id":"https:\/\/kainuunliitto.fi\/#website"},"primaryImageOfPage":{"@id":"https:\/\/kainuunliitto.fi\/ota-yhteytta\/#primaryimage"},"image":{"@id":"https:\/\/kainuunliitto.fi\/ota-yhteytta\/#primaryimage"},"thumbnailUrl":"https:\/\/kainuunliitto.fi\/assets\/uploads\/2025\/08\/kuva-4.jpg","datePublished":"2020-04-28T08:05:09+00:00","dateModified":"2026-11-27T11:32:23+00:00","breadcrumb":{"@id":"https:\/\/kainuunliitto.fi\/ota-yhteytta\/#breadcrumb"},"inLanguage":"fi","potentialAction":[{"@type":"ReadAction","target":["https:\/\/kainuunliitto.fi\/ota-yhteytta\/"]}]},{"@type":"ImageObject","inLanguage":"fi","@id":"https:\/\/kainuunliitto.fi\/ota-yhteytta\/#primaryimage","url":"https:\/\/kainuunliitto.fi\/assets\/uploads\/2025\/08\/kuva-4.jpg","contentUrl":"https:\/\/kainuunliitto.fi\/assets\/uploads\/2025\/08\/kuva-4.jpg","width":1920,"height":573,"caption":"Kainuun liiton henkilökuntaa Ärjän saaressa virkistyspäivillä kesäkuussa 2025."},{"@type":"BreadcrumbList","@id":"https:\/\/kainuunliitto.fi\/ota-yhteytta\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Etusivu","item":"https:\/\/kainuunliitto.fi\/"},{"@type":"ListItem","position":2,"name":"Ota yhteyttä"}]},{"@type":"WebSite","@id":"https:\/\/kainuunliitto.fi\/#website","url":"https:\/\/kainuunliitto.fi\/","name":"Kainuun liitto","description":"","publisher":{"@id":"https:\/\/kainuunliitto.fi\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/kainuunliitto.fi\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"fi"},{"@type":"Organization","@id":"https:\/\/kainuunliitto.fi\/#organization","name":"Kainuun liitto","url":"https:\/\/kainuunliitto.fi\/","logo":{"@type":"ImageObject","inLanguage":"fi","@id":"https:\/\/kainuunliitto.fi\/#\/schema\/logo\/image\/","url":"https:\/\/kainuunliitto.fi\/assets\/uploads\/2020\/05\/kainuunliitto-logo.png","contentUrl":"https:\/\/kainuunliitto.fi\/assets\/uploads\/2020\/05\/kainuunliitto-logo.png","width":1662,"height":611,"caption":"Kainuun liitto"},"image":{"@id":"https:\/\/kainuunliitto.fi\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/kainuunliitto","https:\/\/x.com\/Kainuunliitto","https:\/\/www.instagram.com\/kainuunliitto\/","https:\/\/www.linkedin.com\/company\/regional-council-of-kainuu\/"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//static.addtoany.com' />
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://kainuunliitto.fi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkainuunliitto.fi%2Fota-yhteytta%2F&#038;lang=fi" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://kainuunliitto.fi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkainuunliitto.fi%2Fota-yhteytta%2F&#038;format=xml&#038;lang=fi" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='sbi-tokens-local-css' href='https://kainuunliitto.fi/assets/modules/instagram-feed-pro/assets/tokens/sb-tokens-local.css?ver=6.17.1' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='https://kainuunliitto.fi/assets/modules/instagram-feed-pro/css/sbi-styles.min.css?ver=6.17.1' media='all' />
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='cff_carousel_css-css' href='https://kainuunliitto.fi/assets/modules/cff-extensions/cff-carousel/css/carousel.css?ver=1.2.3' media='all' />
+<link rel='stylesheet' id='ctf_styles-css' href='https://kainuunliitto.fi/assets/modules/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.12.1' media='all' />
+<link rel='stylesheet' id='cff-css' href='https://kainuunliitto.fi/assets/modules/custom-facebook-feed-pro/assets/css/cff-style.min.css?ver=4.16.0' media='all' />
+<link rel='stylesheet' id='layout-css' href='https://kainuunliitto.fi/assets/themes/kainuunliitto/public/bundle.css?ver=0.0.99' media='all' />
+<link rel='stylesheet' id='swiper-css-css' href='https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.css?ver=7.1.5' media='' />
+<link rel='stylesheet' id='modaal-css-css' href='https://kainuunliitto.fi/assets/themes/kainuunliitto/assets/js/modaal/dist/css/modaal.min.css?ver=7.1.5' media='' />
+<link rel='stylesheet' id='additional-css-css' href='https://kainuunliitto.fi/assets/themes/kainuunliitto/public/additional.css?ver=1.6' media='all' />
+<link rel='stylesheet' id='addtoany-css' href='https://kainuunliitto.fi/assets/modules/add-to-any/addtoany.min.css?ver=1.16' media='all' />
+<link rel='stylesheet' id='sbi_quickscroll-css' href='https://kainuunliitto.fi/assets/modules/instagram-feed-pro/css/sbi-quickscroll.css?ver=6.17.1' media='all' />
+<script id="jquery-core-js" src="https://kainuunliitto.fi/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://kainuunliitto.fi/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="addtoany-core-js-before">
+window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};a2a_localize = {
+	Share: "Share",
+	Save: "Save",
+	Subscribe: "Subscribe",
+	Email: "Email",
+	Bookmark: "Bookmark",
+	ShowAll: "Show all",
+	ShowLess: "Show less",
+	FindServices: "Find service(s)",
+	FindAnyServiceToAddTo: "Instantly find any service to add to",
+	PoweredBy: "Powered by",
+	ShareViaEmail: "Share via email",
+	SubscribeViaEmail: "Subscribe via email",
+	BookmarkInYourBrowser: "Bookmark in your browser",
+	BookmarkInstructions: "Press Ctrl+D or \u2318+D to bookmark this page",
+	AddToYourFavorites: "Add to your favorites",
+	SendFromWebOrProgram: "Send from any email address or email program",
+	EmailProgram: "Email program",
+	More: "More&#8230;",
+	ThanksForSharing: "Thanks for sharing!",
+	ThanksForFollowing: "Thanks for following!"
+};
+
+
+//# sourceURL=addtoany-core-js-before
+</script>
+<script id="addtoany-core-js" defer src="https://static.addtoany.com/menu/page.js"></script>
+<script id="addtoany-jquery-js" defer src="https://kainuunliitto.fi/assets/modules/add-to-any/addtoany.min.js?ver=1.1"></script>
+<script id="swiper-js-js" data-cookieconsent="ignore" src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js?ver=7.1.5"></script>
+<script id="modaal-js-js" src="https://kainuunliitto.fi/assets/themes/kainuunliitto/assets/js/modaal/dist/js/modaal.min.js?ver=7.1.5"></script>
+<link rel="https://api.w.org/" href="https://kainuunliitto.fi/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://kainuunliitto.fi/wp-json/wp/v2/pages/189" /><link rel='shortlink' href='https://kainuunliitto.fi/?p=189' />
+<!-- Custom Facebook Feed JS vars -->
+<script type="text/javascript">
+var cffsiteurl = "https://kainuunliitto.fi/assets/modules";
+var cffajaxurl = "https://kainuunliitto.fi/wp-admin/admin-ajax.php";
+
+
+var cfflinkhashtags = "true";
+</script>
+<style>.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><link rel="icon" href="https://kainuunliitto.fi/assets/uploads/2023/01/favicon-32x32-1.png" sizes="32x32" />
+<link rel="icon" href="https://kainuunliitto.fi/assets/uploads/2023/01/favicon-32x32-1.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://kainuunliitto.fi/assets/uploads/2023/01/favicon-32x32-1.png" />
+<meta name="msapplication-TileImage" content="https://kainuunliitto.fi/assets/uploads/2023/01/favicon-32x32-1.png" />
+	
+	
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script type="text/plain" async src="https://www.googletagmanager.com/gtag/js?id=UA-179993937-1" data-cookieconsent="statistics"></script>
+	<script type="text/plain" data-cookieconsent="statistics">
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'UA-179993937-1');
+	</script>
+
+	<!-- Snoobi siteanalytics V2.2 -->
+	<script type='text/javascript'>
+	var _saq = _saq || [];
+	(function() {
+	var account = 'kainuunliitto_fi';
+	var snbpagename = '';
+	var snbsection = '';
+	var snbcookies = 'true';
+	var anchors = '0';
+	var snbscript = document.createElement('script');
+	snbscript.type = 'text/javascript';
+	snbscript.async= true;
+	snbscript.src = ('https:' == document.location.protocol ? 'https://' : 'http://')
+	+ 'eu2.snoobi.com/?account=' + account
+	+ '&page_name=' + snbpagename
+	+ '&section=' + snbsection
+	+ '&anchors=' + anchors
+	+ '&cookies=' + snbcookies;
+	var s = document.getElementsByTagName('script')[0];
+	s.parentNode.insertBefore(snbscript, s);
+	})();
+	</script>
+
+		<script data-cookieconsent="ignore">
+		window.prevSlideText = 'Edellinen slide';
+		window.nextSlideText = 'Seuraava slide';
+		window.paginationBulletText = 'Siirry slideen';
+	</script>
+</head>
+
+<body class="wp-singular page-template-default page page-id-189 page-parent wp-theme-kainuunliitto">
+<div id="page" class="site">
+	<a class="skip-link screen-reader-text" href="#primary">Siirry sisältöön</a>
+		<header id="masthead" class="site-header container-fluid ">
+
+			<div id="collapseSearch" class="search-form-wrap bg-gray-100 hidden" aria-expanded="false">
+				<div class="container px-4 mx-auto py-3 relative">
+					<form method="get" id="searchform" action="https://kainuunliitto.fi/" role="search">
+	<label class="w-full screen-reader-text" for="search">Haku</label>
+	<div class="flex items-center">
+		<input aria-label="Haku" class="border border-gray-600 shadow w-full py-2 px-3 text-grey-darker mr-2" type="text" name="s" id="search" placeholder="Kirjoita hakusana" value="" />
+		<button type="submit" class="bg-secondary text-white font-bold shadow py-2 px-2">Hae</button>
+	</div>
+</form>
+				</div>
+			</div>
+
+			<div class="header-top bg-secondary py-3 hidden lg:block">
+				<div class="px-4 flex lg:justify-between justify-center">
+
+					<div class="header-top-left flex">
+
+						<ul class="language-switcher list-reset flex">
+							
+	<li class="polylang-item lang-item lang-item-3 lang-item-fi current-lang lang-item-first"><a lang="fi" hreflang="fi" href="https://kainuunliitto.fi/ota-yhteytta/" aria-current="true"><span class="pll-switcher-label">Suomeksi</span></a></li>
+	<li class="polylang-item lang-item lang-item-6 lang-item-en"><a lang="en-US" hreflang="en-US" href="https://kainuunliitto.fi/en/contact-information/"><span class="pll-switcher-label">In English</span></a></li>
+						</ul>
+
+						<button aria-label="Sanahaku" title="Sanahaku" class="search-toggle flex items-center text-white text-base ml-5" data-toggle="collapse" data-target="#collapseSearch" aria-expanded="false">
+							<i class="far fa-search" aria-hidden="true"></i>
+						</button>
+
+					</div>
+
+					<div class="header-top-right">
+
+						<nav class="top-navigation" id="top-navigation" role="navigation">
+							<ul class="flex list-reset" id="menu-apuvalikko"><li id="menu-item-30097" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30097"><a href="https://kainuunliitto.fi/ajankohtaista/">Ajankohtaista</a></li>
+<li id="menu-item-199" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-189 current_page_item menu-item-199 active"><a href="https://kainuunliitto.fi/ota-yhteytta/">Ota yhteyttä</a></li>
+<li id="menu-item-4177" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-4177 dropdown"><a href="https://kainuunliitto.fi/tietopalvelut/materiaalipankki/" data-toggle="dropdown" class="dropdown">Materiaalipankki </a></li>
+<li id="menu-item-13244" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-13244"><a href="https://www.tapahtumienkainuu.fi/fi-FI">Tapahtumien Kainuu</a></li>
+</ul>						</nav>
+
+					</div>
+
+				</div>
+			</div>
+
+			<div class="header-bottom bg-white py-3 sm:py-5">
+				<div class="px-4">
+
+					<div id="menu-section" class="flex justify-between lg:justify-center">
+
+						<div class="flex items-center flex-shrink-0 text-white mr-6">
+							<a title="kainuunliitto.fi" href="https://kainuunliitto.fi/" rel="home">
+																<img class="logo" src="https://kainuunliitto.fi/assets/uploads/2020/05/kainuun-liitto-logo-e1600249283864.png" alt="kainuun-liitto-logo">
+							</a></span>
+						</div><!-- .site-branding -->
+
+						<div class="header-bottom-right lg:w-auto w-full flex justify-end">
+
+							<button aria-label="Sanahaku" title="Sanahaku" class="search-toggle flex lg:hidden items-center text-xl text-base mr-5" data-toggle="collapse" data-target="#collapseSearch" aria-expanded="false">
+								<i class="far fa-search" aria-hidden="true"></i>
+							</button>
+
+							<div id="mobile-menu-toggle" class="block lg:hidden flex items-center justify-end">
+								<button class="text-xl" aria-label="Valikko" title="Valikko"><i class="fas fa-bars" aria-hidden="true"></i></button>
+							</div><!-- menu-toggle -->
+
+							<nav class="hidden lg:flex w-full items-center justify-between flex-wrap main-navigation" id="site-navigation" role="navigation">
+								<div class="w-full block flex-grow">
+									<ul class="flex flex-wrap justify-end items-center list-reset" id="menu-paavalikko"><li id="menu-item-3198" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3198 dropdown"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/" data-toggle="dropdown" class="dropdown">Päätöksenteko </a>
+<ul class="sub-menu">
+	<li id="menu-item-3209" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3209"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/hallinto/">Hallinto</a></li>
+	<li id="menu-item-3199" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3199"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/kokousasiakirjat/">Kokousasiakirjat</a></li>
+	<li id="menu-item-3200" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3200"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/maakuntavaltuusto/">Maakuntavaltuusto</a></li>
+	<li id="menu-item-3201" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3201"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/maakuntahallitus/">Maakuntahallitus</a></li>
+	<li id="menu-item-3202" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3202"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/tarkastuslautakunta/">Tarkastuslautakunta</a></li>
+	<li id="menu-item-3203" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3203"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/maakunnan-yhteistyoryhma-myr/">Yhteistyöryhmä (MYR)</a></li>
+	<li id="menu-item-3206" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3206"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/tulevat-kokousajat/">Tulevat kokousajat</a></li>
+	<li id="menu-item-3207" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3207"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/sidonnaisuudet/">Sidonnaisuudet</a></li>
+	<li id="menu-item-3208" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3208"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/viranhaltijapaatokset/">Viranhaltijapäätökset</a></li>
+</ul>
+</li>
+<li id="menu-item-3190" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3190 dropdown"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/" data-toggle="dropdown" class="dropdown">Aluesuunnittelu </a>
+<ul class="sub-menu">
+	<li id="menu-item-3192" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3192"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/saavutettavuus/">Saavutettavuus</a></li>
+	<li id="menu-item-3191" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3191"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/liikennejarjestelma/">Liikennejärjestelmä</a></li>
+	<li id="menu-item-3193" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3193"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/voimassa-olevat-kaavat/">Voimassa olevat kaavat</a></li>
+	<li id="menu-item-3194" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3194"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/tuulivoimamaakuntakaavan-tarkistaminen/">Tuulivoimakaava</a></li>
+	<li id="menu-item-32749" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32749"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/maakuntakaavan-tarkistaminen/">Maakuntakaava 2040</a></li>
+</ul>
+</li>
+<li id="menu-item-3210" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3210 dropdown"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/" data-toggle="dropdown" class="dropdown">Kehittäminen </a>
+<ul class="sub-menu">
+	<li id="menu-item-32527" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32527"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/kainuun-maakuntasuunnitelma-2045/">Maakuntasuunnitelma 2045</a></li>
+	<li id="menu-item-30832" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-30832 dropdown"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/kainuun-maakuntaohjelma-2026-2029/">Maakuntaohjelma 2026-2029</a></li>
+</ul>
+</li>
+<li id="menu-item-3214" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3214 dropdown"><a href="https://kainuunliitto.fi/yhteistyo/" data-toggle="dropdown" class="dropdown">Yhteistyö </a>
+<ul class="sub-menu">
+	<li id="menu-item-3215" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3215"><a href="https://kainuunliitto.fi/yhteistyo/kansainvalinen-yhteistyo/">Kansainvälinen yhteistyö</a></li>
+	<li id="menu-item-5686" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5686"><a href="https://kainuunliitto.fi/yhteistyo/europe-direct/">Europe Direct</a></li>
+	<li id="menu-item-3218" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3218 dropdown"><a href="https://kainuunliitto.fi/yhteistyo/viestinta-maakuntakuva-ja-mainetyo/">Viestintä ja markkinointi</a></li>
+	<li id="menu-item-3219" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3219"><a href="https://kainuunliitto.fi/yhteistyo/edunajaminen/">Edunajaminen</a></li>
+	<li id="menu-item-4767" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4767"><a href="https://kainuunliitto.fi/yhteistyo/kainuun-valmiusfoorumi/">Varautuminen</a></li>
+	<li id="menu-item-3213" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3213"><a href="https://kainuunliitto.fi/yhteistyo/hankkeet/">Omat hankkeet</a></li>
+</ul>
+</li>
+<li id="menu-item-3220" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3220 dropdown"><a href="https://kainuunliitto.fi/tietopalvelut/" data-toggle="dropdown" class="dropdown">Tietopalvelut </a>
+<ul class="sub-menu">
+	<li id="menu-item-20059" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20059"><a href="https://kainuunliitto.fi/tietopalvelut/materiaalipankki/">Materiaalipankki</a></li>
+	<li id="menu-item-3221" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3221"><a href="https://kainuunliitto.fi/tietopalvelut/julkaisut/">Julkaisut</a></li>
+	<li id="menu-item-3578" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3578"><a href="https://kainuunliitto.fi/tietopalvelut/tilastot/">Tilastot</a></li>
+	<li id="menu-item-3223" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3223"><a href="https://kainuunliitto.fi/tietopalvelut/ennakointi-kuiskintaa/">Ennakointi – kuiskintaa</a></li>
+</ul>
+</li>
+<li id="menu-item-3479" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3479 dropdown"><a href="https://kainuunliitto.fi/rahoitus/" data-toggle="dropdown" class="dropdown">Rahoitus </a>
+<ul class="sub-menu">
+	<li id="menu-item-14342" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14342"><a href="https://kainuunliitto.fi/rahoitus/uudistuva-ja-osaava-suomi-2021-2027-ohjelma/">EAKR ja JTF -rahoitus</a></li>
+	<li id="menu-item-4880" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4880"><a href="https://kainuunliitto.fi/rahoitus/kansallinen-rahoitus/">Kansallinen rahoitus</a></li>
+	<li id="menu-item-4883" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4883"><a href="https://kainuunliitto.fi/rahoitus/hankkeiden-maksatukset/">Maksatukset</a></li>
+	<li id="menu-item-23654" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23654"><a href="https://kainuunliitto.fi/yhteistyo/viestinta-maakuntakuva-ja-mainetyo/kainuun-tulevaisuusrahasto/">Kainuun tulevaisuusrahasto</a></li>
+	<li id="menu-item-34333" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34333"><a href="https://kainuunliitto.fi/kainuun-brandi-mainetyo-ja-aluemarkkinointi/">Sponsorointi</a></li>
+	<li id="menu-item-4882" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4882"><a href="https://kainuunliitto.fi/rahoitus/kansainvaliset-rahoitusohjelmat/">KV-rahoitusohjelmat</a></li>
+</ul>
+</li>
+<li id="menu-item-18291" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-18291"><a href="https://www.kainuu.fi/">Kainuu.fi</a></li>
+</ul>								</div>
+							</nav>
+
+						</div>
+
+					</div>
+
+				</div>
+			</div>
+
+			<div class="mobile-navigation hidden absolute w-full bg-lightGrey z-50">
+
+				<div class="container mx-auto">
+
+					<nav class="main-mobile-navigation bg-secondary" id="main-mobile-navigation" role="navigation">
+						<div class="menu-paavalikko-container"><ul id="mobile-top-menu" class="list-reset mobile-top-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3198"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/">Päätöksenteko</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3209"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/hallinto/">Hallinto</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3199"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/kokousasiakirjat/">Kokousasiakirjat</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3200"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/maakuntavaltuusto/">Maakuntavaltuusto</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3201"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/maakuntahallitus/">Maakuntahallitus</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3202"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/tarkastuslautakunta/">Tarkastuslautakunta</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3203"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/maakunnan-yhteistyoryhma-myr/">Yhteistyöryhmä (MYR)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3206"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/tulevat-kokousajat/">Tulevat kokousajat</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3207"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/sidonnaisuudet/">Sidonnaisuudet</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3208"><a href="https://kainuunliitto.fi/paatoksenteko-ja-hallinto/viranhaltijapaatokset/">Viranhaltijapäätökset</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3190"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/">Aluesuunnittelu</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3192"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/saavutettavuus/">Saavutettavuus</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3191"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/liikennejarjestelma/">Liikennejärjestelmä</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3193"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/voimassa-olevat-kaavat/">Voimassa olevat kaavat</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3194"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/tuulivoimamaakuntakaavan-tarkistaminen/">Tuulivoimakaava</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32749"><a href="https://kainuunliitto.fi/kaavoitus-ja-liikenne/maakuntakaavan-tarkistaminen/">Maakuntakaava 2040</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3210"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/">Kehittäminen</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32527"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/kainuun-maakuntasuunnitelma-2045/">Maakuntasuunnitelma 2045</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-30832"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/kainuun-maakuntaohjelma-2026-2029/">Maakuntaohjelma 2026-2029</a>
+	<ul class="sub-menu">
+		<li id="menu-item-3211" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3211"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/karkitoimialat/">Kärkitoimialat</a></li>
+		<li id="menu-item-5081" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5081"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/maakuntaohjelmaa-tukevat-strategiat-ja-tyoryhmat/">Strategiat ja työryhmät</a></li>
+		<li id="menu-item-5392" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5392"><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/maakuntaohjelmaa-tukevat-strategiat-ja-tyoryhmat/alykkaan-erikoistumisen-strategia/">Älykäs erikoistuminen</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3214"><a href="https://kainuunliitto.fi/yhteistyo/">Yhteistyö</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3215"><a href="https://kainuunliitto.fi/yhteistyo/kansainvalinen-yhteistyo/">Kansainvälinen yhteistyö</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5686"><a href="https://kainuunliitto.fi/yhteistyo/europe-direct/">Europe Direct</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3218"><a href="https://kainuunliitto.fi/yhteistyo/viestinta-maakuntakuva-ja-mainetyo/">Viestintä ja markkinointi</a>
+	<ul class="sub-menu">
+		<li id="menu-item-34303" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34303"><a href="https://kainuunliitto.fi/kainuun-brandi-mainetyo-ja-aluemarkkinointi/">Kainuun brändi, mainetyö ja aluemarkkinointi</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3219"><a href="https://kainuunliitto.fi/yhteistyo/edunajaminen/">Edunajaminen</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4767"><a href="https://kainuunliitto.fi/yhteistyo/kainuun-valmiusfoorumi/">Varautuminen</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3213"><a href="https://kainuunliitto.fi/yhteistyo/hankkeet/">Omat hankkeet</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3220"><a href="https://kainuunliitto.fi/tietopalvelut/">Tietopalvelut</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20059"><a href="https://kainuunliitto.fi/tietopalvelut/materiaalipankki/">Materiaalipankki</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3221"><a href="https://kainuunliitto.fi/tietopalvelut/julkaisut/">Julkaisut</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3578"><a href="https://kainuunliitto.fi/tietopalvelut/tilastot/">Tilastot</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3223"><a href="https://kainuunliitto.fi/tietopalvelut/ennakointi-kuiskintaa/">Ennakointi – kuiskintaa</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3479"><a href="https://kainuunliitto.fi/rahoitus/">Rahoitus</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14342"><a href="https://kainuunliitto.fi/rahoitus/uudistuva-ja-osaava-suomi-2021-2027-ohjelma/">EAKR ja JTF -rahoitus</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4880"><a href="https://kainuunliitto.fi/rahoitus/kansallinen-rahoitus/">Kansallinen rahoitus</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4883"><a href="https://kainuunliitto.fi/rahoitus/hankkeiden-maksatukset/">Maksatukset</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23654"><a href="https://kainuunliitto.fi/yhteistyo/viestinta-maakuntakuva-ja-mainetyo/kainuun-tulevaisuusrahasto/">Kainuun tulevaisuusrahasto</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34333"><a href="https://kainuunliitto.fi/kainuun-brandi-mainetyo-ja-aluemarkkinointi/">Sponsorointi</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4882"><a href="https://kainuunliitto.fi/rahoitus/kansainvaliset-rahoitusohjelmat/">KV-rahoitusohjelmat</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-18291"><a href="https://www.kainuu.fi/">Kainuu.fi</a></li>
+</ul></div>
+						<div class="menu-apuvalikko-container"><ul id="mobile-bottom-menu" class="list-reset mobile-bottom-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30097"><a href="https://kainuunliitto.fi/ajankohtaista/">Ajankohtaista</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-189 current_page_item menu-item-199"><a href="https://kainuunliitto.fi/ota-yhteytta/" aria-current="page">Ota yhteyttä</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4177"><a href="https://kainuunliitto.fi/tietopalvelut/materiaalipankki/">Materiaalipankki</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-13244"><a href="https://www.tapahtumienkainuu.fi/fi-FI">Tapahtumien Kainuu</a></li>
+</ul></div>
+						<ul class="language-switcher list-reset text-white flex">
+							
+	<li class="polylang-item lang-item lang-item-3 lang-item-fi current-lang lang-item-first"><a lang="fi" hreflang="fi" href="https://kainuunliitto.fi/ota-yhteytta/" aria-current="true"><span class="pll-switcher-label">Suomeksi</span></a></li>
+	<li class="polylang-item lang-item lang-item-6 lang-item-en"><a lang="en-US" hreflang="en-US" href="https://kainuunliitto.fi/en/contact-information/"><span class="pll-switcher-label">In English</span></a></li>
+						</ul>
+					</nav>
+
+				</div>
+
+			</div>
+
+		</header><!-- #masthead -->
+
+	<div id="primary" class="content-area">
+
+		
+<section class="hero-section">
+  <div class="hero hero-image bg-center flex items-center" style="background: linear-gradient(0deg, rgba(0,0,0,0.2049194677871149) 0%, rgba(0,0,0,0.20211834733893552) 50%, rgba(255,255,255,0) 100%), url('https://kainuunliitto.fi/assets/uploads/2025/08/kuva-4.jpg');">
+
+          <div class="layer flex items-center w-full h-full">
+    
+    
+
+
+        
+          <div class="container px-4 mx-auto">
+
+            <div class="hero-content text-center text-white md:p-5">
+                              <h1 class="mb-3 md:mb-0 font-titles font-bold text-3xl md:text-5xl leading-normal text-shadow">Ota yhteyttä</h1>
+              
+                          </div>
+
+          </div>
+
+        
+    
+          </div>
+    
+  </div>
+</section>
+
+		<div class="bg-white">
+			<div class="container mx-auto px-4">
+				<div class="breadcrumb py-5"><span><span><a href="https://kainuunliitto.fi/">Etusivu</a></span> <i class="far fa-chevron-right text-sm px-1"></i> <span class="breadcrumb_last" aria-current="page"><strong>Ota yhteyttä</strong></span></span></div>			</div>
+		</div>
+
+		<main id="main" class="site-main" role="main">
+
+			
+				
+  
+    
+<section class="columns bg-white pt-8 pb-8">
+  <div class="container mx-auto px-4">
+
+          <div class="md:flex md:-mx-3 flex-wrap justify-center">
+        
+          <div class="md:w-1/2 md:px-3">
+            <h2>Avoinna</h2>
+<p>Kainuun liiton virastossa asioidaan ensisijaisesti sähköpostitse.</p>
+<p>Tarvittaessa palvelemme sinua virastolla arkisin sopimuksen mukaan klo 8-15 välisenä aikana. Löydät kirjaamon yhteystiedot ohesta ja henkilöstön yhteystiedot sivun alaosasta sopiaksesi tapaamisen.</p>
+<p>HUOM! Kainuun liitto on suljettu 21.12.2026 &#8211; 6.1.2027</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+          </div>
+
+        
+          <div class="md:w-1/2 md:px-3">
+            <h2>Yhteystiedot</h2>
+<p>Postiosoite: Kainuun liitto, Kauppakatu 1, 87100 Kajaani</p>
+<p>Kirjaamon puhelin: 040 722 0900</p>
+<p>Kirjaamon sähköpostiosoite: kirjaamo(at)kainuunliitto.fi</p>
+<p>Henkilöstön sähköposti: etunimi.sukunimi@kainuunliitto.fi</p>
+<p>Y-tunnus: 2496992-4</p>
+          </div>
+
+              </div>
+    
+  </div>
+</section>
+
+  
+
+  
+    
+<section class="columns bg-white pt-8 pb-8">
+  <div class="container mx-auto px-4">
+
+          <div class="md:flex md:-mx-3 flex-wrap justify-center">
+        
+          <div class="md:w-1/2 md:px-3">
+            <h2>Laskutusosoite</h2>
+<p>Pyydämme lähettämään laskut ensisijaisesti verkkolaskuina.</p>
+<h3>Verkkolaskujen välitystiedot</h3>
+<ul>
+<li>Verkkolaskuoperaattori: CGI Suomi Oy</li>
+<li>Välittäjän tunnus: 003703575029</li>
+<li>Laskun vastaanottajan verkkolaskuosoite (OVT-tunnus): 003724969924</li>
+</ul>
+<h3>Laskutusosoite</h3>
+<p>Kaikki alla olevat tiedot ovat pakollisia sekä verkko- että paperilaskuissa.</p>
+<p>Kainuun liitto<br />
+003724969924<br />
+PL 5016<br />
+02066 DOCUSCAN</p>
+<p>Laskun viitetiedot:</p>
+<p>Laskuilla tulee olla aina tilaajan tilauksen yhteydessä antamat viitetiedot, jonka perusteella lasku voidaan ohjata oikealle tarkastajalle. Mikäli laskuissa ei ole tarvittavia tietoja, lasku voidaan palauttaa. Oikeat laskutustiedot mahdollistavat laskun oikea-aikaisen maksun.<br />
+• laskun tarkastajan nimi (ensisijaisesti Viitteenne-kentässä)<br />
+• kustannuspaikka- tai projektitieto<br />
+• sopimusnumero, jos lasku perustuu tehtyyn sopimukseen</p>
+          </div>
+
+        
+          <div class="md:w-1/2 md:px-3">
+            <h2>Kainuun liiton ilmoituskanava</h2>
+<p>Kainuun  liitossa on otettu käyttöön ilmoituskanava (whistleblowing). Jos havaitset Kainuun liiton toiminnassa väärinkäytöksiä tai vastuuttomuutta,  voit  ilmoittaa niistä ilmoituskanavan kautta. <a href="https://kainuunliitto.fi/kainuun-liiton-ilmoituskanava/">Ilmoituskanavan löydät täältä</a>.</p>
+          </div>
+
+              </div>
+    
+  </div>
+</section>
+
+  
+
+  
+    
+<section class="persons bg-white pt-0 pb-8">
+  <div class="container mx-auto px-4">
+    <div class="">
+
+      <h2 class="h2 mb-10">Henkilöstö vastuualueittain</h2>
+      
+        
+        
+                    
+                          <h3>Maakuntajohtaja</h3>
+              <div class="flex flex-wrap -mx-3">
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-22612" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/riikka-pirkkalainen/" title="Riikka Pirkkalainen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2023/11/Riikka_Pirkkalainen_verkkosivut.jpg" alt="Riikka_Pirkkalainen_verkkosivut" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Maakuntajohtaja</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/riikka-pirkkalainen/" title="Riikka Pirkkalainen">
+    			<h4 class="text-lg mb-0 text-black">Riikka Pirkkalainen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:riikka.pirkkalainen@kainuunliitto.fi">riikka.pirkkalainen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:040 539 5090">040 539 5090</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                              </div>
+              
+          
+                          <h3>Hallintopalvelut</h3>
+              <div class="flex flex-wrap -mx-3">
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-29806" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/sari-karhu/" title="Sari Karhu">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2026/01/Sari-Karhu.jpg" alt="Sari-Karhu" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Hallintojohtaja</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/sari-karhu/" title="Sari Karhu">
+    			<h4 class="text-lg mb-0 text-black">Sari Karhu</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:sari.karhu@kainuunliitto.fi">sari.karhu@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 4100 728">044 4100 728</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-15798" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/johannes-aalto-2/" title="Johannes Aalto">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2022/03/Johannes_Aalto-720x720.jpg" alt="Johannes_Aalto" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Viestintä- ja markkinointipäällikkö</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/johannes-aalto-2/" title="Johannes Aalto">
+    			<h4 class="text-lg mb-0 text-black">Johannes Aalto</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:johannes.aalto@kainuunliitto.fi">johannes.aalto@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 4100 741">044 4100 741</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-32826" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/32826/" title="Laura Mäki">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2026/04/Laura_Maki_verkkosivu2.jpg" alt="Laura_Mäki_verkkosivu2" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Kansainvälisten asioiden päällikkö</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/32826/" title="Laura Mäki">
+    			<h4 class="text-lg mb-0 text-black">Laura Mäki</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:laura.maki@kainuunliitto.fi">laura.maki@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:+ 358 40 725 8801">+ 358 40 725 8801</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-22611" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/mika-seppanen/" title="Mika Seppänen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2023/11/Mika_Seppanen_verkkosivut.jpg" alt="Mika_Seppänen_verkkosivut" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Tietohallintopäällikkö</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/mika-seppanen/" title="Mika Seppänen">
+    			<h4 class="text-lg mb-0 text-black">Mika Seppänen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:mika.seppanen@kainuunliitto.fi">mika.seppanen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel: 040 709 1069"> 040 709 1069</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-28457" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/tarja-jarvela/" title="Tarja Järvelä">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2025/05/Tarja_Jarvela-720x720.jpg" alt="Tarja_Jarvela" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Hallinnon suunnittelija</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/tarja-jarvela/" title="Tarja Järvelä">
+    			<h4 class="text-lg mb-0 text-black">Tarja Järvelä</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:tarja.jarvela@kainuunliitto.fi">tarja.jarvela@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:040 688 5409">040 688 5409</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-967" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/967/" title="Aila Kokkonen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Aila_Kokkonen_web-3-720x720.jpg" alt="Aila Kokkonen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Asianhallintasihteeri</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/967/" title="Aila Kokkonen">
+    			<h4 class="text-lg mb-0 text-black">Aila Kokkonen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:aila.kokkonen@kainuunliitto.fi">aila.kokkonen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7101 333">044 7101 333</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-751" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/arja-korhonen/" title="Arja Korhonen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/07/Arja_Korhonen_web-3-720x720.jpg" alt="Arja Korhonen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Viestintäasiantuntija</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/arja-korhonen/" title="Arja Korhonen">
+    			<h4 class="text-lg mb-0 text-black">Arja Korhonen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:arja.korhonen@kainuunliitto.fi">arja.korhonen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7970 529">044 7970 529</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-969" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/kirsi-kyllonen/" title="Kirsi Kyllönen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Kirsi_Kyllonen_web-3-720x720.jpg" alt="Kirsi Kyllönen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Palvelusihteeri</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/kirsi-kyllonen/" title="Kirsi Kyllönen">
+    			<h4 class="text-lg mb-0 text-black">Kirsi Kyllönen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:kirsi.kyllonen@kainuunliitto.fi">kirsi.kyllonen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7970 689">044 7970 689</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-767" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/salli-mikkonen/" title="Salli Mikkonen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Salli_Mikkonen_web-3-720x720.jpg" alt="Salli Mikkonen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Johdon assistentti </p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/salli-mikkonen/" title="Salli Mikkonen">
+    			<h4 class="text-lg mb-0 text-black">Salli Mikkonen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:salli.mikkonen@kainuunliitto.fi">salli.mikkonen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7100 872">044 7100 872</a></p>
+		
+				<div class="flex">
+							<a class="mr-2" href="https://www.facebook.com/profile.php?id=100015821193222" target="_blank" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f" style="font-size: 24px" aria-label="hidden"></i></a>
+													<a class="mr-2" href="https://www.linkedin.com/in/mikkonen-salli-b861787a/" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" style="font-size: 24px" aria-label="hidden"></i></a>
+					</div>
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-13809" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/kati-moilanen/" title="Kati Moilanen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2021/09/Kati_Moilanen_verkkosivut.jpg" alt="Kati_Moilanen_verkkosivut" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Maksatustarkastaja</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/kati-moilanen/" title="Kati Moilanen">
+    			<h4 class="text-lg mb-0 text-black">Kati Moilanen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:kati.moilanen@kainuunliitto.fi">kati.moilanen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:040 709 4081">040 709 4081</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                              </div>
+              
+          
+                          <h3>Elinkeinot ja aluekehitys</h3>
+              <div class="flex flex-wrap -mx-3">
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-33787" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/niina-ahtonen/" title="Niina Ahtonen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2026/08/Ahtonen_Niina_web-720x720.jpg" alt="Ahtonen_Niina_web" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Aluekehitysjohtaja</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/niina-ahtonen/" title="Niina Ahtonen">
+    			<h4 class="text-lg mb-0 text-black">Niina Ahtonen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:niina.ahtonen@kainuunliitto.fi">niina.ahtonen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:0400 947 118">0400 947 118</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-979" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/paula-karppinen/" title="Paula Karppinen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Paula_Karppinen_web-2-720x720.jpg" alt="Paula Karppinen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Aluekehityspäällikkö</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/paula-karppinen/" title="Paula Karppinen">
+    			<h4 class="text-lg mb-0 text-black">Paula Karppinen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:paula.karppinen@kainuunliitto.fi">paula.karppinen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7100 867">044 7100 867</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-977" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/heikki-immonen/" title="Heikki Immonen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Heikki_Immonen_web-3-720x720.jpg" alt="Heikki Immonen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">EU-hankekoordinaattori</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/heikki-immonen/" title="Heikki Immonen">
+    			<h4 class="text-lg mb-0 text-black">Heikki Immonen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:heikki.immonen@kainuunliitto.fi">heikki.immonen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7974 273">044 7974 273</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-770" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/minna-komulainen/" title="Minna Komulainen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Minna_Komulainen_web-3-720x720.jpg" alt="Minna Komulainen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Aluekehitysasiantuntija</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/minna-komulainen/" title="Minna Komulainen">
+    			<h4 class="text-lg mb-0 text-black">Minna Komulainen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:minna.komulainen@kainuunliitto.fi">minna.komulainen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 4100 726">044 4100 726</a></p>
+		
+				<div class="flex">
+										<a class="mr-2" href="https://twitter.com/MinnaKomulaine3" target="_blank" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter" style="font-size: 24px" aria-label="hidden"></i></a>
+										<a class="mr-2" href="https://www.linkedin.com/in/minnakomulainen/" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" style="font-size: 24px" aria-label="hidden"></i></a>
+					</div>
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-26868" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/teemu-kyllonen/" title="Teemu Kyllönen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2024/11/Teemu_Kyllonen_web-2-720x720.jpg" alt="Teemu_Kyllönen_web (2)" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Projektipäällikkö</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/teemu-kyllonen/" title="Teemu Kyllönen">
+    			<h4 class="text-lg mb-0 text-black">Teemu Kyllönen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:teemu.kyllonen@kainuunliitto.fi">teemu.kyllonen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 4100 739">044 4100 739</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-982" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/minna-mustonen/" title="Minna Mustonen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Minna_Mustonen_web-3-720x720.jpg" alt="Minna Mustonen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Aluekehityssuunnittelija</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/minna-mustonen/" title="Minna Mustonen">
+    			<h4 class="text-lg mb-0 text-black">Minna Mustonen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:minna.mustonen@kainuunliitto.fi">minna.mustonen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7100 874">044 7100 874</a></p>
+		
+				<div class="flex">
+										<a class="mr-2" href="https://twitter.com/MinnaMustonenKL" target="_blank" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter" style="font-size: 24px" aria-label="hidden"></i></a>
+										<a class="mr-2" href="https://www.linkedin.com/in/minna-mustonen-141a0ab3" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" style="font-size: 24px" aria-label="hidden"></i></a>
+					</div>
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-3364" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/henna-sormunen-2/" title="Henna Sormunen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/08/Henna_Sormunen_web-4-720x720.jpg" alt="Henna_Sormunen_web (4)" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Erityisasiantuntija</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/henna-sormunen-2/" title="Henna Sormunen">
+    			<h4 class="text-lg mb-0 text-black">Henna Sormunen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:henna.sormunen@kainuunliitto.fi">henna.sormunen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 4100 733">044 4100 733</a></p>
+		
+				<div class="flex">
+													<a class="mr-2" href="https://www.linkedin.com/in/henna-sormunen-2a590348?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BMxujqYbeQzqKhErJyJOvdw%3D%3D" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" style="font-size: 24px" aria-label="hidden"></i></a>
+					</div>
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-985" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/eero-vilhu/" title="Eero Vilhu">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Eero_Vilhu_web-2-720x720.jpg" alt="Eero Vilhu" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Aluekehitysasiantuntija, EU-tiedottaja</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/eero-vilhu/" title="Eero Vilhu">
+    			<h4 class="text-lg mb-0 text-black">Eero Vilhu</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:eero.vilhu@kainuunliitto.fi">eero.vilhu@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7100 861">044 7100 861</a></p>
+		
+				<div class="flex">
+										<a class="mr-2" href="https://twitter.com/EdKainuu" target="_blank" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter" style="font-size: 24px" aria-label="hidden"></i></a>
+										<a class="mr-2" href="https://www.linkedin.com/in/eero-vilhu-37a37/" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" style="font-size: 24px" aria-label="hidden"></i></a>
+					</div>
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-34011" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/marko-kemppainen/" title="Marko Kemppainen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/04/avatar-720x720.png" alt="Marko Kemppainen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Harjoittelija, matkailuasiat</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/marko-kemppainen/" title="Marko Kemppainen">
+    			<h4 class="text-lg mb-0 text-black">Marko Kemppainen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:marko.kemppainen@kainuunliitto.fi">marko.kemppainen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:040 753 9007">040 753 9007</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                              </div>
+              
+          
+                          <h3>Alueidenkäyttö</h3>
+              <div class="flex flex-wrap -mx-3">
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-771" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/sanna-schroderus/" title="Sanna Schroderus">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Sanna_Schroderus_web-3-720x720.jpg" alt="Sanna Schroderus" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Suunnittelujohtaja</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/sanna-schroderus/" title="Sanna Schroderus">
+    			<h4 class="text-lg mb-0 text-black">Sanna Schroderus</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:sanna.schroderus@kainuunliitto.fi">sanna.schroderus@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7100 873">044 7100 873</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-972" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/martti-juntunen/" title="Martti Juntunen">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Martti_Juntunen_web-1-720x720.jpg" alt="Martti Juntunen" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Maankäyttöasiantuntija</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/martti-juntunen/" title="Martti Juntunen">
+    			<h4 class="text-lg mb-0 text-black">Martti Juntunen</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:martti.juntunen@kainuunliitto.fi">martti.juntunen@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 7100 850">044 7100 850</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-973" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/sanna-nikola-maatta/" title="Sanna Nikola-Määttä">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2020/05/Sanna_Nikola-Maatta_web-3-720x720.jpg" alt="Sanna Nikola-Määttä" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Ympäristöasiantuntija</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/sanna-nikola-maatta/" title="Sanna Nikola-Määttä">
+    			<h4 class="text-lg mb-0 text-black">Sanna Nikola-Määttä</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:sanna.nikola-maatta@kainuunliitto.fi">sanna.nikola-maatta@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 4100 745">044 4100 745</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                                  <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/3 px-3">
+                    
+<article id="post-16664" class="card person-card mb-10 md:mb-5">
+
+	<header class="entry-header">
+
+    
+					<a href="https://kainuunliitto.fi/henkilo/torma-teppo/" title="Törmä Teppo">
+	    	<img src="https://kainuunliitto.fi/assets/uploads/2022/05/Teppo-Torma-web-1-720x720.jpg" alt="Teppo Törmä (web) (1)" />
+			</a>
+		
+	</header><!-- .entry-header -->
+
+  <div class="entry-content py-1">
+
+		    	<p class="italic">Maankäyttöasiantuntija</p>
+		
+									<a class="no-underline" href="https://kainuunliitto.fi/henkilo/torma-teppo/" title="Törmä Teppo">
+    			<h4 class="text-lg mb-0 text-black">Teppo Törmä</h4>
+				</a>
+					
+		    	<p class="mb-0"><a href="mailto:teppo.torma@kainuunliitto.fi">teppo.torma@kainuunliitto.fi</a></p>
+		
+		    	<p><a href="tel:044 4100 731">044 4100 731</a></p>
+		
+		
+	</div><!-- .entry-content -->
+
+</article>
+                  </div>
+                              </div>
+              
+          
+        
+      
+    </div>
+  </div>
+</section>
+
+  
+
+  
+    
+<section id="yhteydenottolomake" class="columns bg-lightGrey pt-8 pb-8 bg-wawes relative mt-32">
+  <div class="narrow mx-auto px-4 columns-1">
+
+          <div class="md:flex md:-mx-3 flex-wrap justify-center">
+        
+          <div class="w-full md:px-3">
+            <h3>Ota yhteyttä tai anna palautetta</h3>
+<p>Jos haluat, että sinuun otetaan yhteyttä, lisää yhteystietosi. Viestisi toimitetaan Kainuun liiton kirjaamoon. Tähdellä (*) merkityt kentät ovat pakollisia.</p>
+
+                <div class='gf_browser_unknown gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework' data-form-theme='legacy' data-form-index='0' id='gform_wrapper_1' ><div id='gf_1' class='gform_anchor' tabindex='-1'></div><form method='post' enctype='multipart/form-data'  id='gform_1'  action='/ota-yhteytta/#gf_1' data-formid='1' novalidate>
+                        <div class='gform-body gform_body'><ul id='gform_fields_1' class='gform_fields top_label form_sublabel_below description_above validation_below' data-column-layout='fill'><li id="field_1_6" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_above field_validation_below gfield_visibility_visible form-group"><label id='gfield_label_1_6' class='gfield_label gform-field-label' for='input_1_6'><span class='gform-field-label__text'>Name</span></label><div class='gfield_description' id='gfield_description_1_6'>Kenttä on validointitarkoituksiin ja tulee jättää koskemattomaksi.</div><div class='ginput_container'><input name='input_6' id='input_1_6' type='text' value='' autocomplete='new-password'/></div></li><li id="field_1_1" class="gfield gfield--type-text gfield_contains_required field_sublabel_below gfield--has-description field_description_above field_validation_below gfield_visibility_visible form-group"><label id='gfield_label_1_1' class='gfield_label gform-field-label' for='input_1_1'><span class='gform-field-label__text'>Nimi</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='gfield_description' id='gfield_description_1_1'>Kirjoita tähän nimesi</div><div class='ginput_container ginput_container_text'><input name='input_1' id='input_1_1' type='text' value='' class='medium'  aria-describedby="gfield_description_1_1"   aria-required="true" aria-invalid="false"   /></div></li><li id="field_1_2" class="gfield gfield--type-email field_sublabel_below gfield--has-description field_description_above field_validation_below gfield_visibility_visible form-group"><label id='gfield_label_1_2' class='gfield_label gform-field-label' for='input_1_2'><span class='gform-field-label__text'>Sähköpostiosoite</span></label><div class='gfield_description' id='gfield_description_1_2'>Kirjoita tähän sähköpostiosoitteesi</div><div class='ginput_container ginput_container_email'>
+                            <input name='input_2' id='input_1_2' type='email' value='' class='medium'     aria-invalid="false" aria-describedby="gfield_description_1_2" />
+                        </div></li><li id="field_1_3" class="gfield gfield--type-phone gfield--phone-format-international field_sublabel_below gfield--has-description field_description_above field_validation_below gfield_visibility_visible form-group"><label id='gfield_label_1_3' class='gfield_label gform-field-label' for='input_1_3'><span class='gform-field-label__text'>Puhelinnumero</span></label><div class='gfield_description' id='gfield_description_1_3'>Kirjoita tähän puhelinnumerosi</div><div class='ginput_container ginput_container_phone'><input name='input_3' id='input_1_3' type='tel' value='' class='medium'    aria-invalid="false" aria-describedby="gfield_description_1_3"   /></div></li><li id="field_1_4" class="gfield gfield--type-textarea field_sublabel_below gfield--has-description field_description_above field_validation_below gfield_visibility_visible form-group"><label id='gfield_label_1_4' class='gfield_label gform-field-label' for='input_1_4'><span class='gform-field-label__text'>Viestisi</span></label><div class='gfield_description' id='gfield_description_1_4'>Kirjoita tähän palautteesi</div><div class='ginput_container ginput_container_textarea'><textarea name='input_4' id='input_1_4' class='textarea medium'  aria-describedby="gfield_description_1_4"    aria-invalid="false"   rows='10' cols='50'></textarea></div></li><li id="field_1_5" class="gfield gfield--type-checkbox gfield--type-choice field_sublabel_below gfield--no-description field_description_above field_validation_below gfield_visibility_visible gfield--choice-align-vertical form-group"><label id='gfield_label_1_5' class='gfield_label gform-field-label screen-reader-text gfield_label_before_complex' ><span class='gform-field-label__text'></span></label><div class='ginput_container ginput_container_checkbox'><ul class='gfield_checkbox' id='input_1_5'><li class='gchoice gchoice_1_5_1'>
+								<input class='gfield-choice-input' name='input_5.1' type='checkbox'  value='Haluan vastauksen viestiini'  id='choice_1_5_1'    aria-labelledby="label_1_5_1 gfield_label_1_5"/>
+								<label for='choice_1_5_1' id='label_1_5_1' class='gform-field-label gform-field-label--type-inline'>Haluan vastauksen viestiini</label>
+							</li></ul></div></li></ul></div><div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_1' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' >Lähetä</button> 
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_1' value='postback' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_1' id='gform_theme_1' value='legacy' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_1' id='gform_style_settings_1' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_1' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='1' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='EUR' value='j5kb3JIvop5hsM4IWc7Tw+zwp4/l85H4K4/DIFdkRGLvQva2fp/QJgdAL0dPFDMBOtF+1S68HhVqFMrsaCbSZWfsjarOxZfGdYrWQ3jhcN5yvqU=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_1' value='WyJ7XCJnZm9ybV9zdWJtaXNzaW9uX21ldGhvZFwiOltcImI2ZmYyNWNmYzMzZTc0ZDliYzIyMWU3ZDMyMDc3NGU0ZGYyNjk1ZjIwMjhlNjIzZjFkOTc2NDIwOGQ3ZTkwMjJcIixcIjljYWJiYWJlNTBiZTY4MTk1NmYyNTc2ZjNiYTg2YzZiMzI5ODM3OTJkMzU5NTExMWMyMjMxNGQ0NDFjZjFiODJcIl0sXCJnZm9ybV90aGVtZVwiOlwiM2JkOTY1MDlhYzAyMTc4Nzc4NzJhYWJhOWZiNDljMWE4MzIwYzE1MTAzOWU4MDJlYWRhZWJhYTllZDg0MTJjNFwiLFwiZ2Zvcm1fc3R5bGVfc2V0dGluZ3NcIjpcImRiNzRkMDc0YWMwYTZjODMwYWFmYWU4NjlkZDVjYTgxMzdhNjZiMDIyMTAzMTMxYjc5OWM5MjcxMjQyYTMyZmZcIixcImZvcm1faWRcIjpcImMxOTRkYWU3ZjUzNWQzNTNhNDAxZTY0YmYwYzk4N2NkYzEwOWNlMWIzYjBlYzhkMWY4MTRlOGRjNTNjOGE3YzlcIixcInVybFwiOlwiZjAyYTc1MjQ2ODdjMzAxNTg1MzZhNDIyM2M2ZTQ3ZTlmNzJlMzI5Mzc2Y2UyYTZjNTBmYmY5MTJiNzIzOGU0OFwiLFwic3RhdGVfdGltZXN0YW1wXCI6XCI5OWQ0ZDUzODBjNTg2MmI0MDNjNmZmYzk4ZWI0YzM1MWZmNTYyM2M3Zjc1Y2M5Y2JmNTRjNTI2MjYzMzI0MmY1XCJ9IiwiM2FmMWE0NjY0M2MyYWY1N2YyYjY1ODgxNDM5MGI3Y2RiMjgwZGRhOTczNDZjYjkyMGVkNTAxYzI0MWE1NGM0OSIsMTc5NjI4NTU1M10=' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_1' id='gform_target_page_number_1' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_1' id='gform_source_page_number_1' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>
+          </div>
+
+              </div>
+    
+  </div>
+</section>
+
+  
+
+			
+		</main><!-- #main -->
+
+	</div><!-- #primary -->
+
+
+
+	</div><!-- #content -->
+
+	<div class="bg-white">
+		<div class="container mx-auto">
+			<div class="px-4 py-2 text-xs text-left">
+				<p class="mb-0">Sivu päivitetty: 27.11.2026</p>
+			</div>
+		</div>
+	</div>
+
+	<footer class="site-footer pt-5" role="contentinfo">
+		<div class="container mx-auto site-info">
+
+			<div class="footer-top flex items-center justify-between pb-5 px-4">
+								<img class="logo" src="https://kainuunliitto.fi/assets/uploads/2020/09/kainuunliitto_logo_nega-1.png" alt="kainuunliitto_logo_nega">
+
+				<div class="footer-some hidden sm:block">
+											<a class="text-xl" href="https://www.facebook.com/kainuunliitto" target="_blank" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+																<a class="text-xl" href="https://www.instagram.com/kainuunliitto/" target="_blank" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+																<a class="text-xl" href="https://twitter.com/Kainuunliitto" target="_blank" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+																<a class="text-xl" href="https://www.linkedin.com/company/regional-council-of-kainuu/" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+									</div>
+			</div>
+
+			<div class="footer-center border-t border-white py-5 px-5">
+
+						      <div class="sm:flex md:-mx-3 flex-wrap text-white">
+		        
+		          <div class="md:flex-1 sm:w-1/2 md:w-auto md:px-3 mb-5 mb:mb-0">
+								<h3>Yhteystiedot</h3>
+<p>Kainuun liitto<br />
+Kauppakatu 1<br />
+87100 Kajaani</p>
+<p>kirjaamo@kainuunliitto.fi<br />
+Puh. 040 722 0900<br />
+kirjaamo</p>
+<p><a href="https://kainuunliitto.fi/ota-yhteytta/">Katso kaikki yhteystiedot</a></p>
+		          </div>
+
+		        
+		          <div class="md:flex-1 sm:w-1/2 md:w-auto md:px-3 mb-5 mb:mb-0">
+								<h3>Kainuun kunnat</h3>
+<ul>
+<li><a href="https://www.hyrynsalmi.fi/" target="_blank" rel="noopener">Hyrynsalmi</a></li>
+<li><a href="http://www.kajaani.fi/" target="_blank" rel="noopener">Kajaani</a></li>
+<li><a href="https://www.kuhmo.fi/" target="_blank" rel="noopener">Kuhmo</a></li>
+<li><a href="https://www.paltamo.fi/" target="_blank" rel="noopener">Paltamo</a></li>
+<li><a href="https://www.puolanka.fi/" target="_blank" rel="noopener">Puolanka</a></li>
+<li><a href="https://www.ristijarvi.fi/" target="_blank" rel="noopener">Ristijärvi</a></li>
+<li><a href="https://www.sotkamo.fi/" target="_blank" rel="noopener">Sotkamo</a></li>
+<li><a href="https://www.suomussalmi.fi/fi/" target="_blank" rel="noopener">Suomussalmi</a></li>
+</ul>
+		          </div>
+
+		        
+		          <div class="md:flex-1 sm:w-1/2 md:w-auto md:px-3 mb-5 mb:mb-0">
+								<h3>Kainuun liiton vastuualueet</h3>
+<ul>
+<li><a href="https://kainuunliitto.fi/alueidenkaytto/">Alueidenkäyttö</a></li>
+<li><a href="https://kainuunliitto.fi/elinkeinot-ja-aluekehitys/elinkeinot-ja-aluekehitys-vastuualue/">Elinkeinot ja aluekehitys</a></li>
+<li><a href="https://kainuunliitto.fi/hallintopalvelujen-vastuualue/">Hallintopalvelut</a></li>
+</ul>
+		          </div>
+
+		        
+		          <div class="md:flex-1 sm:w-1/2 md:w-auto md:px-3 mb-5 mb:mb-0">
+								<h3>Tietoa sivustosta</h3>
+<p><a href="https://kainuunliitto.fi/tietosuojaseloste/">Tietosuojaseloste</a><br />
+<a href="https://kainuunliitto.fi/saavutettavuusseloste/">Saavutettavuusseloste</a><br />
+<a class="wt-cli-manage-consent-link">Evästeasetukset</a></p>
+		          </div>
+
+		        		      </div>
+		    
+			</div>
+
+			<div class="footer-bottom border-t border-white py-5 px-4">
+				<nav class="footer-navigation" id="footer-navigation" role="navigation">
+					<ul class="sm:flex flex-wrap justify-center sm:justify-start list-reset text-sm sm:text-base" id="menu-apuvalikko-1"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30097"><a href="https://kainuunliitto.fi/ajankohtaista/">Ajankohtaista</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-189 current_page_item menu-item-199 active"><a href="https://kainuunliitto.fi/ota-yhteytta/">Ota yhteyttä</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-4177 dropdown"><a href="https://kainuunliitto.fi/tietopalvelut/materiaalipankki/" data-toggle="dropdown" class="dropdown">Materiaalipankki </a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-13244"><a href="https://www.tapahtumienkainuu.fi/fi-FI">Tapahtumien Kainuu</a></li>
+</ul>				</nav>
+			</div>
+
+			<div class="footer-some block sm:hidden text-center pb-5 px-4">
+									<a class="text-xl" href="https://www.facebook.com/kainuunliitto" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+													<a class="text-xl" href="https://www.instagram.com/kainuunliitto/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+													<a class="text-xl" href="https://twitter.com/Kainuunliitto" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+													<a class="text-xl" href="https://www.linkedin.com/company/regional-council-of-kainuu/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+							</div>
+
+		</div><!-- .site-info -->
+	</footer><!-- #colophon -->
+
+</div><!-- #page -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/assets/uploads/*","/assets/*","/assets/modules/*","/assets/themes/kainuunliitto/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Custom Feeds for Instagram JS -->
+<script type="text/javascript">
+var sbiajaxurl = "https://kainuunliitto.fi/wp-admin/admin-ajax.php";
+
+</script>
+<!-- Social Wall JS -->
+<script type="text/javascript">
+
+</script>
+<script id="cff_carousel_js-js" src="https://kainuunliitto.fi/assets/modules/cff-extensions/cff-carousel/js/carousel.js?ver=1.2.3"></script>
+<script id="cffscripts-js-extra">
+var cffOptions = {"placeholder":"https://kainuunliitto.fi/assets/modules/custom-facebook-feed-pro/assets/img/placeholder.png","resized_url":"//kainuunliitto.fi/assets/uploads/sb-facebook-feed-images/","nonce":"f34d40fbef"};
+//# sourceURL=cffscripts-js-extra
+</script>
+<script id="cffscripts-js-before">
+var cffsiteurl = "https://kainuunliitto.fi/assets/modules";var cffajaxurl = "https://kainuunliitto.fi/wp-admin/admin-ajax.php";
+window.cff_a11y_strings = {"loadingMore":"Loading more posts","postsLoaded":"More posts loaded","noMorePosts":"No more posts","viewPostMedia":"View post media","commentsLoaded":"More comments loaded"};
+//# sourceURL=cffscripts-js-before
+</script>
+<script id="cffscripts-js" src="https://kainuunliitto.fi/assets/modules/custom-facebook-feed-pro/assets/js/cff-scripts.min.js?ver=4.16.0"></script>
+<script id="scripts-js" data-cookieconsent="ignore" src="https://kainuunliitto.fi/assets/themes/kainuunliitto/public/bundle.js?ver=0.0.99"></script>
+<script id="waypoints-js" src="https://kainuunliitto.fi/assets/themes/kainuunliitto/assets/js/waypoints/lib/jquery.waypoints.min.js?ver=7.1.5"></script>
+<script id="sbi_quickscroll-js-extra">
+var sbiQuickScroll = {"enabled":"1","debug":""};
+//# sourceURL=sbi_quickscroll-js-extra
+</script>
+<script id="sbi_quickscroll-js" src="https://kainuunliitto.fi/assets/modules/instagram-feed-pro/js/sbi-quickscroll.js?ver=6.17.1"></script>
+<script id="wp-dom-ready-js" src="https://kainuunliitto.fi/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23"></script>
+<script id="wp-hooks-js" src="https://kainuunliitto.fi/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://kainuunliitto.fi/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "default", {"translation-revision-date":"2026-11-19 19:48:21+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"fi"},"Notifications":["Ilmoitukset"]}},"comment":{"reference":"wp-includes\/js\/dist\/a11y.js"}} );
+//# sourceURL=wp-a11y-js-translations
+</script>
+<script id="wp-a11y-js" src="https://kainuunliitto.fi/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d"></script>
+<script id="gform_json-js" defer='defer' src="https://kainuunliitto.fi/assets/modules/gravityforms/js/jquery.json.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"Pois k\u00e4yt\u00f6st\u00e4","markedTxt":"Valittu","prevTxt":"Edellinen","nextTxt":"Seuraava","monthTxt":"Kuukausi","yearTxt":"Vuosi","months":["Tammikuu","Helmikuu","Maaliskuu","Huhtikuu","Toukokuu","Kes\u00e4kuu","Hein\u00e4kuu","Elokuu","Syyskuu","Lokakuu","Marraskuu","Joulukuu"],"days":[{"s":"S","l":"Sunnuntai"},{"s":"M","l":"maanantai"},{"s":"T","l":"tiistai"},{"s":"W","l":"keskiviikko"},{"s":"T","l":"torstai"},{"s":"F","l":"perjantai"},{"s":"S","l":"lauantai"}]}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"T\u00e4m\u00e4n tyyppinen tiedosto ei ole sallittu. Sen pit\u00e4\u00e4 olla yksi seuraavista:","file_uploaded":"File uploaded","delete_file":"Poista t\u00e4m\u00e4 tiedosto","in_progress":"k\u00e4ynniss\u00e4","file_exceeds_limit":"Tiedoston koko ylitt\u00e4\u00e4 enimm\u00e4israjan","illegal_extension":"T\u00e4m\u00e4n tyyppinen tiedosto ei ole sallittu.","max_reached":"Tiedostoja on enimm\u00e4ism\u00e4\u00e4r\u00e4","unknown_error":"Tiedoston tallentaminen palvelimelle ep\u00e4onnistui","currently_uploading":"Odota kunnes lataus on valmis","cancel":"Peruuta","cancel_upload":"Peruuta lataus","cancelled":"Peruutettu","error":"Virhe","message":"Viesti"},"vars":{"images_url":"https://kainuunliitto.fi/assets/modules/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"Euro","symbol_left":"","symbol_right":"&#8364;","symbol_padding":" ","thousand_separator":".","decimal_separator":",","decimals":2,"code":"EUR"},"base_url":"https://kainuunliitto.fi/assets/modules/gravityforms","number_formats":[],"version_hash":"ee099e5171808266d2543bcfdce09ba5","countries":{"AF":"Afganistan","AX":"Ahvenanmaa","AL":"Albania","DZ":"Algeria","AS":"Amerikan Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Etel\u00e4napamanner","AG":"Antigua ja Barbuda","AR":"Argentiina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"It\u00e4valta","AZ":"Azerbaid\u017ean","BS":"Bahama","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Valko-Ven\u00e4j\u00e4","BE":"Belgia","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius ja Saba","BA":"Bosnia ja Herzegovina","BW":"Botswana","BV":"Bouvet\u2019nsaari","BR":"Brasilia","IO":"Brittil\u00e4inen Intian valtameren alue","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Kap Verde","KH":"Kambod\u017ea","CM":"Kamerun","CA":"Kanada","KY":"Caymansaaret","CF":"Keski-Afrikan tasavalta","TD":"T\u0161ad","CL":"Chile","CN":"Kiina","CX":"Joulusaari","CC":"Kookossaaret","CO":"Kolumbia","KM":"Komorit","CD":"Kongon demokraattinen tasavalta","CG":"Congo","CK":"Cookinsaaret","CR":"Costa Rica","CI":"Norsunluurannikko","HR":"Kroatia","CU":"Kuuba","CW":"Cura\u00e7ao","CY":"Kypros","CZ":"Tsekki","DK":"Tanska","DJ":"Djibouti","DM":"Dominica","DO":"Dominikaaninen tasavalta","EC":"Ecuador","EG":"Egypti","SV":"El Salvador","GQ":"P\u00e4iv\u00e4ntasaajan Guinea","ER":"Eritrea","EE":"Viro","SZ":"Eswatini","ET":"Etiopia","FK":"Falklandin saaret","FO":"F\u00e4rsaaret","FJ":"Fid\u017ei","FI":"Suomi","FR":"Ranska","GF":"Ranskan Guiana","PF":"Ranskan Polynesia","TF":"Ranskan etel\u00e4iset ja antarktiset alueet","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Saksa","GH":"Ghana","GI":"Gibraltar","GR":"Kreikka","GL":"Gr\u00f6nlanti","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard ja McDonaldinsaaret","VA":"Pyh\u00e4 Meri","HN":"Honduras","HK":"Hongkong","HU":"Unkari","IS":"Islanti","IN":"Intia","ID":"Indonesia","IR":"Iran","IQ":"Irak","IE":"Irlanti","IM":"Mansaaret","IL":"Israel","IT":"Italia","JM":"Jamaika","JP":"Japani","JE":"Jersey","JO":"Jordania","KZ":"Kazakstan","KE":"Kenia","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korean tasavalta","KW":"Kuwait","KG":"Kirgisia","LA":"Laosin demokraattinen kansantasavalta","LV":"Latvia","LB":"Libanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Liettua","LU":"Luxemburg","MO":"Macao","MG":"Madagaskar","MW":"Malawi","MY":"Malesia","MV":"Malediivit","ML":"Mali","MT":"Malta","MH":"Marshallinsaaret","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Meksiko","FM":"Mikronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Marokko","MZ":"Mosambik","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Alankomaat","NC":"Uusi Kaledonia","NZ":"Uusi-Seelanti","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolkin saaret","MK":"Pohjois Makedonia","MP":"Pohjois-Mariaanit","NO":"Norja","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestiinan valtio","PA":"Panama","PG":"Papua-Uusi-Guinea","PY":"Paraguay","PE":"Peru","PH":"Filippiinit","PN":"Pitcairn","PL":"Puola","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Ven\u00e4j\u00e4","RW":"Ruanda","BL":"Saint-Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts ja Nevis","LC":"Saint Kitts ja Nevis","MF":"Saint Martin","PM":"Saint-Pierre ja Miquelon","VC":"Saint Vincent ja Grenadiinit","WS":"Samoa","SM":"San Marino","ST":"S\u00e3o Tom\u00e9 ja Pr\u00edncipe","SA":"Saudi-Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychellit","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Salomonsaaret","SO":"Somalia","ZA":"Etel\u00e4-Afrikka","GS":"Etel\u00e4 Georgia ja Etel\u00e4iset Sandwichsaaret","SS":"Etel\u00e4-Sudan","ES":"Espanja","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Huippuvuoret ja Jan Mayen","SE":"Ruotsi","CH":"Sveitsi","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tad\u017eikistan","TZ":"Tanzania, the United Republic of","TH":"Thaimaa","TL":"It\u00e4-Timor","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad ja Tobago","TN":"Tunisia","TR":"Turkki","TM":"Turkmenistan","TC":"Turks- ja Caicossaaret","TV":"Tuvalu","UG":"Uganda","UA":"Ukraina","AE":"Arabiemiirikunnat","GB":"Yhdistynyt kuningaskunta","US":"Yhdysvallat","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Vietnam","VG":"Brittil\u00e4iset Neitsytsaaret","VI":"Yhdysvaltain Neitsytsaaret","WF":"Wallis and Futuna","EH":"L\u00e4nsi Sahara","YE":"Jemen","ZM":"Sambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"Uusi rivi lis\u00e4tty.","rowRemoved":"Rivi poistettu","formSaved":"Lomake on tallennettu. Sis\u00e4lt\u00f6 sis\u00e4lt\u00e4\u00e4 linkin palataksesi ja t\u00e4ytt\u00e4\u00e4ksesi lomakkeen."}};
+var gf_global = {"gf_currency_config":{"name":"Euro","symbol_left":"","symbol_right":"&#8364;","symbol_padding":" ","thousand_separator":".","decimal_separator":",","decimals":2,"code":"EUR"},"base_url":"https://kainuunliitto.fi/assets/modules/gravityforms","number_formats":[],"version_hash":"ee099e5171808266d2543bcfdce09ba5","countries":{"AF":"Afganistan","AX":"Ahvenanmaa","AL":"Albania","DZ":"Algeria","AS":"Amerikan Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Etel\u00e4napamanner","AG":"Antigua ja Barbuda","AR":"Argentiina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"It\u00e4valta","AZ":"Azerbaid\u017ean","BS":"Bahama","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Valko-Ven\u00e4j\u00e4","BE":"Belgia","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius ja Saba","BA":"Bosnia ja Herzegovina","BW":"Botswana","BV":"Bouvet\u2019nsaari","BR":"Brasilia","IO":"Brittil\u00e4inen Intian valtameren alue","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Kap Verde","KH":"Kambod\u017ea","CM":"Kamerun","CA":"Kanada","KY":"Caymansaaret","CF":"Keski-Afrikan tasavalta","TD":"T\u0161ad","CL":"Chile","CN":"Kiina","CX":"Joulusaari","CC":"Kookossaaret","CO":"Kolumbia","KM":"Komorit","CD":"Kongon demokraattinen tasavalta","CG":"Congo","CK":"Cookinsaaret","CR":"Costa Rica","CI":"Norsunluurannikko","HR":"Kroatia","CU":"Kuuba","CW":"Cura\u00e7ao","CY":"Kypros","CZ":"Tsekki","DK":"Tanska","DJ":"Djibouti","DM":"Dominica","DO":"Dominikaaninen tasavalta","EC":"Ecuador","EG":"Egypti","SV":"El Salvador","GQ":"P\u00e4iv\u00e4ntasaajan Guinea","ER":"Eritrea","EE":"Viro","SZ":"Eswatini","ET":"Etiopia","FK":"Falklandin saaret","FO":"F\u00e4rsaaret","FJ":"Fid\u017ei","FI":"Suomi","FR":"Ranska","GF":"Ranskan Guiana","PF":"Ranskan Polynesia","TF":"Ranskan etel\u00e4iset ja antarktiset alueet","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Saksa","GH":"Ghana","GI":"Gibraltar","GR":"Kreikka","GL":"Gr\u00f6nlanti","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard ja McDonaldinsaaret","VA":"Pyh\u00e4 Meri","HN":"Honduras","HK":"Hongkong","HU":"Unkari","IS":"Islanti","IN":"Intia","ID":"Indonesia","IR":"Iran","IQ":"Irak","IE":"Irlanti","IM":"Mansaaret","IL":"Israel","IT":"Italia","JM":"Jamaika","JP":"Japani","JE":"Jersey","JO":"Jordania","KZ":"Kazakstan","KE":"Kenia","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korean tasavalta","KW":"Kuwait","KG":"Kirgisia","LA":"Laosin demokraattinen kansantasavalta","LV":"Latvia","LB":"Libanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Liettua","LU":"Luxemburg","MO":"Macao","MG":"Madagaskar","MW":"Malawi","MY":"Malesia","MV":"Malediivit","ML":"Mali","MT":"Malta","MH":"Marshallinsaaret","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Meksiko","FM":"Mikronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Marokko","MZ":"Mosambik","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Alankomaat","NC":"Uusi Kaledonia","NZ":"Uusi-Seelanti","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolkin saaret","MK":"Pohjois Makedonia","MP":"Pohjois-Mariaanit","NO":"Norja","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestiinan valtio","PA":"Panama","PG":"Papua-Uusi-Guinea","PY":"Paraguay","PE":"Peru","PH":"Filippiinit","PN":"Pitcairn","PL":"Puola","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Ven\u00e4j\u00e4","RW":"Ruanda","BL":"Saint-Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts ja Nevis","LC":"Saint Kitts ja Nevis","MF":"Saint Martin","PM":"Saint-Pierre ja Miquelon","VC":"Saint Vincent ja Grenadiinit","WS":"Samoa","SM":"San Marino","ST":"S\u00e3o Tom\u00e9 ja Pr\u00edncipe","SA":"Saudi-Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychellit","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Salomonsaaret","SO":"Somalia","ZA":"Etel\u00e4-Afrikka","GS":"Etel\u00e4 Georgia ja Etel\u00e4iset Sandwichsaaret","SS":"Etel\u00e4-Sudan","ES":"Espanja","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Huippuvuoret ja Jan Mayen","SE":"Ruotsi","CH":"Sveitsi","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tad\u017eikistan","TZ":"Tanzania, the United Republic of","TH":"Thaimaa","TL":"It\u00e4-Timor","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad ja Tobago","TN":"Tunisia","TR":"Turkki","TM":"Turkmenistan","TC":"Turks- ja Caicossaaret","TV":"Tuvalu","UG":"Uganda","UA":"Ukraina","AE":"Arabiemiirikunnat","GB":"Yhdistynyt kuningaskunta","US":"Yhdysvallat","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Vietnam","VG":"Brittil\u00e4iset Neitsytsaaret","VI":"Yhdysvaltain Neitsytsaaret","WF":"Wallis and Futuna","EH":"L\u00e4nsi Sahara","YE":"Jemen","ZM":"Sambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"Uusi rivi lis\u00e4tty.","rowRemoved":"Rivi poistettu","formSaved":"Lomake on tallennettu. Sis\u00e4lt\u00f6 sis\u00e4lt\u00e4\u00e4 linkin palataksesi ja t\u00e4ytt\u00e4\u00e4ksesi lomakkeen."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://kainuunliitto.fi/assets/modules/gravityforms/js/gravityforms.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://kainuunliitto.fi/assets/modules/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://kainuunliitto.fi/assets/modules/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"ee099e5171808266d2543bcfdce09ba5"},"ajax":{"ajaxurl":"https://kainuunliitto.fi/wp-admin/admin-ajax.php","ajax_submission_nonce":"78766bed08","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again.","error_403":"The request was blocked (403 error) for unknown security reasons. Remove any code-like text (scripts or DB queries) and try again."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://kainuunliitto.fi/assets/modules/gravityforms/assets/js/dist/","config_nonce":"61ff683a8b"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://kainuunliitto.fi/assets/modules/gravityforms/assets/js/dist/scripts-theme.min.js?ver=a8d4a7930ad691a22b10c3831d089a1e"></script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 1) {} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "1", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_1" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_1";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_1" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+
+<style>
+.single figcaption.wp-caption-text {
+	font-size: .875rem;
+	padding: .25rem .75rem;
+	background-color: #edf2f7;
+}
+</style>
+
+<script>
+	jQuery(document).ready(function($) {
+		$('.sb-wall-load-btn .sb-wall-btn-text').text('Lataa lisää');
+	});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "id": "locale-quotes-en-straight",
+  "lang": "en",
+  "texts": {
+    "headline": "We say \"warm after cold\""
+  },
+  "expect": [
+    "locale.quotes"
+  ]
+}

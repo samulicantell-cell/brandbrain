@@ -1,0 +1,10 @@
+{
+  "id": "locale-quotes-sv-straight",
+  "lang": "sv",
+  "texts": {
+    "headline": "Vi säger \"varm efter kyla\""
+  },
+  "expect": [
+    "locale.quotes"
+  ]
+}

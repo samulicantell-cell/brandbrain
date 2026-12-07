@@ -1,0 +1,314 @@
+{
+  "url": "https://supercell.com/",
+  "retrieved_at": "2026-12-03T07:59:14.285Z",
+  "pages": [
+    {
+      "url": "https://supercell.com/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://supercell.com/en/",
+      "file": "pages/_en_.html",
+      "status": 200
+    },
+    {
+      "url": "https://supercell.com/en/games/",
+      "file": "pages/_en_games_.html",
+      "status": 200
+    },
+    {
+      "url": "https://supercell.com/brawlstars/en/",
+      "file": "pages/_brawlstars_.html",
+      "status": 200
+    },
+    {
+      "url": "https://supercell.com/en/games/clashroyale/",
+      "file": "pages/_en_games_clashroyale_.html",
+      "status": 200
+    },
+    {
+      "url": "https://supercell.com/en/games/boombeach/",
+      "file": "pages/_en_games_boombeach_.html",
+      "status": 200
+    },
+    {
+      "url": "https://supercell.com/en/games/clashofclans/",
+      "file": "pages/_en_games_clashofclans_.html",
+      "status": 200
+    },
+    {
+      "url": "https://supercell.com/en/games/hayday/",
+      "file": "pages/_en_games_hayday_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://supercell.com/favicon.ico",
+      "file": "assets/supercell.com_favicon.ico",
+      "type": "image/vnd.microsoft.icon"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/aff3d951e4036a39.css",
+      "file": "assets/supercell.com__next_static_css_aff3d951e4036a39.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercellheadline-heavy.ae61f14f.woff2",
+      "file": "assets/supercell.com__next_static_media_supercellheadline-heavy.ae61f14f.woff2",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercellheadline-heavy.fe132c7e.woff",
+      "file": "assets/supercell.com__next_static_media_supercellheadline-heavy.fe132c7e.woff",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercellheadline-bold.255a05d6.woff2",
+      "file": "assets/supercell.com__next_static_media_supercellheadline-bold.255a05d6.woff2",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercellheadline-bold.99ee6124.woff",
+      "file": "assets/supercell.com__next_static_media_supercellheadline-bold.99ee6124.woff",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_bd.8c3b5392.woff2",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_bd.8c3b5392.woff2",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_bd.26c41907.woff",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_bd.26c41907.woff",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_bd.34a799b2.ttf",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_bd.34a799b2.ttf",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_md.01ac8b8d.woff2",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_md.01ac8b8d.woff2",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_md.02fd5580.woff",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_md.02fd5580.woff",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_md.ee96c3e1.ttf",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_md.ee96c3e1.ttf",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_rg.2d4de3c7.woff2",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_rg.2d4de3c7.woff2",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_rg.48b6e505.woff",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_rg.48b6e505.woff",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercelltext_w_rg.0fa6c3e2.ttf",
+      "file": "assets/supercell.com__next_static_media_supercelltext_w_rg.0fa6c3e2.ttf",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/83a71b3f5f201c1f.css",
+      "file": "assets/supercell.com__next_static_css_83a71b3f5f201c1f.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercell_logo.50e3c1ff.webp",
+      "file": "assets/supercell.com__next_static_media_supercell_logo.50e3c1ff.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/supercell_logo.e02d3635.png",
+      "file": "assets/supercell.com__next_static_media_supercell_logo.e02d3635.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/appstore.075318d2.png",
+      "file": "assets/supercell.com__next_static_media_appstore.075318d2.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/googleplay.80b3d249.png",
+      "file": "assets/supercell.com__next_static_media_googleplay.80b3d249.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/og_default.397a54a5.jpg",
+      "file": "assets/supercell.com__next_static_media_og_default.397a54a5.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/28070ff9065f688c.css",
+      "file": "assets/supercell.com__next_static_css_28070ff9065f688c.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/3e40ea2090c9ef74.css",
+      "file": "assets/supercell.com__next_static_css_3e40ea2090c9ef74.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/7f18bd6c217bd16a.css",
+      "file": "assets/supercell.com__next_static_css_7f18bd6c217bd16a.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/BrawlHeadline-Black.f4ae8edd.woff2",
+      "file": "assets/supercell.com__next_static_media_BrawlHeadline-Black.f4ae8edd.woff2",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/BrawlHeadline-Shadow.fa13d05f.woff2",
+      "file": "assets/supercell.com__next_static_media_BrawlHeadline-Shadow.fa13d05f.woff2",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/BrawlTextBeta02-Bold.ed6d1af6.woff2",
+      "file": "assets/supercell.com__next_static_media_BrawlTextBeta02-Bold.ed6d1af6.woff2",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/112524298e0bf6b3.css",
+      "file": "assets/supercell.com__next_static_css_112524298e0bf6b3.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/brawlstars-logo.ef51e6c7.webp",
+      "file": "assets/supercell.com__next_static_media_brawlstars-logo.ef51e6c7.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/brand.68c7c951.webp",
+      "file": "assets/supercell.com__next_static_media_brand.68c7c951.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/_next/static/media/games_thumbnail_brawlstars.59dcf516.jpg",
+      "file": "assets/supercell.com__next_static_media_games_thumbnail_brawlstars.59dcf516.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/ba42828425168a98.css",
+      "file": "assets/supercell.com__next_static_css_ba42828425168a98.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/4d8f5ea100224c29.css",
+      "file": "assets/supercell.com__next_static_css_4d8f5ea100224c29.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/_next/static/css/60f14f7b8cdb0116.css",
+      "file": "assets/supercell.com__next_static_css_60f14f7b8cdb0116.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://supercell.com/images/53c91cc7ddf17d5b6fa13cae4762af1b/790/main_logo_clashroyale.5e3fbb70__1_.webp",
+      "file": "assets/supercell.com_images_53c91cc7ddf17d5b6fa13cae4762af1b_790_main_logo_clashroyale.5e3fbb70__1_.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/53c91cc7ddf17d5b6fa13cae4762af1b/main_logo_clashroyale.5e3fbb70__1_.webp",
+      "file": "assets/supercell.com_images_53c91cc7ddf17d5b6fa13cae4762af1b_main_logo_clashroyale.5e3fbb70__1_.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/66988b7a7b8c2a0bfe5c0b31fc2f25ef/appstore.c44572b2.webp",
+      "file": "assets/supercell.com_images_66988b7a7b8c2a0bfe5c0b31fc2f25ef_appstore.c44572b2.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/bb14fa5a5d9ba4c376d411605f7c6282/googleplay.4ced544f.webp",
+      "file": "assets/supercell.com_images_bb14fa5a5d9ba4c376d411605f7c6282_googleplay.4ced544f.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/8654bffbaa77efb91243d3706b739c25/og_clashroyale.d235f90b.jpg",
+      "file": "assets/supercell.com_images_8654bffbaa77efb91243d3706b739c25_og_clashroyale.d235f90b.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://supercell.com/images/cdff383f3540f99efadcf9b28a6065b1/main_logo_boombeach.b38e7830.webp",
+      "file": "assets/supercell.com_images_cdff383f3540f99efadcf9b28a6065b1_main_logo_boombeach.b38e7830.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/893de3c9ec59475bdf472c7a76b882fc/boom_beach_win_badge.png",
+      "file": "assets/supercell.com_images_893de3c9ec59475bdf472c7a76b882fc_boom_beach_win_badge.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://supercell.com/images/1a060c8c58ec85dac9c3cd758f939958/og_boombeach.efcedcf9.jpg",
+      "file": "assets/supercell.com_images_1a060c8c58ec85dac9c3cd758f939958_og_boombeach.efcedcf9.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://supercell.com/images/6ccee464815ad96b946fae87998c8190/790/main_logo_clashofclans.eccf135a.webp",
+      "file": "assets/supercell.com_images_6ccee464815ad96b946fae87998c8190_790_main_logo_clashofclans.eccf135a.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/6ccee464815ad96b946fae87998c8190/main_logo_clashofclans.eccf135a.webp",
+      "file": "assets/supercell.com_images_6ccee464815ad96b946fae87998c8190_main_logo_clashofclans.eccf135a.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/62cbbec1bcc8dc7549f5d40638ed4d50/amazon_appstore.7b543a13.webp",
+      "file": "assets/supercell.com_images_62cbbec1bcc8dc7549f5d40638ed4d50_amazon_appstore.7b543a13.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/4c0ab0c1fb2958e72103f81632fee096/og_clashofclans.f3149338.jpg",
+      "file": "assets/supercell.com_images_4c0ab0c1fb2958e72103f81632fee096_og_clashofclans.f3149338.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://supercell.com/images/ac71d4ca6a88c1c622ef264516e12251/790/HayDay_logo_3D_2000x1500.webp",
+      "file": "assets/supercell.com_images_ac71d4ca6a88c1c622ef264516e12251_790_HayDay_logo_3D_2000x1500.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/ac71d4ca6a88c1c622ef264516e12251/1050/HayDay_logo_3D_2000x1500.webp",
+      "file": "assets/supercell.com_images_ac71d4ca6a88c1c622ef264516e12251_1050_HayDay_logo_3D_2000x1500.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/ac71d4ca6a88c1c622ef264516e12251/1281/HayDay_logo_3D_2000x1500.webp",
+      "file": "assets/supercell.com_images_ac71d4ca6a88c1c622ef264516e12251_1281_HayDay_logo_3D_2000x1500.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/ac71d4ca6a88c1c622ef264516e12251/1681/HayDay_logo_3D_2000x1500.webp",
+      "file": "assets/supercell.com_images_ac71d4ca6a88c1c622ef264516e12251_1681_HayDay_logo_3D_2000x1500.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/ac71d4ca6a88c1c622ef264516e12251/HayDay_logo_3D_2000x1500.webp",
+      "file": "assets/supercell.com_images_ac71d4ca6a88c1c622ef264516e12251_HayDay_logo_3D_2000x1500.webp",
+      "type": "binary/octet-stream"
+    },
+    {
+      "url": "https://supercell.com/images/ac71d4ca6a88c1c622ef264516e12251/HayDay_logo_3D_2000x1500.png",
+      "file": "assets/supercell.com_images_ac71d4ca6a88c1c622ef264516e12251_HayDay_logo_3D_2000x1500.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://supercell.com/images/b122abcdd5b8b4c133f12f5c2c7fd5c4/Hay_Day_Thumbnail.png",
+      "file": "assets/supercell.com_images_b122abcdd5b8b4c133f12f5c2c7fd5c4_Hay_Day_Thumbnail.png",
+      "type": "image/png"
+    }
+  ],
+  "robots": "robots.txt"
+}

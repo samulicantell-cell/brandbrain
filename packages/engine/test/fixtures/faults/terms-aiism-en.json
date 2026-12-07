@@ -1,0 +1,10 @@
+{
+  "id": "terms-aiism-en",
+  "lang": "en",
+  "texts": {
+    "body": "Let's delve into the tapestry of your brand"
+  },
+  "expect": [
+    "terms.ai-ism"
+  ]
+}

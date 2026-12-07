@@ -1,0 +1,10 @@
+{
+  "id": "terms-spelling-split",
+  "lang": "en",
+  "texts": {
+    "headline": "Brand Brain keeps every claim sourced"
+  },
+  "expect": [
+    "terms.spelling"
+  ]
+}

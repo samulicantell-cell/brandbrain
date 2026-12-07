@@ -1,0 +1,10 @@
+{
+  "id": "terms-aiism-fi",
+  "lang": "fi",
+  "texts": {
+    "body": "Nykypäivän nopeatempoisessa maailmassa brändi tarvitsee avun"
+  },
+  "expect": [
+    "terms.ai-ism"
+  ]
+}

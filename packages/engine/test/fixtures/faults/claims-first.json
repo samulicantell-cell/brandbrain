@@ -1,0 +1,10 @@
+{
+  "id": "claims-first",
+  "lang": "en",
+  "texts": {
+    "body": "The first brand brain for Nordic companies"
+  },
+  "expect": [
+    "claims.unsourced"
+  ]
+}

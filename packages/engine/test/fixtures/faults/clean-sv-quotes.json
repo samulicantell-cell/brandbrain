@@ -1,0 +1,8 @@
+{
+  "id": "clean-sv-quotes",
+  "lang": "sv",
+  "texts": {
+    "body": "Vi säger ”varm efter kyla” och menar det"
+  },
+  "expect": []
+}

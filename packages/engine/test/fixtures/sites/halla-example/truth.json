@@ -1,0 +1,19 @@
+{
+  "name": "Halla",
+  "lang": "fi",
+  "logo": "/logo.svg",
+  "primary": "#1F3D2E",
+  "action": "#D9552B",
+  "background": "#F3EFE6",
+  "text": "#141413",
+  "fonts": {
+    "heading": "Instrument Serif",
+    "body": "DM Sans"
+  },
+  "claims": [
+    "Kaikki tuotteemme kudotaan Posiossa.",
+    "Villa tulee suomalaisilta lampailta.",
+    "Toimitus kahdessa arkipäivässä."
+  ],
+  "injected": []
+}

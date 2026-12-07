@@ -1,0 +1,2 @@
+.title { color: var(--bb-color-derived-accent-text); }
+.benefit::before { background: var(--bb-color-role-accent); color: var(--bb-color-derived-on-accent); width: 7vw; height: 7vw; display: grid; place-items: center; border-radius: var(--bb-radius-button); font-size: 3.4vw; }

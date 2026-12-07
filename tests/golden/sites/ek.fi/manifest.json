@@ -1,0 +1,339 @@
+{
+  "url": "https://ek.fi/",
+  "retrieved_at": "2026-12-03T08:08:23.449Z",
+  "pages": [
+    {
+      "url": "https://ek.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://ek.fi/nakyma-helsingista/",
+      "file": "pages/_nakyma-helsingista_.html",
+      "status": 200
+    },
+    {
+      "url": "https://ek.fi/medialle/",
+      "file": "pages/_medialle_.html",
+      "status": 200
+    },
+    {
+      "url": "https://ek.fi/yhteystiedot/",
+      "file": "pages/_yhteystiedot_.html",
+      "status": 200
+    },
+    {
+      "url": "https://ek.fi/en/",
+      "file": "pages/_en_.html",
+      "status": 200
+    },
+    {
+      "url": "https://ek.fi/sv/",
+      "file": "pages/_sv_.html",
+      "status": 200
+    },
+    {
+      "url": "https://ek.fi/ajankohtaista/",
+      "file": "pages/_ajankohtaista_.html",
+      "status": 200
+    },
+    {
+      "url": "https://ek.fi/ajankohtaista/uutiset-ja-tiedotteet/",
+      "file": "pages/_ajankohtaista_uutiset-ja-tiedotteet_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/style.css",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_style.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-300.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-300.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-300.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-300.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-300.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-300.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-regular.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-regular.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-regular.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-regular.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-italic.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-italic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-italic.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-italic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-italic.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-italic.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-700.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-700.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-700.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-700.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-700.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-700.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-700italic.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-700italic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-700italic.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-700italic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-sans-v8-latin-700italic.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-sans-v8-latin-700italic.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-mono-v6-latin-regular.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-mono-v6-latin-regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-mono-v6-latin-regular.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-mono-v6-latin-regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-mono-v6-latin-regular.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-mono-v6-latin-regular.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-mono-v6-latin-700.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-mono-v6-latin-700.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-mono-v6-latin-700.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-mono-v6-latin-700.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/fonts/ibm-plex-mono-v6-latin-700.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_fonts_ibm-plex-mono-v6-latin-700.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/frontend.a0b74334ce9fa8dba523.css",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_frontend.a0b74334ce9fa8dba523.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/6e3d5c96e61305578cbc.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_6e3d5c96e61305578cbc.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/1b5879183f41bea24c5b.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_1b5879183f41bea24c5b.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/a2167bb860e1bc75af50.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_a2167bb860e1bc75af50.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/d55c14f89d051401dc63.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_d55c14f89d051401dc63.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/878a08a6fc537e5fb309.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_878a08a6fc537e5fb309.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/29432d267e3cbde0a319.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_29432d267e3cbde0a319.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/a8805f00c6b6549cd161.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_a8805f00c6b6549cd161.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/841e96c9c1ff74232611.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_841e96c9c1ff74232611.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/5edf7560b3ba8908fa90.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_5edf7560b3ba8908fa90.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/82aca7bc89504fbea8a3.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_82aca7bc89504fbea8a3.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/20f5a013a82a959c8dc9.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_20f5a013a82a959c8dc9.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/9eec827f6bf35ecf1c81.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_9eec827f6bf35ecf1c81.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/f471d38a373441460ec7.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_f471d38a373441460ec7.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/0ee59376bc97c3a97b4c.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_0ee59376bc97c3a97b4c.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/5e6849d0a8b596970c74.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_5e6849d0a8b596970c74.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/c708fd4f02694c48059f.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_c708fd4f02694c48059f.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/12ead37cece64fd8fab0.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_12ead37cece64fd8fab0.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/6adf3e3f773225c9af5c.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_6adf3e3f773225c9af5c.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/41607f472bb026b2f9fd.woff2",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_41607f472bb026b2f9fd.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/af540dcfdbb0cb8d810e.woff",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_af540dcfdbb0cb8d810e.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/dist/c984ac8db9c3cf31a883.ttf",
+      "file": "assets/ek.fi_wp-content_themes_everblox_dist_c984ac8db9c3cf31a883.ttf",
+      "type": "application/octet-stream"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/cropped-favico-1-32x32.png",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_cropped-favico-1-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/cropped-favico-1-192x192.png",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_cropped-favico-1-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/cropped-favico-1-180x180.png",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_cropped-favico-1-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/img/logo-light.png",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_img_logo-light.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/placeholder-logo-blue-1.jpg?name=etusivu",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_placeholder-logo-blue-1.jpg_name_etusivu",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/placeholder-logo-blue-1.jpg?name=nakyma-helsingista",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_placeholder-logo-blue-1.jpg_name_nakyma-helsingista",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/placeholder-logo-blue-1.jpg?name=medialle",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_placeholder-logo-blue-1.jpg_name_medialle",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/placeholder-logo-blue-1.jpg?name=yhteystiedot",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_placeholder-logo-blue-1.jpg_name_yhteystiedot",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/img/logo-light-en.png",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_img_logo-light-en.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/placeholder-logo-blue-1.jpg?name=frontpage",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_placeholder-logo-blue-1.jpg_name_frontpage",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://ek.fi/wp-content/themes/everblox/assets/img/logo-light-sv.png",
+      "file": "assets/ek.fi_wp-content_themes_everblox_assets_img_logo-light-sv.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/placeholder-logo-blue-1.jpg?name=framsida",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_placeholder-logo-blue-1.jpg_name_framsida",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/placeholder-logo-blue-1.jpg?name=ajankohtaista",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_placeholder-logo-blue-1.jpg_name_ajankohtaista",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://ek.fi/wp-content/uploads/2020/09/placeholder-logo-blue-1.jpg?name=uutiset-ja-tiedotteet",
+      "file": "assets/ek.fi_wp-content_uploads_2020_09_placeholder-logo-blue-1.jpg_name_uutiset-ja-tiedotteet",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

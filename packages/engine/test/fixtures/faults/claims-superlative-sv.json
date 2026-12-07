@@ -1,0 +1,10 @@
+{
+  "id": "claims-superlative-sv",
+  "lang": "sv",
+  "texts": {
+    "headline": "Nordens bästa varumärkesverktyg"
+  },
+  "expect": [
+    "claims.unsourced"
+  ]
+}

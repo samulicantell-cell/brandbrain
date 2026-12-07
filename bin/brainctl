@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# brainctl: brain import/publish/export CLI. Runs the TypeScript source directly on Node ≥ 22.18.
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+exec node "$ROOT/packages/engine/src/cli/brainctl.ts" "$@"

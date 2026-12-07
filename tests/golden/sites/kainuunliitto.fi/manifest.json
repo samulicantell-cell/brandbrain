@@ -1,0 +1,209 @@
+{
+  "url": "https://kainuunliitto.fi/",
+  "retrieved_at": "2026-12-03T08:12:28.838Z",
+  "pages": [
+    {
+      "url": "https://kainuunliitto.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://kainuunliitto.fi/en/regional-council-of-kainuu/",
+      "file": "pages/_en_regional-council-of-kainuu_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kainuunliitto.fi/ajankohtaista/",
+      "file": "pages/_ajankohtaista_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kainuunliitto.fi/ota-yhteytta/",
+      "file": "pages/_ota-yhteytta_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kainuunliitto.fi/tietopalvelut/materiaalipankki/",
+      "file": "pages/_tietopalvelut_materiaalipankki_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kainuunliitto.fi/paatoksenteko-ja-hallinto/",
+      "file": "pages/_paatoksenteko-ja-hallinto_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kainuunliitto.fi/paatoksenteko-ja-hallinto/hallinto/",
+      "file": "pages/_paatoksenteko-ja-hallinto_hallinto_.html",
+      "status": 200
+    },
+    {
+      "url": "https://kainuunliitto.fi/paatoksenteko-ja-hallinto/kokousasiakirjat/",
+      "file": "pages/_paatoksenteko-ja-hallinto_kokousasiakirjat_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@700;900&display=swap",
+      "file": "assets/fonts.googleapis.com_css2_family_Montserrat_ital_wght_0_400_0_600_0_700_1_400_family_Playfair_Display_wght_700_900_displ",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9aX8.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9aX8.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf",
+      "file": "assets/fonts.gstatic.com_s_montserrat_v31_JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_playfairdisplay_v40_nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKfsukDQ.ttf",
+      "file": "assets/fonts.gstatic.com_s_playfairdisplay_v40_nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKfsukDQ.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/modules/instagram-feed-pro/assets/tokens/sb-tokens-local.css?ver=6.17.1",
+      "file": "assets/kainuunliitto.fi_assets_modules_instagram-feed-pro_assets_tokens_sb-tokens-local.css_ver_6.17.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/modules/instagram-feed-pro/css/sbi-styles.min.css?ver=6.17.1",
+      "file": "assets/kainuunliitto.fi_assets_modules_instagram-feed-pro_css_sbi-styles.min.css_ver_6.17.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/modules/cff-extensions/cff-carousel/css/carousel.css?ver=1.2.3",
+      "file": "assets/kainuunliitto.fi_assets_modules_cff-extensions_cff-carousel_css_carousel.css_ver_1.2.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/modules/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.12.1",
+      "file": "assets/kainuunliitto.fi_assets_modules_custom-twitter-feeds-pro_css_ctf-styles.min.css_ver_2.12.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/modules/custom-facebook-feed-pro/assets/css/cff-style.min.css?ver=4.16.0",
+      "file": "assets/kainuunliitto.fi_assets_modules_custom-facebook-feed-pro_assets_css_cff-style.min.css_ver_4.16.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/themes/kainuunliitto/public/bundle.css?ver=0.0.99",
+      "file": "assets/kainuunliitto.fi_assets_themes_kainuunliitto_public_bundle.css_ver_0.0.99",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/themes/kainuunliitto/assets/js/modaal/dist/css/modaal.min.css?ver=7.1.5",
+      "file": "assets/kainuunliitto.fi_assets_themes_kainuunliitto_assets_js_modaal_dist_css_modaal.min.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/themes/kainuunliitto/public/additional.css?ver=1.6",
+      "file": "assets/kainuunliitto.fi_assets_themes_kainuunliitto_public_additional.css_ver_1.6",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/modules/add-to-any/addtoany.min.css?ver=1.16",
+      "file": "assets/kainuunliitto.fi_assets_modules_add-to-any_addtoany.min.css_ver_1.16",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/modules/instagram-feed-pro/css/sbi-quickscroll.css?ver=6.17.1",
+      "file": "assets/kainuunliitto.fi_assets_modules_instagram-feed-pro_css_sbi-quickscroll.css_ver_6.17.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2023/01/favicon-32x32-1.png",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2023_01_favicon-32x32-1.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/05/kainuun-liitto-logo-e1600249283864.png",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_05_kainuun-liitto-logo-e1600249283864.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/09/kainuunliitto_logo_nega-1.png",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_09_kainuunliitto_logo_nega-1.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/10/Kuukkeli_Ville_Heikkinen_muokattu_hero.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_10_Kuukkeli_Ville_Heikkinen_muokattu_hero.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2021/12/Kainuu_brandikuva_vihr.png",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2021_12_Kainuu_brandikuva_vihr.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/09/pieni_Kuukkeli_Ville_Heikkinen.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_09_pieni_Kuukkeli_Ville_Heikkinen.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/09/KL_logo_1600x900_reunoilla_tilaa.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_09_KL_logo_1600x900_reunoilla_tilaa.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2025/08/kuva-4.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2025_08_kuva-4.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/10/kainuun-liitto-logo-rgb_sp_400.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_10_kainuun-liitto-logo-rgb_sp_400.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2024/02/Kainuu_logo_black_bold_200.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2024_02_Kainuu_logo_black_bold_200.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2024/03/Kansi_brandikasikirja-480x320.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2024_03_Kansi_brandikasikirja-480x320.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/08/Paltaniemi_kaurapelto_hero_materiaalipankki.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_08_Paltaniemi_kaurapelto_hero_materiaalipankki.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/08/pexels-fauxels-3184431_paatoksenteko-scaled.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_08_pexels-fauxels-3184431_paatoksenteko-scaled.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/09/Kajaani_Suomen_ilmakuva_hero.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_09_Kajaani_Suomen_ilmakuva_hero.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://kainuunliitto.fi/assets/uploads/2020/08/RJT-1906138_original.jpg_Rodeo_kokousasiakirjat_hero-scaled.jpg",
+      "file": "assets/kainuunliitto.fi_assets_uploads_2020_08_RJT-1906138_original.jpg_Rodeo_kokousasiakirjat_hero-scaled.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": ""
+}

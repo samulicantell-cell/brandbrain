@@ -1,0 +1,11 @@
+<section class="bb-sheet pager-sheet" data-page="1">
+  <header class="head">
+    <div class="logo" data-slot="logo" data-kind="logo">{{{logo}}}</div>
+  </header>
+  <h1 class="title" data-slot="title" data-kind="headline">{{title}}</h1>
+  <p class="lead" data-slot="lead" data-kind="body">{{lead}}</p>
+  <ol class="benefits" data-slot="benefits" data-kind="body">
+    {{#each benefits}}<li class="benefit" data-slot="benefits[{{@index}}]" data-kind="body">{{this}}</li>{{/each}}
+  </ol>
+  <footer class="contact" data-slot="contact" data-kind="meta">{{contact}}</footer>
+</section>

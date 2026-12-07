@@ -1,0 +1,494 @@
+{
+  "url": "https://frends.com/",
+  "retrieved_at": "2026-12-03T07:58:59.469Z",
+  "pages": [
+    {
+      "url": "https://frends.com/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://frends.com/de/",
+      "file": "pages/_de_hsLang_de.html",
+      "status": 200
+    },
+    {
+      "url": "https://frends.com/demo",
+      "file": "pages/_demo.html",
+      "status": 200
+    },
+    {
+      "url": "https://frends.com/ipaas",
+      "file": "pages/_ipaas.html",
+      "status": 200
+    },
+    {
+      "url": "https://frends.com/why-frends",
+      "file": "pages/_why-frends.html",
+      "status": 200
+    },
+    {
+      "url": "https://frends.com/customers",
+      "file": "pages/_customers.html",
+      "status": 200
+    },
+    {
+      "url": "https://frends.com/platform-tour",
+      "file": "pages/_platform-tour.html",
+      "status": 200
+    },
+    {
+      "url": "https://frends.com/ipaas/workflow-automation",
+      "file": "pages/_ipaas_workflow-automation.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://frends.com/hubfs/Frends-favicon.png",
+      "file": "assets/frends.com_hubfs_Frends-favicon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/template_assets/1/110773673964/1795636050699/template_main.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_template_assets_1_110773673964_1795636050699_template_main.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/template_assets/1/110773673959/1795636046971/template_slick.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_template_assets_1_110773673959_1795636046971_template_slick.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/template_assets/1/110773673957/1795636054876/template_popup.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_template_assets_1_110773673957_1795636054876_template_popup.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/template_assets/1/110773673961/1795636051028/template_slick_theme.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_template_assets_1_110773673961_1795636051028_template_slick_theme.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/template_assets/1/110773673966/1795636050888/template_theme-overrides.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_template_assets_1_110773673966_1795636050888_template_theme-overrides.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/template_assets/1/110773682886/1795636048782/template_child.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_template_assets_1_110773682886_1795636048782_template_child.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/110773673686/1782213550243/module_Header_Menu.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_110773673686_1782213550243_module_Header_Menu.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/116464845528/1747730943699/module_Blockquote_color_blog.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_116464845528_1747730943699_module_Blockquote_color_blog.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/239196021988/1782467409641/module_Hero-2.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_239196021988_1782467409641_module_Hero-2.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/482545976556/1790841934184/module_Logos-carousel-2.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_482545976556_1790841934184_module_Logos-carousel-2.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/112305550303/1782213561109/module_Cards.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_112305550303_1782213561109_module_Cards.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/376188600559/1788168124473/module_Text-block.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_376188600559_1788168124473_module_Text-block.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/287866276029/1786435972975/module_Testimonials-slider.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_287866276029_1786435972975_module_Testimonials-slider.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/112225297895/1782213574393/module_Key_benefits.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_112225297895_1782213574393_module_Key_benefits.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/110773673664/1782457970154/module_CTA_Section.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_110773673664_1782457970154_module_CTA_Section.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/111528370639/1787231729497/module_Carousel.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_111528370639_1787231729497_module_Carousel.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/238202690752/1794487872133/module_Blog_post_carousel.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_238202690752_1794487872133_module_Blog_post_carousel.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/465194672352/1788505183322/module_Form.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_465194672352_1788505183322_module_Form.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/Website%20assets/black%20logo.svg",
+      "file": "assets/frends.com_hubfs_Website_20assets_black_20logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/Mehilainen.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_Mehilainen.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Customer%20and%20Partners/Customer%20Logos/bluefors_logos_RGB_300dpi_rich_black_block%202.png?length=400&amp;name=bluefors_logos_RGB_300dpi_rich_black_block%202.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Customer_20and_20Partners_Customer_20Logos_bluefors_logos_RGB_300dpi_rich_black_block_202.png_len",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/GlobalConnect.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_GlobalConnect.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Customer%20and%20Partners/Customer%20Logos/MuniFin_Logo_GREEN_RGB-1.png%202.png?length=400&amp;name=MuniFin_Logo_GREEN_RGB-1.png%202.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Customer_20and_20Partners_Customer_20Logos_MuniFin_Logo_GREEN_RGB-1.png_202.png_length_400_amp_na",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/Fazer.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_Fazer.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/helen-logo-02.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_helen-logo-02.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Customer%20and%20Partners/Partner%20Logos/visma-logo.png?length=400&amp;name=visma-logo.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Customer_20and_20Partners_Partner_20Logos_visma-logo.png_length_400_amp_name_visma-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/helsinki-logo.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_helsinki-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/Royal_Reesink_Logo2_.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_Royal_Reesink_Logo2_.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Customer%20and%20Partners/Customer%20Logos/MuniFin_Logo_GREEN_RGB-1.png%202.png?width=45&amp;height=16&amp;name=MuniFin_Logo_GREEN_RGB-1.png%202.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Customer_20and_20Partners_Customer_20Logos_MuniFin_Logo_GREEN_RGB-1.png_202.png_width_45_amp_heig",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Logo%20and%20Customer%20story/Fazer_logo_2017.svg.png?width=45&amp;height=16&amp;name=Fazer_logo_2017.svg.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Logo_20and_20Customer_20story_Fazer_logo_2017.svg.png_width_45_amp_heig",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Customer%20and%20Partners/Customer%20Logos/bluefors_logos_RGB_300dpi_rich_black_block%202.png?width=45&amp;height=16&amp;name=bluefors_logos_RGB_300dpi_rich_black_block%202.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Customer_20and_20Partners_Customer_20Logos_bluefors_logos_RGB_300dpi_rich_black_block_202.png_wid",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Customer%20and%20Partners/Customer%20Logos/BRAEM_blauw_fading.png?width=45&amp;height=16&amp;name=BRAEM_blauw_fading.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Customer_20and_20Partners_Customer_20Logos_BRAEM_blauw_fading.png_width_45_amp_height_16_amp_name",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/visma-logo.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_visma-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Illustrations/ljungstrom.png?width=45&amp;height=16&amp;name=ljungstrom.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Illustrations_ljungstrom.png_width_45_amp_height_16_amp_name_ljungstrom",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Website%20assets/System%20UI%20elements/Frends%20white%20logo.svg",
+      "file": "assets/frends.com_hubfs_Website_20assets_System_20UI_20elements_Frends_20white_20logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/Frends_thumbnail.png",
+      "file": "assets/frends.com_hubfs_Frends_thumbnail.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/112139924207/1789631381595/module_Quote_cards.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_112139924207_1789631381595_module_Quote_cards.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Customer%20and%20Partners/Customer%20Logos/fazer-logo.png?length=400&amp;name=fazer-logo.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Customer_20and_20Partners_Customer_20Logos_fazer-logo.png_length_400_amp_name_fazer-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Logo%20and%20Customer%20story/Mehilainen_pysty%20copy-1.png?length=400&amp;name=Mehilainen_pysty%20copy-1.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Logo_20and_20Customer_20story_Mehilainen_pysty_20copy-1.png_length_400_",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Logo%20and%20Customer%20story/pwc-logo-1.png?length=400&amp;name=pwc-logo-1.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Logo_20and_20Customer_20story_pwc-logo-1.png_length_400_amp_name_pwc-lo",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/iss-logo-gray.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_iss-logo-gray.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/orion-logo.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_orion-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Logo%20and%20Customer%20story/boliden-logo.png?length=400&amp;name=boliden-logo.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Logo_20and_20Customer_20story_boliden-logo.png_length_400_amp_name_boli",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Logo%20and%20Customer%20story/St1-1.png?length=400&amp;name=St1-1.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Logo_20and_20Customer_20story_St1-1.png_length_400_amp_name_St1-1.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Logo%20and%20Customer%20story/Royal_Reesink_Logo2_e15f90b86f.png?length=400&amp;name=Royal_Reesink_Logo2_e15f90b86f.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Logo_20and_20Customer_20story_Royal_Reesink_Logo2_e15f90b86f.png_length",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Logo%20and%20Customer%20story/boo-energi-logo.png?length=400&amp;name=boo-energi-logo.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Logo_20and_20Customer_20story_boo-energi-logo.png_length_400_amp_name_b",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/aleris-logo2.png?length=400&amp;name=aleris-logo2.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_aleris-logo2.png_length_400_amp_name_aleris-logo2.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Website/Logo%20and%20Customer%20story/hl7%20healthcare%20frends%20integration%20platform%20ipaas%20mehilainen.jpg?length=600&amp;name=hl7%20healthcare%20frends%20integration%20platform%20ipaas%20mehilainen.jpg",
+      "file": "assets/frends.com_hs-fs_hubfs_Website_Logo_20and_20Customer_20story_hl7_20healthcare_20frends_20integration_20platform_20ipaas_",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Website/Logo%20and%20Customer%20story/ST1.png?length=600&amp;name=ST1.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Website_Logo_20and_20Customer_20story_ST1.png_length_600_amp_name_ST1.png",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Website/Logo%20and%20Customer%20story/sandviken.png?length=600&amp;name=sandviken.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Website_Logo_20and_20Customer_20story_sandviken.png_length_600_amp_name_sandviken.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Website/Logo%20and%20Customer%20story/Tokmanni%20frends%20ipaas.jpg?length=600&amp;name=Tokmanni%20frends%20ipaas.jpg",
+      "file": "assets/frends.com_hs-fs_hubfs_Website_Logo_20and_20Customer_20story_Tokmanni_20frends_20ipaas.jpg_length_600_amp_name_Tokmanni_",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Website/Logo%20and%20Customer%20story/Sundbyberg%20Municipality%20frends%20ipaas.png?length=600&amp;name=Sundbyberg%20Municipality%20frends%20ipaas.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Website_Logo_20and_20Customer_20story_Sundbyberg_20Municipality_20frends_20ipaas.png_length_600_a",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/111215778527/1782213571995/module_Hero.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_111215778527_1782213571995_module_Hero.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/111715997885/1782213945871/module_calendar_form.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_111715997885_1782213945871_module_calendar_form.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/114454468048/1790842153724/module_Logos.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_114454468048_1790842153724_module_Logos.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/117252947178/1782213580168/module_SL-Embed.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_117252947178_1782213580168_module_SL-Embed.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/mtv-logo.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_mtv-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/orion-logo-black.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_orion-logo-black.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Old%20and%20archive/(Old)%20Illustrations/sandviken-energi-logo.png%20(1).png?length=150&amp;name=sandviken-energi-logo.png%20(1).png",
+      "file": "assets/frends.com_hs-fs_hubfs_Old_20and_20archive_Old_20Illustrations_sandviken-energi-logo.png_20_1_.png_length_150_amp_name_s",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/Tokmanni-1.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_Tokmanni-1.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Customer%20and%20Partners/Customer%20Logos/Add%20Secure%20logo.png?length=150&amp;name=Add%20Secure%20logo.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Customer_20and_20Partners_Customer_20Logos_Add_20Secure_20logo.png_length_150_amp_name_Add_20Secu",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/Imported_Blog_Media/veho_logo_musta_rgb-2.png?length=150&amp;name=veho_logo_musta_rgb-2.png",
+      "file": "assets/frends.com_hs-fs_hubfs_Imported_Blog_Media_veho_logo_musta_rgb-2.png_length_150_amp_name_veho_logo_musta_rgb-2.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/iss-logo.svg",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_iss-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/Website/Logo%20and%20Customer%20story/Mehilainen.svg",
+      "file": "assets/frends.com_hubfs_Website_Logo_20and_20Customer_20story_Mehilainen.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/ljungstrom.png?width=45&amp;height=16&amp;name=ljungstrom.png",
+      "file": "assets/frends.com_hs-fs_hubfs_ljungstrom.png_width_45_amp_height_16_amp_name_ljungstrom.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/gartner%20peer%20insights.webp?width=45&amp;height=16&amp;name=gartner%20peer%20insights.webp",
+      "file": "assets/frends.com_hs-fs_hubfs_gartner_20peer_20insights.webp_width_45_amp_height_16_amp_name_gartner_20peer_20insights.webp",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Imported_Blog_Media/g2.svg",
+      "file": "assets/frends.com_hubfs_Imported_Blog_Media_g2.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/AI%20Connector.svg",
+      "file": "assets/frends.com_hubfs_AI_20Connector.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/374635021505/1788433902197/module_Numbers.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_374635021505_1788433902197_module_Numbers.min.css",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/111733205742/1782213558237/module_Accordion.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_111733205742_1782213558237_module_Accordion.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/374779906238/1782213577909/module_Quote-showcase.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_374779906238_1782213577909_module_Quote-showcase.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/269318140116/1782213577668/module_Quote-inline.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_269318140116_1782213577668_module_Quote-inline.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/hub_generated/module_assets/1/269323001034/1756208016396/module_CTA-inline.min.css",
+      "file": "assets/frends.com_hubfs_hub_generated_module_assets_1_269323001034_1756208016396_module_CTA-inline.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/braem.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_braem.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/Tokmanni.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_Tokmanni.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/MuniFin_Logo_GREEN_RGB-1.png%202.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_MuniFin_Logo_GREEN_RGB-1.png_202.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/Matkahuolto.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_Matkahuolto.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/VDH%20logo_CMYK.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_VDH_20logo_CMYK.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/valjas-logo.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_valjas-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/alvesta%20kommun.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_alvesta_20kommun.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/spesia_black.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_spesia_black.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/Kempower.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_Kempower.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/bluefors_logos_RGB_300dpi_rich_black_block%202.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_bluefors_logos_RGB_300dpi_rich_black_block_202.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/Savings%20bank%20logo.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_Savings_20bank_20logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/falu.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_falu.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/silta.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_silta.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hubfs/Customer%20and%20Partners/Customer%20Logos/ornskoldsvinks%20kommun.png",
+      "file": "assets/frends.com_hubfs_Customer_20and_20Partners_Customer_20Logos_ornskoldsvinks_20kommun.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://frends.com/hs-fs/hubfs/black-primary_logotype.png?width=50&amp;height=15&amp;name=black-primary_logotype.png",
+      "file": "assets/frends.com_hs-fs_hubfs_black-primary_logotype.png_width_50_amp_height_15_amp_name_black-primary_logotype.png",
+      "type": "image/png"
+    }
+  ],
+  "robots": "robots.txt"
+}

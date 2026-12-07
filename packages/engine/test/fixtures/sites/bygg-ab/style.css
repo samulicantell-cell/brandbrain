@@ -1,0 +1,8 @@
+:root{--brand-primary:#1D4E89;--brand-action:#F2A900;--bg:#FFFFFF;--ink:#111111;--font-heading:"Inter",serif;--font-body:"Inter",sans-serif}
+@font-face{font-family:"Inter";src:url(/fonts/inter.woff2)}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+h1,h2{font-family:var(--font-heading);color:#1D4E89}
+a{color:#1D4E89}
+.btn,button{background:#F2A900;color:#FFFFFF;border:0;padding:12px 20px;border-radius:999px}
+header{display:flex;gap:16px;padding:20px;border-bottom:1px solid #DDDDDD}
+footer{color:#666666;padding:40px 20px}

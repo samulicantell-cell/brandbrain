@@ -1,0 +1,154 @@
+{
+  "url": "https://vesilahti.fi/",
+  "retrieved_at": "2026-12-03T08:11:30.743Z",
+  "pages": [
+    {
+      "url": "https://www.vesilahti.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesilahti.fi/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesilahti.fi/kunta-ja-hallinto/osallistu-ja-vaikuta/palaute/",
+      "file": "pages/_kunta-ja-hallinto_osallistu-ja-vaikuta_palaute_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesilahti.fi/kunta-ja-hallinto/asiointi/vikailmoitukset/",
+      "file": "pages/_kunta-ja-hallinto_asiointi_vikailmoitukset_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesilahti.fi/kunta-ja-hallinto/organisaatio/yhteystiedot/",
+      "file": "pages/_kunta-ja-hallinto_organisaatio_yhteystiedot_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesilahti.fi/asuminen-ja-ymparisto/",
+      "file": "pages/_asuminen-ja-ymparisto_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesilahti.fi/asuinalueet/",
+      "file": "pages/_asuinalueet_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.vesilahti.fi/asuminen-ja-ymparisto/asumisen-palvelut/",
+      "file": "pages/_asuminen-ja-ymparisto_asumisen-palvelut_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.vesilahti.fi/wp-content/themes/vesilahti/js/magnific-popup.css",
+      "file": "assets/www.vesilahti.fi_wp-content_themes_vesilahti_js_magnific-popup.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.5",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_contact-form-7_includes_css_styles.css_ver_6.2.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/wp-rss-retriever/inc/css/rss-retriever.css?ver=1.6.10",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_wp-rss-retriever_inc_css_rss-retriever.css_ver_1.6.10",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/themes/vesilahti/style.css?ver=1788854475",
+      "file": "assets/www.vesilahti.fi_wp-content_themes_vesilahti_style.css_ver_1788854475",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/themes/vesilahti/fonts/VesilahtiSerif-Regular.otf",
+      "file": "assets/www.vesilahti.fi_wp-content_themes_vesilahti_fonts_VesilahtiSerif-Regular.otf",
+      "type": "font/otf"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/themes/vesilahti/fonts/VesilahtiSerif-Regular.woff",
+      "file": "assets/www.vesilahti.fi_wp-content_themes_vesilahti_fonts_VesilahtiSerif-Regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/themes/vesilahti/fonts/VesilahtiSerif-Regular.woff2",
+      "file": "assets/www.vesilahti.fi_wp-content_themes_vesilahti_fonts_VesilahtiSerif-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/sassy-social-share/public/css/sassy-social-share-public.css?ver=3.3.67",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_sassy-social-share_public_css_sassy-social-share-public.css_ver_3.3.67",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/relevanssi-live-ajax-search/assets/styles/style.css?ver=2.5",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_relevanssi-live-ajax-search_assets_styles_style.css_ver_2.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/uploads/fbrfg/apple-touch-icon.png",
+      "file": "assets/www.vesilahti.fi_wp-content_uploads_fbrfg_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/uploads/fbrfg/favicon-32x32.png",
+      "file": "assets/www.vesilahti.fi_wp-content_uploads_fbrfg_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/uploads/fbrfg/favicon-16x16.png",
+      "file": "assets/www.vesilahti.fi_wp-content_uploads_fbrfg_favicon-16x16.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/uploads/fbrfg/favicon.ico",
+      "file": "assets/www.vesilahti.fi_wp-content_uploads_fbrfg_favicon.ico",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/feed-them-social/includes/feeds/css/styles.min.css?ver=4.4.3",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_feed-them-social_includes_feeds_css_styles.min.css_ver_4.4.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/feed-them-social/includes/feeds/css/font/fa-light-300.woff2?v=6.5.1",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_feed-them-social_includes_feeds_css_font_fa-light-300.woff2_v_6.5.1",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/feed-them-social/includes/feeds/css/font/fa-light-300.ttf?v=6.5.1",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_feed-them-social_includes_feeds_css_font_fa-light-300.ttf_v_6.5.1",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/feed-them-social/metabox/css/font/fa-brands-400.woff2?v=6.5.1",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_feed-them-social_metabox_css_font_fa-brands-400.woff2_v_6.5.1",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/plugins/feed-them-social/metabox/css/font/fa-brands-400.ttf?v=6.5.1",
+      "file": "assets/www.vesilahti.fi_wp-content_plugins_feed-them-social_metabox_css_font_fa-brands-400.ttf_v_6.5.1",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/uploads/vesilahti-logo-rgb.svg",
+      "file": "assets/www.vesilahti.fi_wp-content_uploads_vesilahti-logo-rgb.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/uploads/vesilahti-logo-white.svg",
+      "file": "assets/www.vesilahti.fi_wp-content_uploads_vesilahti-logo-white.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.vesilahti.fi/wp-content/uploads/placeholder-v2.jpg",
+      "file": "assets/www.vesilahti.fi_wp-content_uploads_placeholder-v2.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": ""
+}

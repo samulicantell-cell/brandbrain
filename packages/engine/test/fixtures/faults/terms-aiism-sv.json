@@ -1,0 +1,10 @@
+{
+  "id": "terms-aiism-sv",
+  "lang": "sv",
+  "texts": {
+    "body": "En sömlös upplevelse i dagens snabba värld"
+  },
+  "expect": [
+    "terms.ai-ism"
+  ]
+}

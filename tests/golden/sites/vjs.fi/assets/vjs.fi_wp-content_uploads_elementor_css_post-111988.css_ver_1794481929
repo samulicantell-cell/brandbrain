@@ -1,0 +1,232 @@
+.elementor-kit-111988{--e-global-color-primary:#FFFFFF;--e-global-color-secondary:#000000;--e-global-color-text:#7A7A7A;--e-global-color-accent:#000000;--e-global-color-abca2c6:#A50019;--e-global-color-ffbfd83:#606060;--e-global-color-ce20fbb:#FAF404;--e-global-typography-primary-font-family:"Roboto";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;--e-global-typography-bcbe854-font-size:1.331em;--e-global-typography-bcbe854-font-weight:600;--e-global-typography-bcbe854-text-transform:uppercase;--e-global-typography-f1da6e4-font-weight:400;--e-global-typography-f1da6e4-text-transform:uppercase;--e-global-typography-7110e47-font-weight:400;--e-global-typography-7110e47-text-transform:uppercase;--e-global-typography-ad9aab9-font-size:1em;--e-global-typography-ad9aab9-font-weight:400;--e-global-typography-ad9aab9-text-transform:uppercase;--e-global-typography-5b35a9d-font-weight:500;--e-global-typography-ed0dad6-font-size:0.9em;--e-global-typography-ed0dad6-font-weight:600;--e-global-typography-ed0dad6-text-transform:uppercase;--e-global-typography-fdc451a-font-size:0.9em;--e-global-typography-fdc451a-font-weight:500;}.elementor-kit-111988 e-page-transition{background-color:#FFBC7D;}.elementor-kit-111988 h1{color:#000000;font-size:2.5rem;}.elementor-kit-111988 h2{color:#000000;}.elementor-kit-111988 h3{color:#000000;}.elementor-kit-111988 h4{color:#000000;}.elementor-kit-111988 h5{color:#000000;}.elementor-kit-111988 h6{color:#000000;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){margin-block-end:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}.site-header .site-branding{flex-direction:column;align-items:stretch;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}.site-footer .site-branding{flex-direction:column;align-items:stretch;}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start custom CSS */.elementor-heading-title {
+     color: #00000 !important;
+ } 
+
+.club-logo img{
+     filter: drop-shadow(grey 3px 3px 3px);
+}
+
+.site-logo {
+    filter: drop-shadow(3px 3px 3px grey);
+}
+
+.site-logo img {
+    width: 110px;
+    height: 80px;
+}
+
+.elementor-location-header{
+    height:160px;
+}
+
+ul.elementor-post-info {
+    list-style: none;
+
+}
+
+ul.elementor-widget-post-info {
+    color: #7A7A7A;
+}
+
+div.hero-posts article {
+    height:500px;
+    width:800px !important;
+    padding:0 !important;
+}
+
+/* Style the container div to have a fixed size */
+div.hero-posts .elementor-post__thumbnail {
+    width: 800px;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Style the img as a background image */
+div.hero-posts article div.elementor-post__card a div.elementor-post__thumbnail img {
+    position: absolute;
+    top: calc(31% + 1px) !important;
+    left: calc(50% + 1px) !Important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    max-height: 500px !important;
+    z-index: -1;
+  }
+
+  /* Style the badge and text divs */
+.elementor-post__badge{
+    position: absolute !important;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.7); /* Background color with some opacity */
+    color: #fff; /* Text color */
+    padding: 15px; /* Adjust padding as needed */
+    text-align: center; /* Center the text horizontally */  
+  }
+div.hero-posts article div.elementor-post__card div.elementor-post__text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align:left !important;
+    padding-left:20px !important;
+    background-color: rgba(0, 0, 0, 0.7); /* Background color with some opacity */
+    color: #fff; /* Text color */
+    padding: 15px; /* Adjust padding as needed */
+    text-align: center; /* Center the text horizontally */
+  }
+      
+  /* Adjust the text within the badge and text divs */
+div.hero-posts article div.elementor-post__card div.elementor-post__badge {
+    font-size: 12px; /* Adjust font size as needed */
+    background-color: rgba(0, 0, 0, 0.7); /* Background color with some opacity */
+
+  }
+div.hero-posts article div.elementor-post__card div.elementor-post__badge { 
+    top: 540px;
+    z-index: 1;
+    text-align: left;
+    padding-left: 0px !important;
+    padding-top: 0px !important; 
+}
+
+div.hero-posts .elementor-post__text {
+    font-size: 18px; /* Adjust font size as needed */
+  }
+div.hero-posts .elementor-post__title{
+      margin-top:40px !important;
+  }
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-item a {
+    flex: 1; /* Allow the text to take the remaining space */
+    white-space: nromal; /* Prevent text from wrapping */
+    overflow: hidden;
+    text-overflow: ellipsis; /* Add "..." if text is too long */
+}
+
+.sub-arrow {
+    margin-left: auto; /* Pushes it to the right */
+    display: flex;
+    align-items: center;
+}
+
+.sub-arrow svg {
+    fill: white !important;
+    width: 1em;
+    height: 1em;
+}
+  
+/* heading styles for screens below 1024 */
+
+@media (max-width: 1024px) {
+    
+    div.breadcrumb-label{
+        font-size:1.1em !important;
+    }
+    div.jet-mobile-menu__body {
+        padding-left:18px;
+    }
+    h1 {
+      font-size: 2rem !important; 
+    }
+    h2 {
+        font-size: 1.8rem !important; /* Adjust the height for even smaller screens */
+    }
+    h3 {
+    font-size: 1.6rem !important; /* Adjust the height for even smaller screens */
+    }
+    h4 {
+    font-size: 1.4rem important; /* Adjust the height for even smaller screens */
+    }
+    h5 {
+    font-size: 1.2rem !important; /* Adjust the height for even smaller screens */
+    }
+}
+  
+/* Responsive styles for screens 768px and below */
+@media (max-width: 768px) {
+    .elementor-location-header {
+        height: 120px; /* Adjust the height for smaller screens */
+    }
+   
+    div.hero-posts article {
+        height:80%;
+        width:100% !important;
+        padding:0 !important;
+    }
+    div.hero-posts .elementor-post__thumbnail {
+        width: 100%;
+        height: 80%;
+        position: relative;
+        overflow: hidden;
+      }
+      
+    .site-logo img {
+        width: 55px !important;
+        height: 40px !important;
+    }  
+}
+/* Additional breakpoints and styles if needed */
+@media (max-width: 576px) {
+    .elementor-location-header {
+        height: 110px; /* Adjust the height for even smaller screens */
+    }
+     div.hero-posts article {
+        height:80%;
+        width:100% !important;
+        padding:0 !important;
+    }
+    div.hero-posts .elementor-post__thumbnail {
+        width: 100%;
+        height: 80%;
+        position: relative;
+        overflow: hidden;
+      }
+      
+}
+.right-column-links {
+    font-size: 14px;
+
+}
+.right-column-links a {
+    color: white;
+    text-decoration: 
+    
+}
+
+.right-column-links a:hover {
+    color: #f0f0f0; 
+
+}
+
+
+.megamenu-expanded DIV {
+ --widgets-spacing: 5px 20px;
+} 
+.jet-mega-menu.jet-mega-menu--layout-vertical.jet-mega-menu--sub-position-right .jet-mega-menu-sub-menu .jet-mega-menu-item>.jet-mega-menu-item__inner .jet-mega-menu-item__dropdown {
+    /* -webkit-transform: rotate(-90deg); */
+    transform: rotate(-0deg) !important; 
+}/* End custom CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('/wp-content/uploads/2024/03/Roboto-Regular-1.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Roboto Slab';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('/wp-content/uploads/2024/03/RobotoSlab-VariableFont_wght.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */

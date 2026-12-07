@@ -1,0 +1,144 @@
+{
+  "url": "https://seul.fi/",
+  "retrieved_at": "2026-12-03T08:10:21.360Z",
+  "pages": [
+    {
+      "url": "https://seul.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://seul.fi/esports-nations-cup/",
+      "file": "pages/_esports-nations-cup_.html",
+      "status": 200
+    },
+    {
+      "url": "https://seul.fi/esports-nations-cup/enc-2026-uutiset/",
+      "file": "pages/_esports-nations-cup_enc-2026-uutiset_.html",
+      "status": 200
+    },
+    {
+      "url": "https://seul.fi/esports-nations-cup/esports-nations-cup-2026-joukkueet/",
+      "file": "pages/_esports-nations-cup_esports-nations-cup-2026-joukkueet_.html",
+      "status": 200
+    },
+    {
+      "url": "https://seul.fi/e-urheilu/",
+      "file": "pages/_e-urheilu_.html",
+      "status": 200
+    },
+    {
+      "url": "https://seul.fi/mita-on-e-urheilu/",
+      "file": "pages/_mita-on-e-urheilu_.html",
+      "status": 200
+    },
+    {
+      "url": "https://seul.fi/e-urheilu/peligenret/",
+      "file": "pages/_e-urheilu_peligenret_.html",
+      "status": 200
+    },
+    {
+      "url": "https://seul.fi/e-urheilu/peligenret/fps-raiskintapelit/",
+      "file": "pages/_e-urheilu_peligenret_fps-raiskintapelit_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://seul.fi/wp-includes/blocks/cover/style.min.css?ver=7.1.5",
+      "file": "assets/seul.fi_wp-includes_blocks_cover_style.min.css_ver_7.1.5",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-includes/blocks/navigation/style.min.css?ver=7.1.5",
+      "file": "assets/seul.fi_wp-includes_blocks_navigation_style.min.css_ver_7.1.5",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/themes/luotsi2/style.css?ver=2.0",
+      "file": "assets/seul.fi_wp-content_themes_luotsi2_style.css_ver_2.0",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/themes/luotsi2/assets/css/main.css?ver=1764745508",
+      "file": "assets/seul.fi_wp-content_themes_luotsi2_assets_css_main.css_ver_1764745508",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/plugins/simple-lightbox/client/css/app.css?ver=2.9.5",
+      "file": "assets/seul.fi_wp-content_plugins_simple-lightbox_client_css_app.css_ver_2.9.5",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/plugins/search-filter-pro/assets-v1/frontend/app.css?ver=7.1.5",
+      "file": "assets/seul.fi_wp-content_plugins_search-filter-pro_assets-v1_frontend_app.css_ver_7.1.5",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/uploads/search-filter/style.css?ver=24",
+      "file": "assets/seul.fi_wp-content_uploads_search-filter_style.css_ver_24",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/plugins/search-filter/assets-v1/frontend/components/combobox.css?ver=7.1.5",
+      "file": "assets/seul.fi_wp-content_plugins_search-filter_assets-v1_frontend_components_combobox.css_ver_7.1.5",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/plugins/search-filter/assets-v1/frontend/components/date-picker.css?ver=7.1.5",
+      "file": "assets/seul.fi_wp-content_plugins_search-filter_assets-v1_frontend_components_date-picker.css_ver_7.1.5",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/plugins/search-filter-pro/assets-v1/frontend/components/range.css?ver=7.1.5",
+      "file": "assets/seul.fi_wp-content_plugins_search-filter-pro_assets-v1_frontend_components_range.css_ver_7.1.5",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/plugins/gdpr-cookie-compliance/dist/styles/gdpr-main-nf.css?ver=5.3.2",
+      "file": "assets/seul.fi_wp-content_plugins_gdpr-cookie-compliance_dist_styles_gdpr-main-nf.css_ver_5.3.2",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://seul.fi/wp-content/uploads/2025/11/seul-emblem-150x150.png",
+      "file": "assets/seul.fi_wp-content_uploads_2025_11_seul-emblem-150x150.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://seul.fi/wp-content/uploads/2025/11/seul-emblem-300x300.png",
+      "file": "assets/seul.fi_wp-content_uploads_2025_11_seul-emblem-300x300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://seul.fi/wp-content/uploads/2025/11/logo-white.svg",
+      "file": "assets/seul.fi_wp-content_uploads_2025_11_logo-white.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://seul.fi/wp-content/uploads/2025/11/nontoxlogo-01-300x200-white-1.svg",
+      "file": "assets/seul.fi_wp-content_uploads_2025_11_nontoxlogo-01-300x200-white-1.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://seul.fi/wp-content/uploads/2025/11/eef-logo-frontpage.png",
+      "file": "assets/seul.fi_wp-content_uploads_2025_11_eef-logo-frontpage.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://seul.fi/wp-content/uploads/2025/11/logo-white-footer-768x375-1.png",
+      "file": "assets/seul.fi_wp-content_uploads_2025_11_logo-white-footer-768x375-1.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://seul.fi/wp-content/plugins/gdpr-cookie-compliance/dist/images/gdpr-logo.png",
+      "file": "assets/seul.fi_wp-content_plugins_gdpr-cookie-compliance_dist_images_gdpr-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://seul.fi/wp-content/uploads/2025/11/seul-kuva-2-scaled.jpg",
+      "file": "assets/seul.fi_wp-content_uploads_2025_11_seul-kuva-2-scaled.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

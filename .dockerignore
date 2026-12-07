@@ -1,0 +1,8 @@
+node_modules
+.data
+out
+logs
+.next
+test-results
+playwright-report
+.git

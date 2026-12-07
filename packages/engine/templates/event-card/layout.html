@@ -1,0 +1,15 @@
+<div class="event">
+  <div class="top">
+    <div class="logo" data-slot="logo" data-kind="logo">{{{logo}}}</div>
+    {{#if logos}}<div class="logos" data-slot="logos" data-kind="logo">{{#each logos}}{{{this}}}{{/each}}</div>{{/if}}
+  </div>
+  <div class="main">
+    <p class="type" data-slot="type" data-kind="meta">{{type}}</p>
+    <h1 class="name" data-slot="name" data-kind="headline">{{name}}</h1>
+  </div>
+  <div class="facts">
+    <hr class="rule">
+    <p class="time" data-slot="time" data-kind="body">{{time}}</p>
+    <p class="place" data-slot="place" data-kind="body">{{place}}</p>
+  </div>
+</div>

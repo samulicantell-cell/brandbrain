@@ -1,0 +1,209 @@
+{
+  "url": "https://ilves.com/",
+  "retrieved_at": "2026-12-03T08:08:49.565Z",
+  "pages": [
+    {
+      "url": "https://www.ilves.com/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilves.com/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilves.com/ottelut-2026-27/",
+      "file": "pages/_ottelut-2026-27_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilves.com/otteluliput/",
+      "file": "pages/_otteluliput_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilves.com/otteluinfo/",
+      "file": "pages/_otteluinfo_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilves.com/kevatkausikortti/",
+      "file": "pages/_kevatkausikortti_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilves.com/kausikorttiedut/",
+      "file": "pages/_kausikorttiedut_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.ilves.com/aitiot-otteluihin/",
+      "file": "pages/_aitiot-otteluihin_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.ilves.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.6",
+      "file": "assets/www.ilves.com_wp-content_plugins_contact-form-7_includes_css_styles.css_ver_6.2.6",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/themes/Impreza-child/css/style.min.css?ver=7.1.5",
+      "file": "assets/www.ilves.com_wp-content_themes_Impreza-child_css_style.min.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/themes/Impreza/css/style.min.css?ver=9.5",
+      "file": "assets/www.ilves.com_wp-content_themes_Impreza_css_style.min.css_ver_9.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/themes/Impreza-child/style.css?ver=9.5",
+      "file": "assets/www.ilves.com_wp-content_themes_Impreza-child_style.css_ver_9.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.ilves.com/fav/apple-touch-icon.png",
+      "file": "assets/www.ilves.com_fav_apple-touch-icon.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilves.com/fav/favicon-32x32.png",
+      "file": "assets/www.ilves.com_fav_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilves.com/fav/favicon-16x16.png",
+      "file": "assets/www.ilves.com_fav_favicon-16x16.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilves.com/fav/safari-pinned-tab.svg",
+      "file": "assets/www.ilves.com_fav_safari-pinned-tab.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/league/Liiga.webp",
+      "file": "assets/www.ilves.com_media_teams_league_Liiga.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/uploads/2026/08/j-brandt-footer-1.png",
+      "file": "assets/www.ilves.com_wp-content_uploads_2026_08_j-brandt-footer-1.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/uploads/2026/07/ilvescom-logo.png",
+      "file": "assets/www.ilves.com_wp-content_uploads_2026_07_ilvescom-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/Lukko.webp",
+      "file": "assets/www.ilves.com_media_teams_Lukko.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/Ilves.webp",
+      "file": "assets/www.ilves.com_media_teams_Ilves.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/%C3%84ss%C3%A4t.webp",
+      "file": "assets/www.ilves.com_media_teams_C3_84ss_C3_A4t.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/HPK.webp",
+      "file": "assets/www.ilves.com_media_teams_HPK.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/K%C3%A4rp%C3%A4t.webp",
+      "file": "assets/www.ilves.com_media_teams_K_C3_A4rp_C3_A4t.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/KalPa.webp",
+      "file": "assets/www.ilves.com_media_teams_KalPa.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/KooKoo.webp",
+      "file": "assets/www.ilves.com_media_teams_KooKoo.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/TPS.webp",
+      "file": "assets/www.ilves.com_media_teams_TPS.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/Jukurit.webp",
+      "file": "assets/www.ilves.com_media_teams_Jukurit.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/K-Espoo.webp",
+      "file": "assets/www.ilves.com_media_teams_K-Espoo.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/Sport.webp",
+      "file": "assets/www.ilves.com_media_teams_Sport.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/Jokerit.webp",
+      "file": "assets/www.ilves.com_media_teams_Jokerit.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/HIFK.webp",
+      "file": "assets/www.ilves.com_media_teams_HIFK.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/Tappara.webp",
+      "file": "assets/www.ilves.com_media_teams_Tappara.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/Pelicans.webp",
+      "file": "assets/www.ilves.com_media_teams_Pelicans.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/SaiPa.webp",
+      "file": "assets/www.ilves.com_media_teams_SaiPa.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/media/teams/JYP.webp",
+      "file": "assets/www.ilves.com_media_teams_JYP.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/uploads/2024/02/R62_3181-1024x682.jpg",
+      "file": "assets/www.ilves.com_wp-content_uploads_2024_02_R62_3181-1024x682.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/uploads/2024/12/1W1A8449-1024x683.jpg",
+      "file": "assets/www.ilves.com_wp-content_uploads_2024_12_1W1A8449-1024x683.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/uploads/2026/12/Ilv_Kevatkausikortit_hinnasto_27-1024x576.jpg",
+      "file": "assets/www.ilves.com_wp-content_uploads_2026_12_Ilv_Kevatkausikortit_hinnasto_27-1024x576.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.ilves.com/wp-content/uploads/2024/05/Aitiot-ilveksen-otteluihin-1024x576.jpg",
+      "file": "assets/www.ilves.com_wp-content_uploads_2024_05_Aitiot-ilveksen-otteluihin-1024x576.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

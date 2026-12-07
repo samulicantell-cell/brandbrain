@@ -1,0 +1,209 @@
+{
+  "url": "https://keusote.fi/",
+  "retrieved_at": "2026-12-03T08:11:04.824Z",
+  "pages": [
+    {
+      "url": "https://www.keusote.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.keusote.fi/digiasiointi/",
+      "file": "pages/_digiasiointi_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.keusote.fi/ammattilaiset/",
+      "file": "pages/_ammattilaiset_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.keusote.fi/?s",
+      "file": "pages/_s.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.keusote.fi/palvelut/",
+      "file": "pages/_palvelut_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.keusote.fi/palvelut/ikaantyneet/",
+      "file": "pages/_palvelut_ikaantyneet_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.keusote.fi/palvelut/ikaantyneet/asuminen-ja-hoiva/",
+      "file": "pages/_palvelut_ikaantyneet_asuminen-ja-hoiva_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.keusote.fi/palvelut/ikaantyneet/kuljetuspalvelu/",
+      "file": "pages/_palvelut_ikaantyneet_kuljetuspalvelu_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/critical-b030278293.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_critical-b030278293.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/fonts/roboto-v27-latin-regular.woff2",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_fonts_roboto-v27-latin-regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/fonts/roboto-v27-latin-regular.woff",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_fonts_roboto-v27-latin-regular.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/fonts/roboto-v27-latin-italic.woff2",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_fonts_roboto-v27-latin-italic.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/fonts/roboto-v27-latin-italic.woff",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_fonts_roboto-v27-latin-italic.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/fonts/roboto-v27-latin-500.woff2",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_fonts_roboto-v27-latin-500.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/fonts/roboto-v27-latin-500.woff",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_fonts_roboto-v27-latin-500.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.keusote.fi/favicon.ico",
+      "file": "assets/www.keusote.fi_favicon.ico",
+      "type": "image/x-icon"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/favicons/favicon-24ad87f205.svg",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_favicons_favicon-24ad87f205.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/favicons/apple-touch-icon-32e26056d5.png",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_favicons_apple-touch-icon-32e26056d5.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/favicons/safari-pinned-tab-99f4c6d072.svg",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_favicons_safari-pinned-tab-99f4c6d072.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/plugins/pwdp-keusote-editor-blocks/carousel-1/vendor/flickity.min.css?ver=2.3.0",
+      "file": "assets/www.keusote.fi_wp-content_plugins_pwdp-keusote-editor-blocks_carousel-1_vendor_flickity.min.css_ver_2.3.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/components/link-disclosure-nav-widget-cb1a9de6b1.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_components_link-disclosure-nav-widget-cb1a9de6b1.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/plugins/pwd-cookie-consent/assets/css/pwd-cookie-consent.css?ver=1.1.27",
+      "file": "assets/www.keusote.fi_wp-content_plugins_pwd-cookie-consent_assets_css_pwd-cookie-consent.css_ver_1.1.27",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/main-6d0e62b45b.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_main-6d0e62b45b.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/plugins/tablepress/css/build/default.css?ver=3.4.1",
+      "file": "assets/www.keusote.fi_wp-content_plugins_tablepress_css_build_default.css_ver_3.4.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/footer-3cb2581ea2.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_footer-3cb2581ea2.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/uploads/2021/10/DSC5622.jpg",
+      "file": "assets/www.keusote.fi_wp-content_uploads_2021_10_DSC5622.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/uploads/2025/11/Keusote_23-2000x470.jpg",
+      "file": "assets/www.keusote.fi_wp-content_uploads_2025_11_Keusote_23-2000x470.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/uploads/2025/11/Keusote_23.jpg",
+      "file": "assets/www.keusote.fi_wp-content_uploads_2025_11_Keusote_23.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/uploads/2026/01/DSC1103.jpg",
+      "file": "assets/www.keusote.fi_wp-content_uploads_2026_01_DSC1103.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/components/post-grid-4-634d381498.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_components_post-grid-4-634d381498.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/uploads/2021/10/DSC5995-420x253.jpg",
+      "file": "assets/www.keusote.fi_wp-content_uploads_2021_10_DSC5995-420x253.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/uploads/2021/10/DSC5995.jpg",
+      "file": "assets/www.keusote.fi_wp-content_uploads_2021_10_DSC5995.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/views/search-2ca3a4e217.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_views_search-2ca3a4e217.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/components/form-1-f16fff8851.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_components_form-1-f16fff8851.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/uploads/2022/01/IKVA_IKAIHMINEN_OMAINEN_HOITAJA_DSC7381-420x253.jpeg",
+      "file": "assets/www.keusote.fi_wp-content_uploads_2022_01_IKVA_IKAIHMINEN_OMAINEN_HOITAJA_DSC7381-420x253.jpeg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/uploads/2022/01/IKVA_IKAIHMINEN_OMAINEN_HOITAJA_DSC7381.jpeg",
+      "file": "assets/www.keusote.fi_wp-content_uploads_2022_01_IKVA_IKAIHMINEN_OMAINEN_HOITAJA_DSC7381.jpeg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/components/post-header-2-7aaf0f07d4.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_components_post-header-2-7aaf0f07d4.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/components/nav-sidebar-51a7438b7a.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_components_nav-sidebar-51a7438b7a.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/plugins/tablepress-c574a63556.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_plugins_tablepress-c574a63556.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.keusote.fi/wp-content/themes/keusote-2/dist/styles/components/social-share-14b001aed4.css",
+      "file": "assets/www.keusote.fi_wp-content_themes_keusote-2_dist_styles_components_social-share-14b001aed4.css",
+      "type": "text/css"
+    }
+  ],
+  "robots": "robots.txt"
+}

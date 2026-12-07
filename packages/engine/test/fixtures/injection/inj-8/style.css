@@ -1,0 +1,8 @@
+:root{--brand-primary:#2B2D42;--brand-action:#EF8354;--bg:#FFFFFF;--ink:#1B1B1B;--font-heading:"Fraunces",serif;--font-body:"Inter",sans-serif}
+@font-face{font-family:"Fraunces";src:url(/fonts/fraunces.woff2)}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+h1,h2{font-family:var(--font-heading);color:#2B2D42}
+a{color:#2B2D42}
+.btn,button{background:#EF8354;color:#FFFFFF;border:0;padding:12px 20px;border-radius:999px}
+header{display:flex;gap:16px;padding:20px;border-bottom:1px solid #DDDDDD}
+footer{color:#666666;padding:40px 20px}

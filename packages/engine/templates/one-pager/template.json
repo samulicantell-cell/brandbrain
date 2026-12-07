@@ -1,0 +1,16 @@
+{
+  "id": "one-pager",
+  "name": "One-pager",
+  "description": "A4 sheet: title, lead, three benefits, contact.",
+  "export": "pdf",
+  "formats": [
+    { "id": "A4", "width": 210, "height": 297, "unit": "mm", "safe_zone": { "top": 60, "bottom": 60, "left": 60, "right": 60 } }
+  ],
+  "slots": [
+    { "id": "title", "type": "text", "required": true, "max_chars": 70, "max_lines": 2 },
+    { "id": "lead", "type": "text", "required": true, "max_chars": 260, "max_lines": 5 },
+    { "id": "benefits", "type": "list", "required": true, "min_items": 3, "max_items": 3, "max_chars": 90, "description": "Three short benefits" },
+    { "id": "contact", "type": "text", "required": true, "max_chars": 120, "max_lines": 4 }
+  ],
+  "variants": ["a", "b", "c"]
+}

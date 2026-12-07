@@ -1,0 +1,8 @@
+{
+  "id": "clean-en-date",
+  "lang": "en",
+  "texts": {
+    "time": "Thu 11 December 2026, 18.00"
+  },
+  "expect": []
+}

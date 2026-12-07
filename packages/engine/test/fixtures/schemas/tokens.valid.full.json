@@ -1,0 +1,53 @@
+{
+  "$schema": "x",
+  "color": {
+    "a": {
+      "$type": "color",
+      "$value": "#112233"
+    },
+    "role": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.a}"
+      }
+    }
+  },
+  "typography": {
+    "heading": {
+      "$type": "fontFamily",
+      "$value": [
+        "Inter"
+      ]
+    }
+  },
+  "space": {
+    "unit": {
+      "$type": "dimension",
+      "$value": "8px"
+    }
+  },
+  "radius": {
+    "card": {
+      "$type": "dimension",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    }
+  },
+  "motion": {
+    "fast": {
+      "$type": "duration",
+      "$value": "110ms"
+    },
+    "ease": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.2,
+        0,
+        0.1,
+        1
+      ]
+    }
+  }
+}

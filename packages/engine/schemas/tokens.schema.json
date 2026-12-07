@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://brandbrain.dev/schemas/tokens.schema.json",
+  "title": "DTCG tokens (2025.10 subset)",
+  "description": "Design tokens. Groups nest; a token is an object with $value and an explicit or inherited $type. Colour roles live under color.role.",
+  "type": "object",
+  "required": ["color", "typography"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "$description": { "type": "string" },
+    "color": { "$ref": "#/$defs/group" },
+    "typography": { "$ref": "#/$defs/group" },
+    "space": { "$ref": "#/$defs/group" },
+    "radius": { "$ref": "#/$defs/group" },
+    "motion": { "$ref": "#/$defs/group" }
+  },
+  "additionalProperties": { "$ref": "#/$defs/node" },
+  "$defs": {
+    "node": { "anyOf": [{ "$ref": "#/$defs/token" }, { "$ref": "#/$defs/group" }] },
+    "group": {
+      "type": "object",
+      "not": { "required": ["$value"] },
+      "properties": { "$type": { "$ref": "#/$defs/type" }, "$description": { "type": "string" } },
+      "patternProperties": { "^[^$]": { "$ref": "#/$defs/node" } },
+      "additionalProperties": false
+    },
+    "token": {
+      "type": "object",
+      "required": ["$value"],
+      "properties": {
+        "$type": { "$ref": "#/$defs/type" },
+        "$value": {},
+        "$description": { "type": "string" },
+        "$deprecated": { "type": ["boolean", "string"] },
+        "$extensions": { "type": "object" }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": { "properties": { "$type": { "const": "color" } }, "required": ["$type"] },
+          "then": {
+            "properties": {
+              "$value": {
+                "anyOf": [
+                  { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$" },
+                  { "type": "string", "pattern": "^\\{[a-zA-Z0-9_.-]+\\}$" },
+                  { "type": "object", "required": ["colorSpace", "components"] }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "$type": { "const": "dimension" } }, "required": ["$type"] },
+          "then": {
+            "properties": {
+              "$value": {
+                "anyOf": [
+                  { "type": "string", "pattern": "^-?[0-9.]+(px|rem|pt)$" },
+                  { "type": "string", "pattern": "^\\{[a-zA-Z0-9_.-]+\\}$" },
+                  { "type": "object", "required": ["value", "unit"] },
+                  { "type": "object", "additionalProperties": { "type": "string", "pattern": "^-?[0-9.]+(px|rem|pt)$" } }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "$type": { "const": "fontFamily" } }, "required": ["$type"] },
+          "then": { "properties": { "$value": { "anyOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" }, "minItems": 1 }] } } }
+        },
+        {
+          "if": { "properties": { "$type": { "const": "duration" } }, "required": ["$type"] },
+          "then": { "properties": { "$value": { "anyOf": [{ "type": "string", "pattern": "^[0-9.]+m?s$" }, { "type": "object", "required": ["value", "unit"] }] } } }
+        },
+        {
+          "if": { "properties": { "$type": { "const": "cubicBezier" } }, "required": ["$type"] },
+          "then": { "properties": { "$value": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 } } }
+        }
+      ]
+    },
+    "type": {
+      "enum": ["color", "dimension", "fontFamily", "fontWeight", "duration", "cubicBezier", "number", "string", "typography", "shadow", "border", "gradient", "strokeStyle", "transition"]
+    }
+  }
+}

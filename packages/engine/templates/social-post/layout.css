@@ -1,0 +1,9 @@
+.post { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: var(--bb-safe-top) var(--bb-safe-right) var(--bb-safe-bottom) var(--bb-safe-left); background: var(--bb-color-role-background); color: var(--bb-color-role-text); }
+.post.has-image .image { position: absolute; left: var(--bb-safe-left); right: var(--bb-safe-right); top: var(--bb-safe-top); bottom: calc(var(--bb-safe-bottom) + 42vw); border-radius: var(--bb-radius-card); overflow: hidden; }
+.post.has-image .image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.text { display: flex; flex-direction: column; gap: 2.2vw; max-width: 100%; }
+.keyword { font: 500 2.4vw/1.2 var(--bb-typography-body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--bb-color-derived-accent-text); max-height: 2.9vw; overflow: hidden; }
+.headline { font: 500 5.6vw/1.12 var(--bb-typography-heading); letter-spacing: -0.015em; max-height: calc(3 * 1.12 * 5.6vw); overflow: hidden; overflow-wrap: anywhere; hyphens: manual; }
+.cta { font: 600 2.6vw/1.2 var(--bb-typography-body); color: var(--bb-color-derived-on-action); background: var(--bb-color-role-action); align-self: flex-start; padding: 1.3vw 2.4vw; border-radius: var(--bb-radius-button); max-height: 5.8vw; overflow: hidden; white-space: nowrap; }
+.logo { position: absolute; top: var(--bb-safe-top); left: var(--bb-safe-left); height: 4.4vw; display: flex; align-items: center; }
+.post.has-image .logo { top: auto; bottom: var(--bb-safe-bottom); left: auto; right: var(--bb-safe-right); }

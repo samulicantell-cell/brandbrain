@@ -1,0 +1,7 @@
+{
+  "brand": "BrandBrain",
+  "names": [
+    { "canonical": "BrandBrain", "kind": "brand", "never_translate": true, "misspellings": ["Brand Brain", "Brandbrain", "brandbrain"], "inflections": { "genitive": "BrandBrainin", "partitive": "BrandBrainia", "inessive": "BrandBrainissa" } },
+    { "canonical": "Studio", "kind": "product", "never_translate": true }
+  ]
+}

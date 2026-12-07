@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: */wp-content/podscache/*
+
+Sitemap: https://seul.fi/sitemap.xml
+Sitemap: https://seul.fi/sitemap.rss

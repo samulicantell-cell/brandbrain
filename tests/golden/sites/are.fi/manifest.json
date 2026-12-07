@@ -1,0 +1,264 @@
+{
+  "url": "https://are.fi/",
+  "retrieved_at": "2026-12-03T08:07:39.961Z",
+  "pages": [
+    {
+      "url": "https://www.are.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.are.fi/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.are.fi/palvelut/",
+      "file": "pages/_palvelut_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.are.fi/palvelut/talotekniikkaurakointi/",
+      "file": "pages/_palvelut_talotekniikkaurakointi_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.are.fi/palvelut/kiinteistopalvelut/",
+      "file": "pages/_palvelut_kiinteistopalvelut_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.are.fi/palvelut/kiinteistopalvelut/tekniset-huollot/",
+      "file": "pages/_palvelut_kiinteistopalvelut_tekniset-huollot_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.are.fi/palvelut/talotekniikkaurakointi/tilamuutokset-ja-saneeraukset/",
+      "file": "pages/_palvelut_talotekniikkaurakointi_tilamuutokset-ja-saneeraukset_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.are.fi/palvelut/asiantuntijapalvelut/",
+      "file": "pages/_palvelut_asiantuntijapalvelut_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.are.fi/wp-content/plugins/evermade-blocks/build/blocks/general-card/style-index.css?ver=7.1.5",
+      "file": "assets/www.are.fi_wp-content_plugins_evermade-blocks_build_blocks_general-card_style-index.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/evermade-blocks/build/blocks/latest-news-slider/style-index.css?ver=0.7.0",
+      "file": "assets/www.are.fi_wp-content_plugins_evermade-blocks_build_blocks_latest-news-slider_style-index.css_ver_0.7.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/evermade-blocks/build/blocks/open-position-feed/style-index.css?ver=1.1.0",
+      "file": "assets/www.are.fi_wp-content_plugins_evermade-blocks_build_blocks_open-position-feed_style-index.css_ver_1.1.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/evermade-blocks/build/blocks/anchor-navigation/style-index.css?ver=7.1.5",
+      "file": "assets/www.are.fi_wp-content_plugins_evermade-blocks_build_blocks_anchor-navigation_style-index.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/polylang-pro/css/build/language-switcher.min.css?ver=1796282547",
+      "file": "assets/www.are.fi_wp-content_plugins_polylang-pro_css_build_language-switcher.min.css_ver_1796282547",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/polylang-pro/css/build/navigation-language-switcher.min.css?ver=3.9.2",
+      "file": "assets/www.are.fi_wp-content_plugins_polylang-pro_css_build_navigation-language-switcher.min.css_ver_3.9.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/evermade-blocks/build/keen-slider.min.css?ver=7.1.5",
+      "file": "assets/www.are.fi_wp-content_plugins_evermade-blocks_build_keen-slider.min.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/frontend.95d715adf317dfd3b845.css",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_frontend.95d715adf317dfd3b845.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/a7fa53f7eb23660889ae.woff2",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_a7fa53f7eb23660889ae.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/961db6ce9cd2b7a6a4bf.woff",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_961db6ce9cd2b7a6a4bf.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/b8a1a200afb30531ef91.woff2",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_b8a1a200afb30531ef91.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/6af106c8a6a45bf53d9b.woff",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_6af106c8a6a45bf53d9b.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/b11d9d425da1b0e007e3.woff2",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_b11d9d425da1b0e007e3.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/e87e2e804981588044d9.woff",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_e87e2e804981588044d9.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/b826aeda04db854d5d32.woff2",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_b826aeda04db854d5d32.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/62f349fc194681b231ef.woff",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_62f349fc194681b231ef.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/32dd81cdd3044ef642b0.woff2",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_32dd81cdd3044ef642b0.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/c8ea7f28ba4e72002459.woff",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_c8ea7f28ba4e72002459.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/15b68874f0e62639e2f2.woff2",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_15b68874f0e62639e2f2.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/themes/everberg/dist/c84310663033e885b9a6.woff",
+      "file": "assets/www.are.fi_wp-content_themes_everberg_dist_c84310663033e885b9a6.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/05/cropped-favicon-32x32.png",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_05_cropped-favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/05/cropped-favicon-192x192.png",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_05_cropped-favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/05/cropped-favicon-180x180.png",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_05_cropped-favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/06/logo.svg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_06_logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-05-400x173.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-05-400x173.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-11-400x173.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-11-400x173.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-08-400x173.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-08-400x173.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/06/logo-white.svg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_06_logo-white.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2026/10/ARE-Webinaari-800x450.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2026_10_ARE-Webinaari-800x450.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/polylang-pro/css/build/language-switcher.min.css?ver=1796282355",
+      "file": "assets/www.are.fi_wp-content_plugins_polylang-pro_css_build_language-switcher.min.css_ver_1796282355",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/06/are-brandilupaus-hero.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_06_are-brandilupaus-hero.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-09-400x173.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-09-400x173.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-10-400x173.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-10-400x173.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-07-400x173.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-07-400x173.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-01-400x173.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-01-400x173.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-02-400x173.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-02-400x173.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-08.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-08.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/polylang-pro/css/build/language-switcher.min.css?ver=1796285260",
+      "file": "assets/www.are.fi_wp-content_plugins_polylang-pro_css_build_language-switcher.min.css_ver_1796285260",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-05.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-05.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/polylang-pro/css/build/language-switcher.min.css?ver=1796285261",
+      "file": "assets/www.are.fi_wp-content_plugins_polylang-pro_css_build_language-switcher.min.css_ver_1796285261",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-11.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-11.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/plugins/polylang-pro/css/build/language-switcher.min.css?ver=1796282541",
+      "file": "assets/www.are.fi_wp-content_plugins_polylang-pro_css_build_language-switcher.min.css_ver_1796282541",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.are.fi/wp-content/uploads/2023/03/Are-header-10.jpg",
+      "file": "assets/www.are.fi_wp-content_uploads_2023_03_Are-header-10.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

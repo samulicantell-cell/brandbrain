@@ -1,0 +1,1509 @@
+{
+  "url": "https://fckiffen.fi/",
+  "retrieved_at": "2026-12-03T08:09:16.191Z",
+  "pages": [
+    {
+      "url": "https://www.fckiffen.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.fckiffen.fi/",
+      "file": "pages/_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.fckiffen.fi/blogi/",
+      "file": "pages/_blogi_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.fckiffen.fi/kiffen/",
+      "file": "pages/_kiffen_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.fckiffen.fi/kiffenin-hallitus/",
+      "file": "pages/_kiffenin-hallitus_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.fckiffen.fi/historia/",
+      "file": "pages/_historia_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.fckiffen.fi/go-kiffen-go/",
+      "file": "pages/_go-kiffen-go_.html",
+      "status": 200
+    },
+    {
+      "url": "https://www.fckiffen.fi/historia/saavutukset/",
+      "file": "pages/_historia_saavutukset_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.fckiffen.fi/wp-includes/css/dashicons.min.css?ver=7.1.5",
+      "file": "assets/www.fckiffen.fi_wp-includes_css_dashicons.min.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-includes/fonts/dashicons.ttf?99ac726223c749443b642ce33df8b800",
+      "file": "assets/www.fckiffen.fi_wp-includes_fonts_dashicons.ttf_99ac726223c749443b642ce33df8b800",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress/assets/css/sportspress.css?ver=2.7.31",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress_assets_css_sportspress.css_ver_2.7.31",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress/assets/css/icons.css?ver=2.7.26",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress_assets_css_icons.css_ver_2.7.26",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress/assets/fonts/sportspress.woff2?ddphik2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress_assets_fonts_sportspress.woff2_ddphik2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress/assets/fonts/sportspress.ttf?ddphik2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress_assets_fonts_sportspress.ttf_ddphik2",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress/assets/fonts/sportspress.woff?ddphik2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress_assets_fonts_sportspress.woff_ddphik2",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-league-menu/css/sportspress-league-menu.css?ver=2.1.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-league-menu_css_sportspress-league-menu.css_ver_",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-match-stats/css/sportspress-match-stats.css?ver=2.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-match-stats_css_sportspress-match-stats.css_ver_",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-results-matrix/css/sportspress-results-matrix.css?ver=2.6.9",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-results-matrix_css_sportspress-results-matrix.cs",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-scoreboard/css/sportspress-scoreboard.css?ver=2.6.11",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-scoreboard_css_sportspress-scoreboard.css_ver_2.",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-scoreboard/css/sportspress-scoreboard-ltr.css?ver=2.6.11",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-scoreboard_css_sportspress-scoreboard-ltr.css_ve",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-sponsors/css/sportspress-sponsors.css?ver=2.6.15",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-sponsors_css_sportspress-sponsors.css_ver_2.6.15",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-timelines/css/sportspress-timelines.css?ver=2.6",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-timelines_css_sportspress-timelines.css_ver_2.6",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-tournaments/css/sportspress-tournaments.css?ver=2.6.21",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-tournaments_css_sportspress-tournaments.css_ver_",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-tournaments/css/sportspress-tournaments-ltr.css?ver=2.6.21",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-tournaments_css_sportspress-tournaments-ltr.css_",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-tournaments/css/jquery.bracket.min.css?ver=0.11.0",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-tournaments_css_jquery.bracket.min.css_ver_0.11.",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-twitter/css/sportspress-twitter.css?ver=2.1.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-twitter_css_sportspress-twitter.css_ver_2.1.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/sportspress-pro/includes/sportspress-user-scores/css/sportspress-user-scores.css?ver=2.3",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_sportspress-pro_includes_sportspress-user-scores_css_sportspress-user-scores.css_ver_",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/plugins/mega-slider/assets/css/mega-slider.css?ver=1.0.1",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_plugins_mega-slider_assets_css_mega-slider.css_ver_1.0.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/plugins/news-widget/assets/css/news-widget.css?ver=1.0.1",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_plugins_news-widget_assets_css_news-widget.css_ver_1.0.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/plugins/social-sidebar/assets/css/social-sidebar-icons.css?ver=1.0",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_plugins_social-sidebar_assets_css_social-sidebar-icons.css_ver_1.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/plugins/social-sidebar/assets/fonts/social-sidebar.woff2?k2317i",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_plugins_social-sidebar_assets_fonts_social-sidebar.woff2_k2317i",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/plugins/social-sidebar/assets/fonts/social-sidebar.ttf?k2317i",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_plugins_social-sidebar_assets_fonts_social-sidebar.ttf_k2317i",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/plugins/social-sidebar/assets/fonts/social-sidebar.woff?k2317i",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_plugins_social-sidebar_assets_fonts_social-sidebar.woff_k2317i",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/plugins/social-sidebar/assets/css/social-sidebar.css?ver=1.0",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_plugins_social-sidebar_assets_css_social-sidebar.css_ver_1.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/plugins/social-sidebar/assets/css/skins/buttons.css?ver=1.0",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_plugins_social-sidebar_assets_css_skins_buttons.css_ver_1.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/framework.css?ver=7.1.5",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_framework.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club/style.css?ver=7.1.5",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club_style.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club-child/style.css?ver=4.2.1606066456",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club-child_style.css_ver_4.2.1606066456",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club-child/fonts/fontawesome-webfont.woff2?v=4.3.0",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club-child_fonts_fontawesome-webfont.woff2_v_4.3.0",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club-child/fonts/fontawesome-webfont.woff?v=4.3.0",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club-child_fonts_fontawesome-webfont.woff_v_4.3.0",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/themes/football-club-child/fonts/fontawesome-webfont.ttf?v=4.3.0",
+      "file": "assets/www.fckiffen.fi_wp-content_themes_football-club-child_fonts_fontawesome-webfont.ttf_v_4.3.0",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_elementor_assets_css_frontend.min.css_ver_4.4.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/css/post-14769.css?ver=1795952665",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_css_post-14769.css_ver_1795952665",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_elementor_assets_css_widget-image.min.css_ver_4.4.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/elementor-pro/assets/css/widget-video-playlist.min.css?ver=4.4.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_elementor-pro_assets_css_widget-video-playlist.min.css_ver_4.4.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/css/post-612.css?ver=1795952665",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_css_post-612.css_ver_1795952665",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1742231487",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_css_roboto.css_ver_1742231487",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1742231490",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_css_robotoslab.css_ver_1742231490",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_elementor_google-fonts_fonts_robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/cropped-Kiffen-logo-color-32x32.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_cropped-Kiffen-logo-color-32x32.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Kiffen-logo-vector-file-1908-OFFICIAL-color-1-128x95.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Kiffen-logo-vector-file-1908-OFFICIAL-color-1-128x95.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/logo-pato-128x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_logo-pato-128x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/EBK_LOGO-108x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_EBK_LOGO-108x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Tuto_logo_-118x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Tuto_logo_-118x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Kiffen-logo-color-121x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Kiffen-logo-color-121x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Atlantis_FC_logo-128x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Atlantis_FC_logo-128x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/HIFK-logo-113x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_HIFK-logo-113x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/PPJ-logo-128x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_PPJ-logo-128x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Espoon_Palloseura_logo-EPS-89x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Espoon_Palloseura_logo-EPS-89x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/tuwe-jp-logo-122x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_tuwe-jp-logo-122x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Gnistan_logo-128x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Gnistan_logo-128x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/PaiHa-logo-128x128.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_PaiHa-logo-128x128.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Satama-02-1-300x137.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Satama-02-1-300x137.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/etko_brewing-300x115.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_etko_brewing-300x115.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/toolo_sport-260x300.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_toolo_sport-260x300.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Rost-uusi-300x182.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Rost-uusi-300x182.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Molten_128-300x116.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Molten_128-300x116.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/CardPlus_logo-300x78.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_CardPlus_logo-300x78.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Kiffen-logo-vector-file-1908-OFFICIAL-color-1-300x223.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Kiffen-logo-vector-file-1908-OFFICIAL-color-1-300x223.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+      "file": "assets/www.fckiffen.fi_wp-includes_css_dist_block-library_style.min.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/wpforms/assets/pro/css/fields/content/frontend.min.css?ver=2.0.5.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_wpforms_assets_pro_css_fields_content_frontend.min.css_ver_2.0.5.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/wpforms/assets/pro/css/fields/entry-preview.min.css?ver=2.0.5.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_wpforms_assets_pro_css_fields_entry-preview.min.css_ver_2.0.5.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/wpforms/assets/css/frontend/modern/wpforms-full.min.css?ver=2.0.5.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_wpforms_assets_css_frontend_modern_wpforms-full.min.css_ver_2.0.5.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/plugins/wpforms/assets/pro/css/frontend/modern/wpforms-full.min.css?ver=2.0.5.2",
+      "file": "assets/www.fckiffen.fi_wp-content_plugins_wpforms_assets_pro_css_frontend_modern_wpforms-full.min.css_ver_2.0.5.2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Kiffen-logo-ISO-1908-COLOR-300x234.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Kiffen-logo-ISO-1908-COLOR-300x234.webp",
+      "type": "image/webp"
+    },
+    {
+      "url": "https://www.fckiffen.fi/wp-content/uploads/Kiffen-logo-vector-file-1908-OFFICIAL-color.webp",
+      "file": "assets/www.fckiffen.fi_wp-content_uploads_Kiffen-logo-vector-file-1908-OFFICIAL-color.webp",
+      "type": "image/webp"
+    }
+  ],
+  "robots": "robots.txt"
+}

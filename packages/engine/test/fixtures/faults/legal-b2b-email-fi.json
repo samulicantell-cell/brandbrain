@@ -1,0 +1,10 @@
+{
+  "id": "legal-b2b-email-fi",
+  "lang": "fi",
+  "texts": {
+    "body": "Uutiskirje: kerromme, mitä talven erään kuuluu."
+  },
+  "expect": [
+    "legal.b2b-email"
+  ]
+}

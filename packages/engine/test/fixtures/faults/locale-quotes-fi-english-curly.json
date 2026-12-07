@@ -1,0 +1,10 @@
+{
+  "id": "locale-quotes-fi-english-curly",
+  "lang": "fi",
+  "texts": {
+    "body": "Hän sanoi “tervetuloa” meille"
+  },
+  "expect": [
+    "locale.quotes"
+  ]
+}

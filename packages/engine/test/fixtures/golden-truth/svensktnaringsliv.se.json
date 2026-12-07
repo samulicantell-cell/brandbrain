@@ -1,0 +1,41 @@
+{
+  "guideline_url": "https://www.svensktnaringsliv.se/om_oss/grafisk-profil/hela-grafiska-profilen/q9k43y_grafisk-manual-2021_1171223.html/HP-SN-grafiskmanual-2021-v01.pdf",
+  "verified": false,
+  "name": "Svenskt Näringsliv",
+  "lang": "sv",
+  "logo": "/_next/image",
+  "primary": "#EA8F12",
+  "palette": [
+    "#EA8F12",
+    "#33414E",
+    "#1E262E",
+    "#EFF2F5",
+    "#62717F",
+    "#DEE4EA",
+    "#856F25",
+    "#C3A325"
+  ],
+  "fonts": {
+    "heading": null,
+    "body": null,
+    "all": []
+  },
+  "source": "guideline",
+  "guideline_pages": 47,
+  "drafted_at": "2026-12-03",
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#FFFFFF",
+    "#000000",
+    "#CFD4D8",
+    "#62717F",
+    "#33414E",
+    "#EA8F12"
+  ],
+  "site_fonts": [
+    "fontLabGrotesque",
+    "fontPlayfairDisplay",
+    "fontRobotoCondensed",
+    "fontLabGrotesque Fallback"
+  ]
+}

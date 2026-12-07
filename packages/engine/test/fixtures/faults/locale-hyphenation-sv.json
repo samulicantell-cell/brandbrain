@@ -1,0 +1,10 @@
+{
+  "id": "locale-hyphenation-sv",
+  "lang": "sv",
+  "texts": {
+    "headline": "Bastutextilkollektionen för vinterbadare"
+  },
+  "expect": [
+    "locale.hyphenation"
+  ]
+}

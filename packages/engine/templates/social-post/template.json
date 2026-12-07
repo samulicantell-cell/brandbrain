@@ -1,0 +1,18 @@
+{
+  "id": "social-post",
+  "name": "Social post",
+  "description": "One image-led post for Instagram, Facebook or LinkedIn.",
+  "export": "png",
+  "formats": [
+    { "id": "1:1", "width": 1080, "height": 1080, "safe_zone": { "top": 72, "bottom": 72, "left": 72, "right": 72 } },
+    { "id": "4:5", "width": 1080, "height": 1350, "safe_zone": { "top": 72, "bottom": 72, "left": 72, "right": 72 } },
+    { "id": "9:16", "width": 1080, "height": 1920, "safe_zone": { "top": 250, "bottom": 340, "left": 72, "right": 72 } }
+  ],
+  "slots": [
+    { "id": "keyword", "type": "text", "required": false, "max_chars": 24, "max_lines": 1, "description": "One word that names the kind of post" },
+    { "id": "headline", "type": "text", "required": true, "max_chars": 70, "max_lines": 3 },
+    { "id": "image", "type": "image", "required": false, "description": "Photo or illustration; alt text in image_alt" },
+    { "id": "cta", "type": "text", "required": false, "max_chars": 30, "max_lines": 1 }
+  ],
+  "variants": ["a", "b", "c"]
+}

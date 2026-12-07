@@ -1,0 +1,1139 @@
+{
+  "url": "https://turunurheiluliitto.fi/",
+  "retrieved_at": "2026-12-03T07:59:42.862Z",
+  "pages": [
+    {
+      "url": "https://turunurheiluliitto.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/",
+      "file": "pages/_keilailu.html",
+      "status": 200
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/",
+      "file": "pages/_lentopallo.html",
+      "status": 200
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/",
+      "file": "pages/_nyrkkeily.html",
+      "status": 200
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/",
+      "file": "pages/_pyoraily.html",
+      "status": 200
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/",
+      "file": "pages/_triathlon.html",
+      "status": 200
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/",
+      "file": "pages/_uinti.html",
+      "status": 200
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/",
+      "file": "pages/_yleisurheilu.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.6.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_plugins_instagram-feed-pro_css_sbi-styles.min.css_ver_6.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/grid-system.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_grid-system.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/style.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_style.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_fonts_icomoon.woff_v_1.7",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/fonts/icomoon.ttf?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_fonts_icomoon.ttf_v_1.7",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/elements/element-post-grid.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_elements_element-post-grid.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/elements/element-clients.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_elements_element-clients.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans%3A300%2C400%2C600%2C700&#038;subset=latin%2Clatin-ext&#038;display=swap",
+      "file": "assets/fonts.googleapis.com_css_family_Open_Sans_3A300_2C400_2C600_2C700_038_subset_latin_2Clatin-ext_038_display_swap",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4gaVc.ttf",
+      "file": "assets/fonts.gstatic.com_s_opensans_v44_memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4gaVc.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVc.ttf",
+      "file": "assets/fonts.gstatic.com_s_opensans_v44_memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVc.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4gaVc.ttf",
+      "file": "assets/fonts.gstatic.com_s_opensans_v44_memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4gaVc.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVc.ttf",
+      "file": "assets/fonts.gstatic.com_s_opensans_v44_memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVc.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/responsive.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_responsive.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/skin-material.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_skin-material.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/uploads/salient/menu-dynamic.css?ver=47707",
+      "file": "assets/turunurheiluliitto.fi_wp-content_uploads_salient_menu-dynamic.css_ver_47707",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_plugins_js_composer.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/uploads/salient/salient-dynamic-styles-multi-id-1.css?ver=35192",
+      "file": "assets/turunurheiluliitto.fi_wp-content_uploads_salient_salient-dynamic-styles-multi-id-1.css_ver_35192",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/uploads/2022/10/cropped-tuul_favicon-32x32.png",
+      "file": "assets/turunurheiluliitto.fi_wp-content_uploads_2022_10_cropped-tuul_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/uploads/2022/10/cropped-tuul_favicon-192x192.png",
+      "file": "assets/turunurheiluliitto.fi_wp-content_uploads_2022_10_cropped-tuul_favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/uploads/2022/10/cropped-tuul_favicon-180x180.png",
+      "file": "assets/turunurheiluliitto.fi_wp-content_uploads_2022_10_cropped-tuul_favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/font-awesome.min.css?ver=4.7.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_font-awesome.min.css_ver_4.7.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/fonts/fontawesome-webfont.woff?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_fonts_fontawesome-webfont.woff_v_4.2",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/fonts/fontawesome-webfont.ttf?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_fonts_fontawesome-webfont.ttf_v_4.2",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_style-non-critical.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_plugins_jquery.fancybox.css_ver_3.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_off-canvas_core.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/themes/salient/css/build/off-canvas/simple-dropdown.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_wp-content_themes_salient_css_build_off-canvas_simple-dropdown.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/uploads/2022/10/tuul_tunnus_musta_500.png",
+      "file": "assets/turunurheiluliitto.fi_wp-content_uploads_2022_10_tuul_tunnus_musta_500.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/uploads/2022/10/tuul_tunnus_keltainen_500.png",
+      "file": "assets/turunurheiluliitto.fi_wp-content_uploads_2022_10_tuul_tunnus_keltainen_500.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/wp-content/uploads/2022/12/Urheilu-Mehila%CC%88inen-logo-780.png",
+      "file": "assets/turunurheiluliitto.fi_wp-content_uploads_2022_12_Urheilu-Mehila_CC_88inen-logo-780.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.6.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_plugins_instagram-feed-pro_css_sbi-styles.min.css_ver_6.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/grid-system.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_grid-system.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/style.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_style.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_fonts_icomoon.woff_v_1.7",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/fonts/icomoon.ttf?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_fonts_icomoon.ttf_v_1.7",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/elements/element-post-grid.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_elements_element-post-grid.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/elements/element-clients.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_elements_element-clients.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/responsive.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_responsive.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/plugins/flickity.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_plugins_flickity.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/skin-material.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_skin-material.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/salient/menu-dynamic.css?ver=61061",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_salient_menu-dynamic.css_ver_61061",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_plugins_js_composer.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/salient/salient-dynamic-styles-multi-id-3.css?ver=39315",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_salient_salient-dynamic-styles-multi-id-3.css_ver_39315",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/cropped-tuul_favicon-32x32.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_cropped-tuul_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/cropped-tuul_favicon-192x192.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_cropped-tuul_favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/cropped-tuul_favicon-180x180.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_cropped-tuul_favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/font-awesome.min.css?ver=4.7.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_font-awesome.min.css_ver_4.7.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/fonts/fontawesome-webfont.woff?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_fonts_fontawesome-webfont.woff_v_4.2",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/fonts/fontawesome-webfont.ttf?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_fonts_fontawesome-webfont.ttf_v_4.2",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Abril%20Fatface:regular&#038;subset=latin&#038;ver=8.7.3",
+      "file": "assets/fonts.googleapis.com_css_family_Abril_20Fatface_regular_038_subset_latin_038_ver_8.7.3",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/abrilfatface/v25/zOL64pLDlL1D99S8g8PtiKchq-dmiA.ttf",
+      "file": "assets/fonts.gstatic.com_s_abrilfatface_v25_zOL64pLDlL1D99S8g8PtiKchq-dmiA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_style-non-critical.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_plugins_jquery.fancybox.css_ver_3.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_off-canvas_core.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/themes/salient/css/build/off-canvas/simple-dropdown.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_themes_salient_css_build_off-canvas_simple-dropdown.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/tuul_keilailu_logo_musta_300.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_tuul_keilailu_logo_musta_300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/tuul_keilailu_logo_keltainen_300.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_tuul_keilailu_logo_keltainen_300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/tuul_tunnus_musta_500.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_tuul_tunnus_musta_500.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/keilailu_header5.994d115e76ce4a8c808030cdf9896877.jpg",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_keilailu_header5.994d115e76ce4a8c808030cdf9896877.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/keilailu_header3.994d115e76ce4a8c808030cdf9896877.jpg",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_keilailu_header3.994d115e76ce4a8c808030cdf9896877.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/keilailu_header6.994d115e76ce4a8c808030cdf9896877.jpg",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_keilailu_header6.994d115e76ce4a8c808030cdf9896877.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/keilailu_header1.994d115e76ce4a8c808030cdf9896877.jpg",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_keilailu_header1.994d115e76ce4a8c808030cdf9896877.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/skl_logo_nettisivu2.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_skl_logo_nettisivu2.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/logo.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/kupittaan-keilahalli-logo.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_kupittaan-keilahalli-logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/cropped-rengasplogopieni-2.jpg",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_cropped-rengasplogopieni-2.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/keilailu/wp-content/uploads/sites/3/2022/12/tuul_keilailu_logo_keltainen_600.png",
+      "file": "assets/turunurheiluliitto.fi_keilailu_wp-content_uploads_sites_3_2022_12_tuul_keilailu_logo_keltainen_600.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.6.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_plugins_instagram-feed-pro_css_sbi-styles.min.css_ver_6.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/grid-system.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_grid-system.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/style.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_style.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_fonts_icomoon.woff_v_1.7",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/fonts/icomoon.ttf?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_fonts_icomoon.ttf_v_1.7",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/elements/element-post-grid.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_elements_element-post-grid.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/elements/element-clients.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_elements_element-clients.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/responsive.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_responsive.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/skin-material.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_skin-material.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/salient/menu-dynamic.css?ver=41846",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_salient_menu-dynamic.css_ver_41846",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_plugins_js_composer.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/salient/salient-dynamic-styles-multi-id-4.css?ver=51466",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_salient_salient-dynamic-styles-multi-id-4.css_ver_51466",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/2022/12/cropped-tuul_favicon-32x32.png",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_2022_12_cropped-tuul_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/2022/12/cropped-tuul_favicon-192x192.png",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_2022_12_cropped-tuul_favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/2022/12/cropped-tuul_favicon-180x180.png",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_2022_12_cropped-tuul_favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/font-awesome.min.css?ver=4.7.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_font-awesome.min.css_ver_4.7.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/fonts/fontawesome-webfont.woff?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_fonts_fontawesome-webfont.woff_v_4.2",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/fonts/fontawesome-webfont.ttf?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_fonts_fontawesome-webfont.ttf_v_4.2",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/plugins/flickity.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_plugins_flickity.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_style-non-critical.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_plugins_jquery.fancybox.css_ver_3.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_off-canvas_core.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/themes/salient/css/build/off-canvas/simple-dropdown.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_themes_salient_css_build_off-canvas_simple-dropdown.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/2022/12/tuul_lentopallo_logo_musta_300.png",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_2022_12_tuul_lentopallo_logo_musta_300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/2022/12/tuul_lentopallo_logo_keltainen_300.png",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_2022_12_tuul_lentopallo_logo_keltainen_300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/2022/12/tuul_tunnus_musta_500.png",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_2022_12_tuul_tunnus_musta_500.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/lentopallo/wp-content/uploads/sites/4/2022/12/Stadium-Logo.2be2ddc2d9a084bbc082a9e6b15cd535.png",
+      "file": "assets/turunurheiluliitto.fi_lentopallo_wp-content_uploads_sites_4_2022_12_Stadium-Logo.2be2ddc2d9a084bbc082a9e6b15cd535.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.6.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_plugins_instagram-feed-pro_css_sbi-styles.min.css_ver_6.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/grid-system.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_grid-system.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/style.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_style.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_fonts_icomoon.woff_v_1.7",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/fonts/icomoon.ttf?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_fonts_icomoon.ttf_v_1.7",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/elements/element-post-grid.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_elements_element-post-grid.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/responsive.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_responsive.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/skin-material.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_skin-material.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/uploads/sites/2/salient/menu-dynamic.css?ver=90709",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_uploads_sites_2_salient_menu-dynamic.css_ver_90709",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_plugins_js_composer.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/uploads/sites/2/salient/salient-dynamic-styles-multi-id-2.css?ver=89079",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_uploads_sites_2_salient_salient-dynamic-styles-multi-id-2.css_ver_89079",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/uploads/sites/2/2022/10/cropped-tuul_favicon-32x32.png",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_uploads_sites_2_2022_10_cropped-tuul_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/uploads/sites/2/2022/10/cropped-tuul_favicon-192x192.png",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_uploads_sites_2_2022_10_cropped-tuul_favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/uploads/sites/2/2022/10/cropped-tuul_favicon-180x180.png",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_uploads_sites_2_2022_10_cropped-tuul_favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/font-awesome.min.css?ver=4.7.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_font-awesome.min.css_ver_4.7.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/fonts/fontawesome-webfont.woff?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_fonts_fontawesome-webfont.woff_v_4.2",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/fonts/fontawesome-webfont.ttf?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_fonts_fontawesome-webfont.ttf_v_4.2",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/plugins/flickity.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_plugins_flickity.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_style-non-critical.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_plugins_jquery.fancybox.css_ver_3.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_off-canvas_core.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/themes/salient/css/build/off-canvas/simple-dropdown.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_themes_salient_css_build_off-canvas_simple-dropdown.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/uploads/sites/2/2022/10/tuul_nyrkkeily_musta-300.png",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_uploads_sites_2_2022_10_tuul_nyrkkeily_musta-300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/uploads/sites/2/2022/10/tuul_nyrkkeily_keltainen-300.png",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_uploads_sites_2_2022_10_tuul_nyrkkeily_keltainen-300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/nyrkkeily/wp-content/uploads/sites/2/2022/10/kamppailija-_ei_kiusaa_logo.jpg",
+      "file": "assets/turunurheiluliitto.fi_nyrkkeily_wp-content_uploads_sites_2_2022_10_kamppailija-_ei_kiusaa_logo.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.6.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_plugins_instagram-feed-pro_css_sbi-styles.min.css_ver_6.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/grid-system.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_grid-system.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/style.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_style.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_fonts_icomoon.woff_v_1.7",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/fonts/icomoon.ttf?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_fonts_icomoon.ttf_v_1.7",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/elements/element-post-grid.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_elements_element-post-grid.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/responsive.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_responsive.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/plugins/flickity.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_plugins_flickity.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/skin-material.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_skin-material.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/salient/menu-dynamic.css?ver=52732",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_salient_menu-dynamic.css_ver_52732",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_plugins_js_composer.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/salient/salient-dynamic-styles-multi-id-6.css?ver=24064",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_salient_salient-dynamic-styles-multi-id-6.css_ver_24064",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/cropped-tuul_favicon-32x32.png",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_cropped-tuul_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/cropped-tuul_favicon-192x192.png",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_cropped-tuul_favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/cropped-tuul_favicon-180x180.png",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_cropped-tuul_favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/font-awesome.min.css?ver=4.7.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_font-awesome.min.css_ver_4.7.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/fonts/fontawesome-webfont.woff?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_fonts_fontawesome-webfont.woff_v_4.2",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/fonts/fontawesome-webfont.ttf?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_fonts_fontawesome-webfont.ttf_v_4.2",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_style-non-critical.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_plugins_jquery.fancybox.css_ver_3.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_off-canvas_core.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/themes/salient/css/build/off-canvas/simple-dropdown.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_themes_salient_css_build_off-canvas_simple-dropdown.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/tuul_pyoraily_musta-300px.png",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_tuul_pyoraily_musta-300px.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/tuul_pyoraily_keltainen-300px.png",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_tuul_pyoraily_keltainen-300px.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/MSTS-logo.2c9bb644851525dee17ab80dc5e68928.jpg",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_MSTS-logo.2c9bb644851525dee17ab80dc5e68928.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/j-simola-logo.aef2e54b374415bb0da26435bcd0e87a.png",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_j-simola-logo.aef2e54b374415bb0da26435bcd0e87a.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/bioracer-logo.aef2e54b374415bb0da26435bcd0e87a.png",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_bioracer-logo.aef2e54b374415bb0da26435bcd0e87a.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2024/10/logo-ilmanpuhnroa-300x60.png",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2024_10_logo-ilmanpuhnroa-300x60.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/pyoraily/wp-content/uploads/sites/6/2023/01/Autokeskus_logo_sin.2c9bb644851525dee17ab80dc5e68928.jpg",
+      "file": "assets/turunurheiluliitto.fi_pyoraily_wp-content_uploads_sites_6_2023_01_Autokeskus_logo_sin.2c9bb644851525dee17ab80dc5e68928.j",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.6.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_plugins_instagram-feed-pro_css_sbi-styles.min.css_ver_6.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/grid-system.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_grid-system.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/style.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_style.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_fonts_icomoon.woff_v_1.7",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/fonts/icomoon.ttf?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_fonts_icomoon.ttf_v_1.7",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/elements/element-fancy-box.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_elements_element-fancy-box.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/elements/element-post-grid.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_elements_element-post-grid.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/elements/element-clients.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_elements_element-clients.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/responsive.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_responsive.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/skin-material.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_skin-material.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/uploads/sites/7/salient/menu-dynamic.css?ver=68887",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_uploads_sites_7_salient_menu-dynamic.css_ver_68887",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_plugins_js_composer.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/uploads/sites/7/salient/salient-dynamic-styles-multi-id-7.css?ver=38452",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_uploads_sites_7_salient_salient-dynamic-styles-multi-id-7.css_ver_38452",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/uploads/sites/7/2023/01/cropped-tuul_favicon-32x32.png",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_uploads_sites_7_2023_01_cropped-tuul_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/uploads/sites/7/2023/01/cropped-tuul_favicon-192x192.png",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_uploads_sites_7_2023_01_cropped-tuul_favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/uploads/sites/7/2023/01/cropped-tuul_favicon-180x180.png",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_uploads_sites_7_2023_01_cropped-tuul_favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/font-awesome.min.css?ver=4.7.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_font-awesome.min.css_ver_4.7.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/fonts/fontawesome-webfont.woff?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_fonts_fontawesome-webfont.woff_v_4.2",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/fonts/fontawesome-webfont.ttf?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_fonts_fontawesome-webfont.ttf_v_4.2",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_style-non-critical.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_plugins_jquery.fancybox.css_ver_3.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_off-canvas_core.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/themes/salient/css/build/off-canvas/simple-dropdown.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_themes_salient_css_build_off-canvas_simple-dropdown.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/uploads/sites/7/2023/01/tuul_triathlon_musta_300.png",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_uploads_sites_7_2023_01_tuul_triathlon_musta_300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/triathlon/wp-content/uploads/sites/7/2023/01/tuul_triathlon_keltainen_300.png",
+      "file": "assets/turunurheiluliitto.fi_triathlon_wp-content_uploads_sites_7_2023_01_tuul_triathlon_keltainen_300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.6.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_plugins_instagram-feed-pro_css_sbi-styles.min.css_ver_6.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/grid-system.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_grid-system.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/style.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_style.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_fonts_icomoon.woff_v_1.7",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/fonts/icomoon.ttf?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_fonts_icomoon.ttf_v_1.7",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/responsive.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_responsive.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/skin-material.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_skin-material.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/uploads/sites/9/salient/menu-dynamic.css?ver=58439",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_uploads_sites_9_salient_menu-dynamic.css_ver_58439",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_plugins_js_composer.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/uploads/sites/9/salient/salient-dynamic-styles-multi-id-9.css?ver=5702",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_uploads_sites_9_salient_salient-dynamic-styles-multi-id-9.css_ver_5702",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/uploads/sites/9/2022/10/cropped-tuul_favicon-32x32.png",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_uploads_sites_9_2022_10_cropped-tuul_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/uploads/sites/9/2022/10/cropped-tuul_favicon-192x192.png",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_uploads_sites_9_2022_10_cropped-tuul_favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/uploads/sites/9/2022/10/cropped-tuul_favicon-180x180.png",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_uploads_sites_9_2022_10_cropped-tuul_favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_style-non-critical.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_plugins_jquery.fancybox.css_ver_3.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_off-canvas_core.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/themes/salient/css/build/off-canvas/simple-dropdown.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_themes_salient_css_build_off-canvas_simple-dropdown.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/uploads/sites/9/2024/12/tuul_uinti_300_black_2.png",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_uploads_sites_9_2024_12_tuul_uinti_300_black_2.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/uinti/wp-content/uploads/sites/9/2024/12/tuul_uinti_300_yellow_2.png",
+      "file": "assets/turunurheiluliitto.fi_uinti_wp-content_uploads_sites_9_2024_12_tuul_uinti_300_yellow_2.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.6.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_plugins_instagram-feed-pro_css_sbi-styles.min.css_ver_6.6.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/grid-system.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_grid-system.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/style.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_style.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_fonts_icomoon.woff_v_1.7",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/fonts/icomoon.ttf?v=1.7",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_fonts_icomoon.ttf_v_1.7",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/elements/element-post-grid.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_elements_element-post-grid.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/elements/element-clients.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_elements_element-clients.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/responsive.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_responsive.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/plugins/flickity.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_plugins_flickity.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/skin-material.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_skin-material.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/uploads/sites/8/salient/menu-dynamic.css?ver=90299",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_uploads_sites_8_salient_menu-dynamic.css_ver_90299",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_plugins_js_composer.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/uploads/sites/8/salient/salient-dynamic-styles-multi-id-8.css?ver=50836",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_uploads_sites_8_salient_salient-dynamic-styles-multi-id-8.css_ver_50836",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/uploads/sites/8/2023/01/cropped-tuul_favicon-32x32.png",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_uploads_sites_8_2023_01_cropped-tuul_favicon-32x32.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/uploads/sites/8/2023/01/cropped-tuul_favicon-192x192.png",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_uploads_sites_8_2023_01_cropped-tuul_favicon-192x192.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/uploads/sites/8/2023/01/cropped-tuul_favicon-180x180.png",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_uploads_sites_8_2023_01_cropped-tuul_favicon-180x180.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/font-awesome.min.css?ver=4.7.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_font-awesome.min.css_ver_4.7.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/fonts/fontawesome-webfont.woff?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_fonts_fontawesome-webfont.woff_v_4.2",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/fonts/fontawesome-webfont.ttf?v=4.2",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_fonts_fontawesome-webfont.ttf_v_4.2",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_style-non-critical.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_plugins_jquery.fancybox.css_ver_3.3.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_off-canvas_core.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/themes/salient/css/build/off-canvas/simple-dropdown.css?ver=18.2.1",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_themes_salient_css_build_off-canvas_simple-dropdown.css_ver_18.2.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/uploads/sites/8/2023/01/tuul_yleisurheilu_musta-300px.png",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_uploads_sites_8_2023_01_tuul_yleisurheilu_musta-300px.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/uploads/sites/8/2023/01/tuul_yu_keltainen-300px.png",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_uploads_sites_8_2023_01_tuul_yu_keltainen-300px.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://turunurheiluliitto.fi/yleisurheilu/wp-content/uploads/sites/8/2023/01/Tilastopaja_logo.png",
+      "file": "assets/turunurheiluliitto.fi_yleisurheilu_wp-content_uploads_sites_8_2023_01_Tilastopaja_logo.png",
+      "type": "image/png"
+    }
+  ],
+  "robots": "robots.txt"
+}

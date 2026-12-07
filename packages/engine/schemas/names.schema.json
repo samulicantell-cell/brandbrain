@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://brandbrain.dev/schemas/names.schema.json",
+  "title": "Names",
+  "description": "Canonical names and their Finnish inflections. The checker uses these for spelling and inflection rules.",
+  "type": "object",
+  "required": ["brand", "names"],
+  "properties": {
+    "brand": { "type": "string", "minLength": 1 },
+    "names": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["canonical"],
+        "properties": {
+          "canonical": { "type": "string", "minLength": 1 },
+          "kind": { "enum": ["brand", "product", "service", "person", "place", "other"] },
+          "never_translate": { "type": "boolean" },
+          "inflections": {
+            "type": "object",
+            "description": "Finnish cases: nominative, genitive, partitive, inessive, elative, illative, adessive, ablative, allative, essive, translative",
+            "additionalProperties": { "type": "string" }
+          },
+          "misspellings": { "type": "array", "items": { "type": "string" } }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,10 @@
+{
+  "id": "terms-banned-never-say",
+  "lang": "en",
+  "texts": {
+    "body": "Unlock your brand's full potential today"
+  },
+  "expect": [
+    "terms.banned"
+  ]
+}

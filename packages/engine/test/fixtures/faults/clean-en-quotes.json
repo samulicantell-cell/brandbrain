@@ -1,0 +1,8 @@
+{
+  "id": "clean-en-quotes",
+  "lang": "en",
+  "texts": {
+    "body": "We say “warm after cold” and mean it"
+  },
+  "expect": []
+}

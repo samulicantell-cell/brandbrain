@@ -1,0 +1,8 @@
+<div class="card">
+  <div class="logo" data-slot="logo" data-kind="logo">{{{logo}}}</div>
+  <div class="body">
+    {{#if number}}<p class="number" data-slot="number" data-kind="headline">{{number}}</p>{{/if}}
+    {{#if quote}}<blockquote class="quote" data-slot="quote" data-kind="headline">{{quote}}</blockquote>{{/if}}
+    <p class="source" data-slot="source" data-kind="meta">{{source}}</p>
+  </div>
+</div>

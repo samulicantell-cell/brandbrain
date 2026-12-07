@@ -1,0 +1,10 @@
+{
+  "id": "terms-spelling-misspelling",
+  "lang": "fi",
+  "texts": {
+    "body": "Brandbrain tekee brändiaivot"
+  },
+  "expect": [
+    "terms.spelling"
+  ]
+}

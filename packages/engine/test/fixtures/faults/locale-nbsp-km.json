@@ -1,0 +1,10 @@
+{
+  "id": "locale-nbsp-km",
+  "lang": "sv",
+  "texts": {
+    "body": "Bara 5km från centrum"
+  },
+  "expect": [
+    "locale.nbsp-unit"
+  ]
+}

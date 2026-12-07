@@ -1,0 +1,10 @@
+{
+  "id": "terms-banned-sv-voice",
+  "lang": "sv",
+  "texts": {
+    "body": "Frigör ditt varumärkes fulla potential"
+  },
+  "expect": [
+    "terms.banned"
+  ]
+}

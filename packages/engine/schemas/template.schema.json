@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://brandbrain.dev/schemas/template.schema.json",
+  "title": "Template",
+  "type": "object",
+  "required": ["id", "name", "formats", "slots", "export"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "export": { "enum": ["png", "pdf"] },
+    "formats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "width", "height"],
+        "properties": {
+          "id": { "type": "string" },
+          "width": { "type": "integer", "minimum": 1 },
+          "height": { "type": "integer", "minimum": 1 },
+          "pages": { "type": "object", "properties": { "min": { "type": "integer" }, "max": { "type": "integer" } } },
+          "safe_zone": { "type": "object", "properties": { "top": { "type": "integer" }, "bottom": { "type": "integer" }, "left": { "type": "integer" }, "right": { "type": "integer" } } },
+          "unit": { "enum": ["px", "mm"] }
+        }
+      }
+    },
+    "slots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "required"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "type": { "enum": ["text", "image", "logo", "number", "list", "url", "date"] },
+          "required": { "type": "boolean" },
+          "max_chars": { "type": "integer", "minimum": 1 },
+          "max_lines": { "type": "integer", "minimum": 1 },
+          "min_items": { "type": "integer" },
+          "max_items": { "type": "integer" },
+          "per_page": { "type": "boolean" },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "variants": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": false
+}

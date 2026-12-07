@@ -1,0 +1,10 @@
+{
+  "id": "terms-banned-fi-voice",
+  "lang": "fi",
+  "texts": {
+    "body": "Sukella brändiisi tänään"
+  },
+  "expect": [
+    "terms.banned"
+  ]
+}

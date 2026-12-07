@@ -1,0 +1,68 @@
+.breadcrumbs :last-child .post-page {
+	color: #D63B00 !important;
+}
+
+.helpmenu .helpmenu-item a {
+	color: #D63B00 !important;
+}
+#menu-search a {
+    color: #D63B00 !important;
+}
+@media only screen and (min-width: 990px) {
+
+	#mega-menu-wrap-primary #mega-menu-primary>li.mega-current-menu-item,
+	.mega-current-page-ancestor {
+		background-color: #856A3D !important;
+	}
+
+	#mega-menu-wrap-primary #mega-menu-primary>li.mega-menu-megamenu>ul.mega-sub-menu li.mega-menu-column>ul.mega-sub-menu>li.mega-menu-item>a.mega-menu-link {
+		color: #856A3D !important;
+	}
+
+}
+
+.entry-content p a {
+	color: #D63B00 !important;
+}
+.card-masonry-container .item .card .card-btn.use-red-bg{
+    background-color: #D63B00;
+}
+.card-masonry-container .item .card .card-btn.use-gold-bg{
+    background-color: #856A3D;
+}
+.subpage-highlights .card .card-btn.use-red-bg {
+	background-color: #D63B00;
+}
+
+.sidebar-forms__link {
+	color: #D63B00 !important;
+}
+
+.sidebar-entry-title {
+	color: #D63B00 !important;
+}
+
+.entry-meta .post-date {
+	color: #D63B00 !important;
+}
+
+.post-categories .cat-link {
+	color: #D63B00 !important;
+}
+
+#yhteystiedot-filter .sf-field-reset a {
+	color: #D63B00 !important;
+}
+
+.archive-helper-titlelist p {
+	color: #D63B00 !important;
+}
+.subpage-highlights-wysiwyg .card h2 {
+    color: #D63B00 !important;
+}
+.nav-pills .nav-link.active {
+    background-color: #D63B00;
+}
+.mediafeed-listing li a {
+    color: #D63B00 !important;
+}

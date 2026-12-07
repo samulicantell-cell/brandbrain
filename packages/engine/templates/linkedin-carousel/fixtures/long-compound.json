@@ -1,0 +1,5 @@
+{ "lang": "fi", "slots": { "cover": "Sauna­tekstiili­kokoelman valmistus­prosessi Posiossa", "claims": [
+  { "title": "Villa­kuidun lajittelu­vaihe", "body": "Villa lajitellaan käsin kuidun pituuden ja pehmeyden mukaan ennen pesua." },
+  { "title": "Järvi­vesi­pesu ilman valkaisu­aineita", "body": "Pesemme villan pehmeällä järvi­vedellä. Valkaisu­aineita ei käytetä." },
+  { "title": "Kudonta Posion kutomo­salissa", "body": "Jokainen tuote kudotaan Posiossa samassa salissa, jossa ne suunnitellaan." }
+], "closing": "Lämmin kylmän jälkeen." } }

@@ -1,0 +1,40 @@
+{
+  "guideline_url": "https://static.ouraring.com/pdfs/Oura_BrandGuidelines_v1.pdf",
+  "verified": false,
+  "name": "Oura Ring",
+  "lang": "en",
+  "logo": "/blog/wp-content/uploads/2026/03/Blog-Hero-Image-2026-03-10T085736.749.png",
+  "primary": "#2F4A73",
+  "palette": [
+    "#E6DED3",
+    "#2F4A73",
+    "#151619",
+    "#FFFFFF",
+    "#FC6558",
+    "#A2D3E8",
+    "#F6F3EF"
+  ],
+  "fonts": {
+    "heading": null,
+    "body": null,
+    "all": []
+  },
+  "source": "guideline",
+  "guideline_pages": 12,
+  "drafted_at": "2026-12-03",
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#FFFFFF",
+    "#000000",
+    "#111111",
+    "#2F4A73",
+    "#101926",
+    "#2B3038"
+  ],
+  "site_fonts": [
+    "Editorial New",
+    "AkkuratLL",
+    "Raleway",
+    "MessinaSansWeb"
+  ]
+}

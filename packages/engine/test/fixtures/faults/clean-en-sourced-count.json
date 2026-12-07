@@ -1,0 +1,8 @@
+{
+  "id": "clean-en-sourced-count",
+  "lang": "en",
+  "texts": {
+    "body": "Three checked sample assets per brain; 3 samples, 6 templates"
+  },
+  "expect": []
+}

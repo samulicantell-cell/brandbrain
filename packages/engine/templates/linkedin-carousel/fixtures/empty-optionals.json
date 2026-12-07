@@ -1,0 +1,5 @@
+{ "lang": "en", "slots": { "cover": "Three things about wool", "claims": [
+  { "title": "It warms when damp", "body": "The fibre traps air." },
+  { "title": "It lasts", "body": "Mend, do not replace." },
+  { "title": "It is local", "body": "Woven in Posio." }
+], "closing": "Warm after cold." } }

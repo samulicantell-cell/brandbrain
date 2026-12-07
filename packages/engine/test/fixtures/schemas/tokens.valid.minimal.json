@@ -1,0 +1,23 @@
+{
+  "$schema": "x",
+  "color": {
+    "a": {
+      "$type": "color",
+      "$value": "#112233"
+    },
+    "role": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.a}"
+      }
+    }
+  },
+  "typography": {
+    "heading": {
+      "$type": "fontFamily",
+      "$value": [
+        "Inter"
+      ]
+    }
+  }
+}

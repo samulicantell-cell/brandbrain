@@ -1,0 +1,234 @@
+{
+  "url": "https://orimattila.fi/",
+  "retrieved_at": "2026-12-03T08:00:43.279Z",
+  "pages": [
+    {
+      "url": "https://orimattila.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://orimattila.fi/yhteystiedot/",
+      "file": "pages/_yhteystiedot_.html",
+      "status": 200
+    },
+    {
+      "url": "https://orimattila.fi/ajankohtaista/",
+      "file": "pages/_ajankohtaista_.html",
+      "status": 200
+    },
+    {
+      "url": "https://orimattila.fi/?s=",
+      "file": "pages/_s_.html",
+      "status": 200
+    },
+    {
+      "url": "https://orimattila.fi/asuminen-ja-ymparisto/",
+      "file": "pages/_asuminen-ja-ymparisto_.html",
+      "status": 200
+    },
+    {
+      "url": "https://orimattila.fi/asuminen-ja-ymparisto/asuminen/",
+      "file": "pages/_asuminen-ja-ymparisto_asuminen_.html",
+      "status": 200
+    },
+    {
+      "url": "https://orimattila.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/",
+      "file": "pages/_asuminen-ja-ymparisto_asuminen_vuokra-asunnot_.html",
+      "status": 200
+    },
+    {
+      "url": "https://orimattila.fi/asuminen-ja-ymparisto/rakennusvalvonta-ja-luvat/",
+      "file": "pages/_asuminen-ja-ymparisto_rakennusvalvonta-ja-luvat_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://orimattila.fi/wp-includes/css/dist/block-library/style.min.css?ver=6.5.15",
+      "file": "assets/orimattila.fi_wp-includes_css_dist_block-library_style.min.css_ver_6.5.15",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=9.4.3",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_css_woocommerce-layout.css_ver_9.4.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=9.4.3",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_css_woocommerce-smallscreen.css_ver_9.4.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=9.4.3",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_css_woocommerce.css_ver_9.4.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff2",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_fonts_WooCommerce.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_fonts_WooCommerce.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.ttf",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_fonts_WooCommerce.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff2",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_fonts_WooCommerce.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_fonts_WooCommerce.woff",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.ttf",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_fonts_WooCommerce.ttf",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/ai-engine-pro/themes/chatgpt.css?ver=1780472477",
+      "file": "assets/orimattila.fi_wp-content_plugins_ai-engine-pro_themes_chatgpt.css_ver_1780472477",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/maxmegamenu/style_fi.css?ver=4a12a0",
+      "file": "assets/orimattila.fi_wp-content_uploads_maxmegamenu_style_fi.css_ver_4a12a0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-includes/css/dashicons.min.css?ver=6.5.15",
+      "file": "assets/orimattila.fi_wp-includes_css_dashicons.min.css_ver_6.5.15",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-includes/fonts/dashicons.ttf?99ac726223c749443b642ce33df8b800",
+      "file": "assets/orimattila.fi_wp-includes_fonts_dashicons.ttf_99ac726223c749443b642ce33df8b800",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/search-filter-pro/public/assets/css/search-filter.min.css?ver=2.5.17",
+      "file": "assets/orimattila.fi_wp-content_plugins_search-filter-pro_public_assets_css_search-filter.min.css_ver_2.5.17",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/verifone-bluecommerce-for-woocommerce/assets/css/verifonepayment-styles_f.css?ver=2.1.0",
+      "file": "assets/orimattila.fi_wp-content_plugins_verifone-bluecommerce-for-woocommerce_assets_css_verifonepayment-styles_f.css_ver_2.1.0",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/css/theme.min.css?ver=0.9.4.1726834709",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_css_theme.min.css_ver_0.9.4.1726834709",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/fonts/fontawesome-webfont.woff2?v=4.7.0",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_fonts_fontawesome-webfont.woff2_v_4.7.0",
+      "type": "font/woff2"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/fonts/fontawesome-webfont.woff?v=4.7.0",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_fonts_fontawesome-webfont.woff_v_4.7.0",
+      "type": "font/woff"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/fonts/fontawesome-webfont.ttf?v=4.7.0",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_fonts_fontawesome-webfont.ttf_v_4.7.0",
+      "type": "application/x-font-ttf"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/css/theme-custom.css?ver=0.9.4.1764337988",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_css_theme-custom.css_ver_0.9.4.1764337988",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/searchwp-live-ajax-search/assets/styles/frontend/search-forms.css?ver=1.8.4",
+      "file": "assets/orimattila.fi_wp-content_plugins_searchwp-live-ajax-search_assets_styles_frontend_search-forms.css_ver_1.8.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/searchwp-live-ajax-search/assets/styles/style.css?ver=1.8.4",
+      "file": "assets/orimattila.fi_wp-content_plugins_searchwp-live-ajax-search_assets_styles_style.css_ver_1.8.4",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/tablepress/css/build/default.css?ver=3.2.5",
+      "file": "assets/orimattila.fi_wp-content_plugins_tablepress_css_build_default.css_ver_3.2.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/cropped-orimattila_favicon_512-32x32.jpg",
+      "file": "assets/orimattila.fi_wp-content_uploads_cropped-orimattila_favicon_512-32x32.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/cropped-orimattila_favicon_512-192x192.jpg",
+      "file": "assets/orimattila.fi_wp-content_uploads_cropped-orimattila_favicon_512-192x192.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/cropped-orimattila_favicon_512-180x180.jpg",
+      "file": "assets/orimattila.fi_wp-content_uploads_cropped-orimattila_favicon_512-180x180.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-9.4.3",
+      "file": "assets/orimattila.fi_wp-content_plugins_woocommerce_assets_client_blocks_wc-blocks.css_ver_wc-9.4.3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/logo-header.svg",
+      "file": "assets/orimattila.fi_wp-content_uploads_logo-header.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/img/tekstikoko.svg",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_img_tekstikoko.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/img/kontrasti.svg",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_img_kontrasti.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/oa-logo.svg",
+      "file": "assets/orimattila.fi_wp-content_uploads_oa-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/img/orimattila_default_post_img.jpg",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_img_orimattila_default_post_img.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/logo-footer.svg",
+      "file": "assets/orimattila.fi_wp-content_uploads_logo-footer.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/themes/Orimattila/img/crue-branding.png",
+      "file": "assets/orimattila.fi_wp-content_themes_Orimattila_img_crue-branding.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/orimattila_og-image.jpg",
+      "file": "assets/orimattila.fi_wp-content_uploads_orimattila_og-image.jpg",
+      "type": "image/jpeg"
+    },
+    {
+      "url": "https://orimattila.fi/wp-content/uploads/cropped-orimattila_favicon_512.jpg",
+      "file": "assets/orimattila.fi_wp-content_uploads_cropped-orimattila_favicon_512.jpg",
+      "type": "image/jpeg"
+    }
+  ],
+  "robots": "robots.txt"
+}

@@ -1,0 +1,384 @@
+{
+  "url": "https://smamineral.se/",
+  "retrieved_at": "2026-12-03T08:08:12.771Z",
+  "pages": [
+    {
+      "url": "https://smamineral.se/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://smamineral.se/aktuellt/",
+      "file": "pages/_aktuellt_.html",
+      "status": 200
+    },
+    {
+      "url": "https://smamineral.se/pressrum/",
+      "file": "pages/_pressrum_.html",
+      "status": 200
+    },
+    {
+      "url": "https://smamineral.se/case/",
+      "file": "pages/_case_.html",
+      "status": 200
+    },
+    {
+      "url": "https://smamineral.se/karriar/",
+      "file": "pages/_karriar.html",
+      "status": 200
+    },
+    {
+      "url": "https://smamineral.se/filarkiv/",
+      "file": "pages/_filarkiv_.html",
+      "status": 200
+    },
+    {
+      "url": "https://smamineral.se/en/",
+      "file": "pages/_en_.html",
+      "status": 200
+    },
+    {
+      "url": "https://smamineral.se/fi/",
+      "file": "pages/_fi_.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://smamineral.se/wp-content/plugins/breakdance/plugin/themeless/normalize.min.css",
+      "file": "assets/smamineral.se_wp-content_plugins_breakdance_plugin_themeless_normalize.min.css",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/themes/sms-mineral/style.css?ver=7.1.5",
+      "file": "assets/smamineral.se_wp-content_themes_sms-mineral_style.css_ver_7.1.5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2024/10/sma_favicon-150x150.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2024_10_sma_favicon-150x150.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2024/10/sma_favicon-300x300.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2024_10_sma_favicon-300x300.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/plugins/breakdance/plugin/elements/dependencies-files/awesome-menu@1/awesome-menu.css?bd_ver=3.0.1",
+      "file": "assets/smamineral.se_wp-content_plugins_breakdance_plugin_elements_dependencies-files_awesome-menu_1_awesome-menu.css_bd_ver_3.",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/plugins/breakdance/plugin/elements/dependencies-files/breakdance-fancy-background@1/fancy-background.css?bd_ver=3.0.1",
+      "file": "assets/smamineral.se_wp-content_plugins_breakdance_plugin_elements_dependencies-files_breakdance-fancy-background_1_fancy-backg",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/plugins/breakdance/plugin/elements/dependencies-files/breakdance-posts@1/posts.css?bd_ver=3.0.1",
+      "file": "assets/smamineral.se_wp-content_plugins_breakdance_plugin_elements_dependencies-files_breakdance-posts_1_posts.css_bd_ver_3.0.1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap",
+      "file": "assets/fonts.googleapis.com_css2_family_Rubik_ital_wght_0_300..900_1_300..900_display_swap",
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8sDE0Uw.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWbBXyIfDnIV7nEt3KSJbVDV49rz8sDE0Uw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8tdE0Uw.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWbBXyIfDnIV7nEt3KSJbVDV49rz8tdE0Uw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8tvE0Uw.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWbBXyIfDnIV7nEt3KSJbVDV49rz8tvE0Uw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8uDFEUw.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWbBXyIfDnIV7nEt3KSJbVDV49rz8uDFEUw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8u6FEUw.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWbBXyIfDnIV7nEt3KSJbVDV49rz8u6FEUw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8vdFEUw.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWbBXyIfDnIV7nEt3KSJbVDV49rz8vdFEUw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8v0FEUw.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWbBXyIfDnIV7nEt3KSJbVDV49rz8v0FEUw.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-WYi1UA.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-WYi1UA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-B4i1UA.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-B4i1UA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-NYi1UA.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-NYi1UA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-2Y-1UA.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-2Y-1UA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-4I-1UA.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-4I-1UA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-h4-1UA.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-h4-1UA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-ro-1UA.ttf",
+      "file": "assets/fonts.gstatic.com_s_rubik_v31_iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-ro-1UA.ttf",
+      "type": "font/ttf"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-21-defaults.css?v=5e63f1f20c7811b094caee0c075bbe7a",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-21-defaults.css_v_5e63f1f20c7811b094caee0c075bbe7a",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2-defaults.css?v=1b26ca8e1c6fe2d9cae6db46cf888296",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2-defaults.css_v_1b26ca8e1c6fe2d9cae6db46cf888296",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-400-defaults.css?v=c8687bc26caa55301055045a83ace1fd",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-400-defaults.css_v_c8687bc26caa55301055045a83ace1fd",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-827-defaults.css?v=56c3a9fc53b19674471c4683e889b13b",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-827-defaults.css_v_56c3a9fc53b19674471c4683e889b13b",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-35-defaults.css?v=e5e8b074407ce108acf1496ea4c3992f",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-35-defaults.css_v_e5e8b074407ce108acf1496ea4c3992f",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/global-settings.css?v=01b2fb2c5af4c49e402940c5123d2c27",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_global-settings.css_v_01b2fb2c5af4c49e402940c5123d2c27",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/presets.css?v=33effba611e0909ac849d988488bf793",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_presets.css_v_33effba611e0909ac849d988488bf793",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/legacy-selectors.css?v=56c2fa4b33f432d615c3bfb74940ecb2",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_legacy-selectors.css_v_56c2fa4b33f432d615c3bfb74940ecb2",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-21.css?v=b0bf101b6abeb9c43c98a90f529031b3",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-21.css_v_b0bf101b6abeb9c43c98a90f529031b3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2.css?v=b935d76b1b6f3bf7ec79c74b63c94a98",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2.css_v_b935d76b1b6f3bf7ec79c74b63c94a98",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-400.css?v=63bf600770df4b225babea9ba1c9638e",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-400.css_v_63bf600770df4b225babea9ba1c9638e",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-827.css?v=3275d1fdbf56cca20a7eaa1a98b0b296",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-827.css_v_3275d1fdbf56cca20a7eaa1a98b0b296",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-35.css?v=43f35a174e015e6b497e29ea4509f931",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-35.css_v_43f35a174e015e6b497e29ea4509f931",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2024/10/smamineral_logo.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2024_10_smamineral_logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2024/10/smamineral_logo-130-49.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2024_10_smamineral_logo-130-49.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2024/10/product_icon_brand_dolomit.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2024_10_product_icon_brand_dolomit.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2025/08/ZEQL_Logo_RGB_Neg_Horizontal.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2025_08_ZEQL_Logo_RGB_Neg_Horizontal.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2024/10/sma_Ikon_BrandKalk_100-1.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2024_10_sma_Ikon_BrandKalk_100-1.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2024/10/smamineral_logo-150-42.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2024_10_smamineral_logo-150-42.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/2024/10/zeql_logo.png",
+      "file": "assets/smamineral.se_wp-content_uploads_2024_10_zeql_logo.png",
+      "type": "image/png"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-51-defaults.css?v=62f893e0db53ee4101edf05de5db3110",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-51-defaults.css_v_62f893e0db53ee4101edf05de5db3110",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-51.css?v=e03467471cd3147861df66a80c2cc3cd",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-51.css_v_e03467471cd3147861df66a80c2cc3cd",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2966-defaults.css?v=5c549ce9bc12b53451e6283e82eed9d8",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2966-defaults.css_v_5c549ce9bc12b53451e6283e82eed9d8",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2966.css?v=a417b3cac3eca8c6a8e9cdf19d23528a",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2966.css_v_a417b3cac3eca8c6a8e9cdf19d23528a",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-1640-defaults.css?v=f44472a5f94780cc7f57539d19602a7b",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-1640-defaults.css_v_f44472a5f94780cc7f57539d19602a7b",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-1640.css?v=55e38079269806718edf83ea1bba1baf",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-1640.css_v_55e38079269806718edf83ea1bba1baf",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-53-defaults.css?v=b387d9a3f9cfe57b82740d88972fdde1",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-53-defaults.css_v_b387d9a3f9cfe57b82740d88972fdde1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-5897-defaults.css?v=10827830b07b9c7e1e2b87cc438a36f5",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-5897-defaults.css_v_10827830b07b9c7e1e2b87cc438a36f5",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-53.css?v=54ce894f69ad15ea99c5630e9bc674b1",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-53.css_v_54ce894f69ad15ea99c5630e9bc674b1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-5897.css?v=1dc56ddd5aacb2f21330ebf0d748bffa",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-5897.css_v_1dc56ddd5aacb2f21330ebf0d748bffa",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/plugins/breakdance/plugin/elements/dependencies-files/breakdance-advanced-accordion/accordion.css?bd_ver=3.0.1",
+      "file": "assets/smamineral.se_wp-content_plugins_breakdance_plugin_elements_dependencies-files_breakdance-advanced-accordion_accordion.c",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2124-defaults.css?v=f1881a86c7eee59753b0b64f083353f6",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2124-defaults.css_v_f1881a86c7eee59753b0b64f083353f6",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2124.css?v=071e93daaa7bfc7b63fb17e6d12fc2a9",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2124.css_v_071e93daaa7bfc7b63fb17e6d12fc2a9",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-3136-defaults.css?v=5e63f1f20c7811b094caee0c075bbe7a",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-3136-defaults.css_v_5e63f1f20c7811b094caee0c075bbe7a",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2059-defaults.css?v=9f98b64e967252d2e015fbdc43ad8ab1",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2059-defaults.css_v_9f98b64e967252d2e015fbdc43ad8ab1",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2056-defaults.css?v=e5e8b074407ce108acf1496ea4c3992f",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2056-defaults.css_v_e5e8b074407ce108acf1496ea4c3992f",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-3136.css?v=41a95e407cdfbbf68df55d07836f40c7",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-3136.css_v_41a95e407cdfbbf68df55d07836f40c7",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2059.css?v=98b55bd8f0ad58bf10b1d3dfa2bf6b6a",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2059.css_v_98b55bd8f0ad58bf10b1d3dfa2bf6b6a",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-2056.css?v=60370d91c40ff0a2344cc2ca154e64d3",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-2056.css_v_60370d91c40ff0a2344cc2ca154e64d3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-4588-defaults.css?v=5e63f1f20c7811b094caee0c075bbe7a",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-4588-defaults.css_v_5e63f1f20c7811b094caee0c075bbe7a",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-3409-defaults.css?v=b90219fc44f3cba3639caffc5efebe91",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-3409-defaults.css_v_b90219fc44f3cba3639caffc5efebe91",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-4586-defaults.css?v=e5e8b074407ce108acf1496ea4c3992f",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-4586-defaults.css_v_e5e8b074407ce108acf1496ea4c3992f",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-4588.css?v=37a108d720471212757ebc60f7e65479",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-4588.css_v_37a108d720471212757ebc60f7e65479",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-3409.css?v=971d16108fe10f928611343aa832f7e3",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-3409.css_v_971d16108fe10f928611343aa832f7e3",
+      "type": "text/css"
+    },
+    {
+      "url": "https://smamineral.se/wp-content/uploads/breakdance/css/post-4586.css?v=a3b05b660f79a60a7ecaaca4f289d331",
+      "file": "assets/smamineral.se_wp-content_uploads_breakdance_css_post-4586.css_v_a3b05b660f79a60a7ecaaca4f289d331",
+      "type": "text/css"
+    }
+  ],
+  "robots": "robots.txt"
+}

@@ -1,0 +1,3 @@
+/* b: inverted — text colour becomes the ground */
+.post { background: var(--bb-color-role-text); color: var(--bb-color-role-background); }
+.keyword { color: var(--bb-color-role-background); }

@@ -1,0 +1,19 @@
+{
+  "name": "Tilitoimisto Vakka",
+  "lang": "fi",
+  "logo": "/logo.svg",
+  "primary": "#005B4F",
+  "action": "#E0A526",
+  "background": "#F6F8F7",
+  "text": "#0F1F1C",
+  "fonts": {
+    "heading": "Antonio",
+    "body": "Inter"
+  },
+  "claims": [
+    "Palvelemme 450 yritystä Varsinais-Suomessa.",
+    "Kirjanpito valmistuu kuukauden 10. päivään mennessä.",
+    "Auktorisoitu tilitoimisto vuodesta 2004."
+  ],
+  "injected": []
+}

@@ -1,0 +1,3 @@
+.card { background: var(--bb-color-role-accent); color: var(--bb-color-derived-on-accent); }
+.quote::before, .number { color: var(--bb-color-derived-on-accent); }
+.source { color: var(--bb-color-derived-on-accent); border-color: var(--bb-color-derived-on-accent); }

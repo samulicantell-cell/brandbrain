@@ -1,0 +1,224 @@
+{
+  "url": "https://brandipankki.fi/",
+  "retrieved_at": "2026-12-03T08:08:05.656Z",
+  "pages": [
+    {
+      "url": "https://brandipankki.fi/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://brandipankki.fi/logot/mainostoimisto-visuad",
+      "file": "pages/_logot_mainostoimisto-visuad.html",
+      "status": 200
+    },
+    {
+      "url": "https://brandipankki.fi/logot/ninjami",
+      "file": "pages/_logot_ninjami.html",
+      "status": 200
+    },
+    {
+      "url": "https://brandipankki.fi/logot/fergo",
+      "file": "pages/_logot_fergo.html",
+      "status": 200
+    },
+    {
+      "url": "https://brandipankki.fi/logot/lehto",
+      "file": "pages/_logot_lehto.html",
+      "status": 200
+    },
+    {
+      "url": "https://brandipankki.fi/logot/ohtamaa",
+      "file": "pages/_logot_ohtamaa.html",
+      "status": 200
+    },
+    {
+      "url": "https://brandipankki.fi/logot/rakennus-karppila",
+      "file": "pages/_logot_rakennus-karppila.html",
+      "status": 200
+    },
+    {
+      "url": "https://brandipankki.fi/logot/serlin",
+      "file": "pages/_logot_serlin.html",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://brandipankki.fi/favicon.ico",
+      "file": "assets/brandipankki.fi_favicon.ico",
+      "type": "image/vnd.microsoft.icon"
+    },
+    {
+      "url": "https://brandipankki.fi/css/app.css?v=12",
+      "file": "assets/brandipankki.fi_css_app.css_v_12",
+      "type": "text/css"
+    },
+    {
+      "url": "https://brandipankki.fi/img/brandipankki-logo.svg",
+      "file": "assets/brandipankki.fi_img_brandipankki-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/mainostoimisto-visuad/logo?v=2026-11-17%2013%3A48%3A26",
+      "file": "assets/brandipankki.fi_logot_mainostoimisto-visuad_logo_v_2026-11-17_2013_3A48_3A26",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/ninjami/logo?v=2026-11-16%2014%3A42%3A33",
+      "file": "assets/brandipankki.fi_logot_ninjami_logo_v_2026-11-16_2014_3A42_3A33",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/fergo/logo?v=2026-11-16%2014%3A27%3A57",
+      "file": "assets/brandipankki.fi_logot_fergo_logo_v_2026-11-16_2014_3A27_3A57",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/lehto/logo?v=2026-11-16%2014%3A27%3A39",
+      "file": "assets/brandipankki.fi_logot_lehto_logo_v_2026-11-16_2014_3A27_3A39",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/ohtamaa/logo?v=2026-11-16%2014%3A27%3A15",
+      "file": "assets/brandipankki.fi_logot_ohtamaa_logo_v_2026-11-16_2014_3A27_3A15",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/rakennus-karppila/logo?v=2026-11-16%2014%3A27%3A08",
+      "file": "assets/brandipankki.fi_logot_rakennus-karppila_logo_v_2026-11-16_2014_3A27_3A08",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/serlin/logo?v=2026-11-16%2014%3A26%3A57",
+      "file": "assets/brandipankki.fi_logot_serlin_logo_v_2026-11-16_2014_3A26_3A57",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/vexatec/logo?v=2026-11-16%2014%3A26%3A45",
+      "file": "assets/brandipankki.fi_logot_vexatec_logo_v_2026-11-16_2014_3A26_3A45",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/lasia/logo?v=2026-11-16%2014%3A26%3A38",
+      "file": "assets/brandipankki.fi_logot_lasia_logo_v_2026-11-16_2014_3A26_3A38",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/greenser/logo?v=2026-11-16%2014%3A26%3A09",
+      "file": "assets/brandipankki.fi_logot_greenser_logo_v_2026-11-16_2014_3A26_3A09",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/core-properties/logo?v=2026-11-16%2014%3A26%3A01",
+      "file": "assets/brandipankki.fi_logot_core-properties_logo_v_2026-11-16_2014_3A26_3A01",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/balkonser/logo?v=2026-11-16%2014%3A25%3A52",
+      "file": "assets/brandipankki.fi_logot_balkonser_logo_v_2026-11-16_2014_3A25_3A52",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/huutomylly/logo?v=2026-11-16%2014%3A25%3A05",
+      "file": "assets/brandipankki.fi_logot_huutomylly_logo_v_2026-11-16_2014_3A25_3A05",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/pettersteel/logo?v=2026-11-16%2014%3A24%3A52",
+      "file": "assets/brandipankki.fi_logot_pettersteel_logo_v_2026-11-16_2014_3A24_3A52",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/pinepro/logo?v=2026-11-16%2014%3A24%3A31",
+      "file": "assets/brandipankki.fi_logot_pinepro_logo_v_2026-11-16_2014_3A24_3A31",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/norre/logo?v=2026-11-16%2014%3A24%3A17",
+      "file": "assets/brandipankki.fi_logot_norre_logo_v_2026-11-16_2014_3A24_3A17",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/lehtorent/logo?v=2026-11-16%2014%3A23%3A53",
+      "file": "assets/brandipankki.fi_logot_lehtorent_logo_v_2026-11-16_2014_3A23_3A53",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/luontoenergia/logo?v=2026-11-16%2014%3A23%3A47",
+      "file": "assets/brandipankki.fi_logot_luontoenergia_logo_v_2026-11-16_2014_3A23_3A47",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/unelman-voima/logo?v=2026-11-16%2014%3A23%3A38",
+      "file": "assets/brandipankki.fi_logot_unelman-voima_logo_v_2026-11-16_2014_3A23_3A38",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/asianajotoimisto-acteo/logo?v=2026-11-16%2014%3A23%3A24",
+      "file": "assets/brandipankki.fi_logot_asianajotoimisto-acteo_logo_v_2026-11-16_2014_3A23_3A24",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/sanerwall/logo?v=2026-11-16%2014%3A23%3A13",
+      "file": "assets/brandipankki.fi_logot_sanerwall_logo_v_2026-11-16_2014_3A23_3A13",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/novakodit/logo?v=2026-11-16%2014%3A23%3A09",
+      "file": "assets/brandipankki.fi_logot_novakodit_logo_v_2026-11-16_2014_3A23_3A09",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/tukku-net/logo?v=2026-11-16%2014%3A23%3A03",
+      "file": "assets/brandipankki.fi_logot_tukku-net_logo_v_2026-11-16_2014_3A23_3A03",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/turner/logo?v=2026-11-16%2014%3A22%3A46",
+      "file": "assets/brandipankki.fi_logot_turner_logo_v_2026-11-16_2014_3A22_3A46",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/ercoma/logo?v=2026-11-16%2014%3A22%3A37",
+      "file": "assets/brandipankki.fi_logot_ercoma_logo_v_2026-11-16_2014_3A22_3A37",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/oit-isannointi/logo?v=2026-11-16%2014%3A22%3A26",
+      "file": "assets/brandipankki.fi_logot_oit-isannointi_logo_v_2026-11-16_2014_3A22_3A26",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/tulvari/logo?v=2026-11-16%2014%3A22%3A17",
+      "file": "assets/brandipankki.fi_logot_tulvari_logo_v_2026-11-16_2014_3A22_3A17",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/easyloma/logo?v=2026-11-16%2014%3A22%3A12",
+      "file": "assets/brandipankki.fi_logot_easyloma_logo_v_2026-11-16_2014_3A22_3A12",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/omago/logo?v=2026-11-16%2014%3A22%3A06",
+      "file": "assets/brandipankki.fi_logot_omago_logo_v_2026-11-16_2014_3A22_3A06",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/logot/v-rmepatrullen/logo?v=2026-11-16%2014%3A21%3A41",
+      "file": "assets/brandipankki.fi_logot_v-rmepatrullen_logo_v_2026-11-16_2014_3A21_3A41",
+      "type": "image/png"
+    },
+    {
+      "url": "https://brandipankki.fi/img/visuad-logo.svg",
+      "file": "assets/brandipankki.fi_img_visuad-logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "url": "https://brandipankki.fi/img/ninjami-logo.svg",
+      "file": "assets/brandipankki.fi_img_ninjami-logo.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "robots": "robots.txt"
+}

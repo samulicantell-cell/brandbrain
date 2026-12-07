@@ -1,0 +1,41 @@
+{
+  "name": "SMA Mineral",
+  "lang": "sv",
+  "logo": "/wp-content/uploads/2024/10/smamineral_logo.png",
+  "primary": "#748595",
+  "palette": [
+    "#748595",
+    "#94A95C",
+    "#231F20",
+    "#E7EEF4",
+    "#CD1719",
+    "#EFCF00",
+    "#221F20",
+    "#3B4651"
+  ],
+  "fonts": {
+    "heading": "Rubik",
+    "body": "Graphik",
+    "all": [
+      "Rubik",
+      "Graphik"
+    ]
+  },
+  "source": "guideline",
+  "guideline_url": "https://smamineral.se/wp-content/uploads/2026/11/SMA_Mineral_grafisk-profil-20261125.pdf",
+  "guideline_pages": 39,
+  "drafted_at": "2026-12-03",
+  "verified": false,
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#FFFFFF",
+    "#000000",
+    "#ABB8C3",
+    "#F78DA7",
+    "#CF2E2E",
+    "#FF6900"
+  ],
+  "site_fonts": [
+    "Rubik"
+  ]
+}

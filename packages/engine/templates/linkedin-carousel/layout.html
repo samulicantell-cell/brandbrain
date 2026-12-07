@@ -1,0 +1,19 @@
+<section class="bb-sheet cover" data-page="1">
+  <div class="logo" data-slot="logo" data-kind="logo">{{{logo}}}</div>
+  <h1 class="cover-title" data-slot="cover" data-kind="headline">{{cover}}</h1>
+  <p class="pager">1 / {{pageCount}}</p>
+</section>
+{{#each claims}}
+<section class="bb-sheet claim" data-page="{{@n}}">
+  <p class="index">{{@n}}</p>
+  <h2 class="claim-title" data-slot="claims[{{@index}}].title" data-kind="headline">{{title}}</h2>
+  <p class="claim-body" data-slot="claims[{{@index}}].body" data-kind="body">{{body}}</p>
+  <p class="pager">{{@n}} / {{pageCount}}</p>
+</section>
+{{/each}}
+<section class="bb-sheet closing" data-page="{{pageCount}}">
+  <div class="logo" data-slot="logo" data-kind="logo">{{{logo}}}</div>
+  <h2 class="closing-title" data-slot="closing" data-kind="headline">{{closing}}</h2>
+  {{#if cta}}<p class="cta" data-slot="cta" data-kind="cta">{{cta}}</p>{{/if}}
+  <p class="pager">{{pageCount}} / {{pageCount}}</p>
+</section>

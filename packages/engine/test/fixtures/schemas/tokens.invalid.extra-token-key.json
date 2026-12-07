@@ -1,0 +1,10 @@
+{
+  "color": {
+    "a": {
+      "$type": "color",
+      "$value": "#112233",
+      "status": "locked"
+    }
+  },
+  "typography": {}
+}

@@ -1,0 +1,40 @@
+{
+  "guideline_url": "https://pinja.com/hubfs/2025/downloadables/Pinja-graphic-guidelines.pdf",
+  "verified": false,
+  "name": "Pinja — Run complex industrial operations with clarity and control",
+  "lang": "en",
+  "logo": "/hubfs/2025/Pinja_nimilogo.svg",
+  "primary": "#E30059",
+  "palette": [
+    "#E30059",
+    "#003215",
+    "#A1C976",
+    "#B1ACAB",
+    "#488B23",
+    "#6F696E",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "fonts": {
+    "heading": "Barlow",
+    "body": "Barlow",
+    "all": [
+      "Barlow"
+    ]
+  },
+  "source": "guideline",
+  "guideline_pages": 13,
+  "drafted_at": "2026-12-03",
+  "note": "Drafted by scripts/draft-truth.ts from the public guideline PDF; a human confirms primary, fonts and logo, moves this file to tests/golden/sites/<domain>/truth.json and sets verified: true.",
+  "site_palette": [
+    "#E30059",
+    "#FFFFFF",
+    "#000000",
+    "#171B25",
+    "#1A1D17",
+    "#F4F6FA"
+  ],
+  "site_fonts": [
+    "Barlow"
+  ]
+}

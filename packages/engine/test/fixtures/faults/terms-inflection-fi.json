@@ -1,0 +1,10 @@
+{
+  "id": "terms-inflection-fi",
+  "lang": "fi",
+  "texts": {
+    "body": "BrandBrainilla jokainen väite säilyttää lähteensä"
+  },
+  "expect": [
+    "terms.inflection"
+  ]
+}

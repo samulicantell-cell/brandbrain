@@ -1,0 +1,11 @@
+{
+  "id": "multi-banned-and-claim",
+  "lang": "en",
+  "texts": {
+    "headline": "The best, most seamless brand tool"
+  },
+  "expect": [
+    "terms.banned",
+    "claims.unsourced"
+  ]
+}

@@ -1,0 +1,45 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: brandbrain
+      POSTGRES_PASSWORD: brandbrain
+      POSTGRES_DB: brandbrain
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+  minio:
+    image: minio/minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: brandbrain
+      MINIO_ROOT_PASSWORD: brandbrain
+    ports: ["9000:9000", "9001:9001"]
+    volumes: ["minio:/data"]
+  web:
+    build: { context: ., dockerfile: apps/web/Dockerfile }
+    environment:
+      BB_STORAGE: prod
+      DATABASE_URL: postgres://brandbrain:brandbrain@postgres:5432/brandbrain
+      S3_ENDPOINT: http://minio:9000
+      S3_BUCKET: brandbrain
+      S3_ACCESS_KEY: brandbrain
+      S3_SECRET_KEY: brandbrain
+      LLM_PROVIDER: ${LLM_PROVIDER:-anthropic}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    ports: ["3000:3000"]
+    depends_on: [postgres, minio]
+  worker:
+    build: { context: ., dockerfile: apps/worker/Dockerfile }
+    environment:
+      BB_STORAGE: prod
+      DATABASE_URL: postgres://brandbrain:brandbrain@postgres:5432/brandbrain
+      S3_ENDPOINT: http://minio:9000
+      S3_BUCKET: brandbrain
+      S3_ACCESS_KEY: brandbrain
+      S3_SECRET_KEY: brandbrain
+      LLM_PROVIDER: ${LLM_PROVIDER:-anthropic}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    depends_on: [postgres, minio]
+volumes:
+  pgdata: {}
+  minio: {}

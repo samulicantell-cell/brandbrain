@@ -1,0 +1,19 @@
+{
+  "id": "event-card",
+  "name": "Event card",
+  "description": "Match day, launch, webinar or meetup announcement.",
+  "export": "png",
+  "formats": [
+    { "id": "1:1", "width": 1080, "height": 1080, "safe_zone": { "top": 72, "bottom": 72, "left": 72, "right": 72 } },
+    { "id": "4:5", "width": 1080, "height": 1350, "safe_zone": { "top": 72, "bottom": 72, "left": 72, "right": 72 } },
+    { "id": "9:16", "width": 1080, "height": 1920, "safe_zone": { "top": 250, "bottom": 340, "left": 72, "right": 72 } }
+  ],
+  "slots": [
+    { "id": "type", "type": "text", "required": true, "max_chars": 24, "max_lines": 1, "description": "Kind of event: home match, launch, webinar" },
+    { "id": "name", "type": "text", "required": true, "max_chars": 60, "max_lines": 2 },
+    { "id": "time", "type": "date", "required": true, "max_chars": 40, "max_lines": 1 },
+    { "id": "place", "type": "text", "required": true, "max_chars": 60, "max_lines": 2 },
+    { "id": "logos", "type": "list", "required": false, "max_items": 2, "description": "Partner or opponent logos (image refs)" }
+  ],
+  "variants": ["a", "b", "c"]
+}

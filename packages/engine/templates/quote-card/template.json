@@ -1,0 +1,16 @@
+{
+  "id": "quote-card",
+  "name": "Quote card",
+  "description": "A quote or a single number with its source.",
+  "export": "png",
+  "formats": [
+    { "id": "1:1", "width": 1080, "height": 1080, "safe_zone": { "top": 72, "bottom": 72, "left": 72, "right": 72 } },
+    { "id": "4:5", "width": 1080, "height": 1350, "safe_zone": { "top": 72, "bottom": 72, "left": 72, "right": 72 } }
+  ],
+  "slots": [
+    { "id": "quote", "type": "text", "required": false, "max_chars": 160, "max_lines": 5, "description": "Quote text, or leave empty and fill number" },
+    { "id": "number", "type": "number", "required": false, "max_chars": 12, "max_lines": 1, "description": "A single figure; must match facts/claims.json" },
+    { "id": "source", "type": "text", "required": true, "max_chars": 60, "max_lines": 2 }
+  ],
+  "variants": ["a", "b", "c"]
+}
